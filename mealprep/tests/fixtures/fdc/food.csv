@@ -1,0 +1,7 @@
+"fdc_id","data_type","description","food_category_id","publication_date"
+"1","sr_legacy_food","Onions, raw","11","2019-04-01"
+"2","sr_legacy_food","Rice, white, long-grain, regular, raw, enriched","20","2019-04-01"
+"3","sr_legacy_food","Garlic, raw","11","2019-04-01"
+"4","foundation_food","Chicken, thigh, boneless, raw","5","2024-01-01"
+"5","sr_legacy_food","Rice, brown, long-grain, raw","20","2019-04-01"
+"99","sample_food","Ignored sample","1","2024-01-01"

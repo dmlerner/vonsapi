@@ -1,0 +1,31 @@
+name: Instant Pot pork carnitas with cabbage slaw and black beans
+draft: true
+servings_basis: 4
+keeps_days: 4
+freezes: true
+components:
+  protein:
+    - {food: pork shoulder boneless, fdc: 167845, qty: 2.3 lb, scalable: true}
+  carb:
+    - {food: canned black beans drained, fdc: 2644285, qty: 300, packaged: true, scalable: true}
+  veg:
+    - {food: green cabbage, fdc: 169975, qty: 1100, scalable: true, min_g_per_serving: 150}
+    - {food: red onion, fdc: 170000, qty: 1 medium}
+    - {food: jalapeno, fdc: 168576, qty: 1 each}
+    - {food: cilantro, fdc: 169997, qty: 1 cup}
+  sauce:
+    - {food: lime juice, fdc: 168156, qty: 4 tbsp}
+    - {food: cumin, fdc: 170923, qty: 2 tsp}
+    - {food: dried oregano, fdc: 171328, qty: 2 tsp}
+    - {food: garlic, fdc: 169230, qty: 5 clove}
+    - {food: olive oil, fdc: 171413, qty: 1 tbsp}
+steps:
+  - {id: cut, do: "Trim {pork shoulder boneless} of thick fat and cut into 5 cm chunks; rub with {cumin}, {dried oregano}, {garlic}", minutes: 15, hands_on: 15, technique: trim-meat}
+  - {id: sear, do: "Sear pork in {olive oil} in the Instant Pot on saute until browned", minutes: 12, hands_on: 12, after: [cut], uses: {instant_pot: 1}, technique: sear}
+  - {id: braise, do: "Add {lime juice} and 1/2 cup water; pressure cook 55 min, natural release; shred", minutes: 55, hands_on: 5, after: [sear], uses: {instant_pot: 1}, release: natural, technique: pressure-cook}
+  - {id: slaw, do: "Shred {green cabbage}, slice {red onion}, {jalapeno}, {cilantro}; toss with a little salt and lime; keep separate", minutes: 15, hands_on: 15, technique: knife-slice}
+  - {id: crisp, do: "Spread shredded pork on a sheet pan and broil 5 min for crisp edges; add {canned black beans drained}", minutes: 8, hands_on: 3, after: [braise], uses: {oven: 500}, technique: broil-char}
+  - {id: pack, do: "Portion pork and beans; pack slaw separately", minutes: 10, hands_on: 10, after: [crisp, slaw], technique: cool-and-store}
+tags: [pork, mexican, braise, pressure-cook, knife-work, moderate]
+techniques: [knife-grip, shred-meat, season-and-taste]
+source: house recipe

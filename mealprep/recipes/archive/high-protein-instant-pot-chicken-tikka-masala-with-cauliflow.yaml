@@ -1,0 +1,148 @@
+name: High-Protein Instant Pot Chicken Tikka Masala with Cauliflower and Peas
+servings_basis: 4
+keeps_days: 4
+freezes: true
+components:
+  protein:
+  - food: chicken breast raw
+    fdc: 171077
+    qty: 1100 g
+    scalable: true
+  sauce:
+  - food: ghee
+    fdc: 171314
+    qty: 7.4 g
+    note: CHECK weak FDC match -> 'Butter, Clarified butter (ghee)'
+  - food: ginger root
+    fdc: 169231
+    qty: 2 g
+  - food: garam masala
+    fdc: 171181
+    qty: 2.5 g
+    note: CHECK weak FDC match -> 'SMART SOUP, Indian Bean Masala'
+  - food: cardamom ground
+    fdc: 170919
+    qty: 0.5 g
+    note: CHECK weak FDC match -> 'Spices, cardamom'
+  - food: coriander ground
+    fdc: 170922
+    qty: 1.8 g
+  - food: cumin
+    fdc: 170923
+    qty: 2.1 g
+  - food: turmeric
+    fdc: 172231
+    qty: 1.5 g
+  - food: cayenne pepper
+    fdc: 170932
+    qty: 0.5 g
+  - food: salt
+    fdc: 173468
+    qty: 9 g
+  - food: coconut milk canned
+    fdc: 170173
+    qty: 153 g
+    note: CHECK weak FDC match -> 'Nuts, coconut milk, canned (liquid expressed from grated meat and water)'
+  veg:
+  - food: onion
+    fdc: 170000
+    qty: 55 g
+    scalable: true
+  - food: garlic
+    fdc: 169230
+    qty: 9 g
+    scalable: true
+  - food: tomatoes canned diced
+    fdc: 170051
+    qty: 397 g
+    scalable: true
+  - food: cauliflower
+    fdc: 169986
+    qty: 600 g
+    scalable: true
+  - food: peas frozen
+    fdc: 170020
+    qty: 150 g
+    scalable: true
+    note: CHECK weak FDC match -> 'Peas and onions, frozen, unprepared'
+  - food: cilantro
+    fdc: 169997
+    qty: 4 g
+    scalable: true
+  carb:
+  - food: white rice long-grain raw
+    fdc: 168877
+    qty: 90 g
+    scalable: true
+steps:
+- id: s1
+  do: Cut {chicken breast raw} into large 4 cm chunks and toss with half of the {salt}.
+  minutes: 8
+  hands_on: 8
+  technique: season-and-taste
+- id: s2
+  do: Mince {garlic}, {ginger root} and {onion}.
+  minutes: 5
+  hands_on: 5
+  technique: knife-mince
+- id: s3
+  do: Press saute on the Instant Pot and melt the {ghee}.
+  minutes: 3
+  hands_on: 1
+  technique: saute-soften
+- id: s4
+  do: Saute the {onion}, {garlic} and {ginger root} with {garam masala}, {cardamom ground}, {coriander ground}, {cumin}, {turmeric}
+    and {cayenne pepper} until soft and fragrant, 2 to 3 minutes.
+  minutes: 3
+  hands_on: 3
+  technique: saute-soften
+- id: s5
+  do: Add {tomatoes canned diced} and blend smooth with an immersion blender.
+  minutes: 3
+  hands_on: 3
+  technique: knife-dice
+- id: s6
+  do: Stir in the seasoned {chicken breast raw} and the remaining {salt}, then cook on high pressure 15 minutes.
+  minutes: 25
+  hands_on: 2
+  technique: season-and-taste
+- id: s7
+  do: Quick release, add {cauliflower} and {peas frozen}, and cook 2 minutes on high pressure.
+  minutes: 8
+  hands_on: 2
+- id: s8
+  do: Quick release, then stir in {coconut milk canned}.
+  minutes: 3
+  hands_on: 2
+- id: s9
+  do: Meanwhile, cook {white rice long-grain raw} on the stove according to package directions.
+  minutes: 20
+  hands_on: 3
+  technique: cook-grains
+- id: s10
+  do: Garnish with {cilantro}, then portion the curry and rice into 4 containers and cool before refrigerating.
+  minutes: 10
+  hands_on: 8
+  technique: cool-and-store
+tags:
+- instant pot
+- indian
+- high-protein
+- curry
+- batch
+source: https://www.skinnytaste.com/instant-pot-chicken-tikka-masala/
+notes: 'DRAFT adapted by `mealprep import --adapt` from the tested recipe at https://www.skinnytaste.com/instant-pot-chicken-tikka-masala/.
+  The model rescaled/swapped ingredients to hit the targets; FDC ids and macros come from the nutrition DB. Review every flag,
+  then remove `draft: true`.
+
+  - ghee: CHECK weak FDC match -> ''Butter, Clarified butter (ghee)''
+
+  - garam masala: CHECK weak FDC match -> ''SMART SOUP, Indian Bean Masala''
+
+  - cardamom ground: CHECK weak FDC match -> ''Spices, cardamom''
+
+  - peas frozen: CHECK weak FDC match -> ''Peas and onions, frozen, unprepared''
+
+  - coconut milk canned: CHECK weak FDC match -> ''Nuts, coconut milk, canned (liquid expressed from grated meat and water)'''
+source_kind: tested-adapted
+status: candidate

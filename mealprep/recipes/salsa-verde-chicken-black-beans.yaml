@@ -1,0 +1,28 @@
+name: Salsa verde chicken thighs with black beans and peppers
+draft: true
+servings_basis: 4
+keeps_days: 4
+freezes: true
+components:
+  protein:
+    - {food: boneless skinless chicken thighs, fdc: 173627, qty: 2.25 lb, scalable: true}
+  carb:
+    - {food: canned black beans drained, fdc: 2644285, qty: 300, packaged: true, scalable: true}
+  veg:
+    - {food: red bell pepper, fdc: 170108, qty: 880, scalable: true, min_g_per_serving: 150}
+    - {food: yellow onion, fdc: 170000, qty: 1 large}
+    - {food: zucchini, fdc: 169291, qty: 0.5 lb}
+    - {food: salsa verde, fdc: 171824, qty: 380}
+  sauce:
+    - {food: cumin, fdc: 170923, qty: 2 tsp}
+    - {food: garlic, fdc: 169230, qty: 4 clove}
+    - {food: olive oil, fdc: 171413, qty: 2 tbsp}
+    - {food: lime juice, fdc: 168156, qty: 2 tbsp}
+steps:
+  - {id: sear, do: "Season {boneless skinless chicken thighs} with {cumin}; sear in {olive oil} until browned both sides", minutes: 12, hands_on: 12, uses: {stovetop: 1}, technique: sear}
+  - {id: veg, do: "Slice {yellow onion}, {red bell pepper}, {zucchini}; soften in the same pan with {garlic}", minutes: 12, hands_on: 12, after: [sear], uses: {stovetop: 1}, technique: saute-soften}
+  - {id: braise, do: "Return chicken, add {salsa verde} and {canned black beans drained}; cover and simmer; shred or slice; finish with {lime juice}", minutes: 30, hands_on: 4, after: [veg], uses: {stovetop: 1}, technique: braise}
+  - {id: pack, do: "Portion by weight into containers", minutes: 10, hands_on: 10, after: [braise], technique: cool-and-store}
+tags: [chicken, mexican, braise, sear, easy]
+techniques: [knife-grip, shred-meat, season-and-taste]
+source: house recipe

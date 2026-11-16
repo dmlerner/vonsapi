@@ -1,0 +1,28 @@
+name: Sous-vide lemon-herb chicken thighs with pearled barley and green beans
+draft: true
+servings_basis: 4
+keeps_days: 4
+freezes: true
+components:
+  protein:
+    - {food: boneless skinless chicken thighs, fdc: 173627, qty: 2.25 lb, scalable: true}
+  veg:
+    - {food: green beans, fdc: 169961, qty: 1.5 lb, scalable: true, min_g_per_serving: 150}
+    - {food: red onion, fdc: 170000, qty: 1 medium}
+  carb:
+    - {food: pearled barley, fdc: 170284, qty: 150, packaged: false, note: "grams dry, pearled", scalable: true, optional: true}
+  sauce:
+    - {food: olive oil, fdc: 171413, qty: 3 tbsp}
+    - {food: lemon juice, fdc: 167747, qty: 3 tbsp}
+    - {food: garlic, fdc: 169230, qty: 4 clove}
+    - {food: dried oregano, fdc: 171328, qty: 2 tsp}
+steps:
+  - {id: bag, do: "Season {boneless skinless chicken thighs} with {garlic}, {dried oregano}, {lemon juice} and {olive oil}; bag, seal, marinate 30 min", minutes: 35, hands_on: 8, technique: marinate}
+  - {id: bath, do: "Sous vide the bag at 165 F (74 C) for 1.5 h; chill in ice water if not searing now", minutes: 90, hands_on: 3, after: [bag], uses: {sous_vide: 165F}, technique: sous-vide}
+  - {id: barley, do: "Simmer {pearled barley} in salted water until tender but chewy, about 30 min, drain", minutes: 35, hands_on: 3, uses: {stovetop: 1}, technique: cook-grains}
+  - {id: beans, do: "Trim {green beans}, slice {red onion}; blister in a hot skillet", minutes: 12, hands_on: 12, uses: {stovetop: 1}, technique: saute-soften}
+  - {id: sear, do: "Pat thighs very dry and sear skin side 1-2 min per side in a ripping-hot pan; slice", minutes: 8, hands_on: 8, after: [bath, barley, beans], uses: {stovetop: 1}, technique: sear}
+  - {id: pack, do: "Portion by weight into containers", minutes: 10, hands_on: 10, after: [sear], technique: cool-and-store}
+tags: [chicken, mediterranean, sous-vide, sear, marinate, knife-work, easy-moderate]
+techniques: [knife-grip, season-and-taste]
+source: house recipe

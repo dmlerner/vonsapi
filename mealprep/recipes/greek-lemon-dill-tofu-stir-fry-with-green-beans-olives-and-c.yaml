@@ -1,0 +1,121 @@
+name: Greek Lemon-Dill Tofu Stir-Fry with Green Beans, Olives and Cabbage
+servings_basis: 4
+keeps_days: 4
+freezes: false
+components:
+  protein:
+  - food: tofu firm raw prepared with calcium sulfate
+    fdc: 172475
+    qty: 960 g
+    scalable: true
+  - food: edamame frozen prepared
+    fdc: 168411
+    qty: 200 g
+    scalable: true
+  - food: feta cheese
+    fdc: 173420
+    qty: 60 g
+    scalable: true
+  veg:
+  - food: green beans
+    fdc: 169961
+    qty: 600 g
+    scalable: true
+  - food: cabbage
+    fdc: 169975
+    qty: 400 g
+    scalable: true
+  - food: tomatoes cherry
+    fdc: 170457
+    qty: 320 g
+    scalable: true
+  - food: onions yellow
+    fdc: 170000
+    qty: 160 g
+    scalable: true
+  - food: olives ripe canned
+    fdc: 169094
+    qty: 60 g
+    scalable: true
+  - food: dill weed fresh
+    fdc: 172233
+    qty: 15 g
+    scalable: true
+  sauce:
+  - food: olive oil
+    fdc: 171413
+    qty: 2 tbsp
+  - food: lemon juice
+    fdc: 167747
+    qty: 4 tbsp
+  - food: garlic
+    fdc: 169230
+    qty: 4 clove
+  - food: oregano dried
+    fdc: 171328
+    qty: 2 tsp
+  - food: salt
+    fdc: 173468
+    qty: 1 tsp
+  - food: black pepper
+    fdc: 170931
+    qty: 0.5 tsp
+steps:
+- id: s1
+  do: Press the {tofu firm raw prepared with calcium sulfate} between towels under a weight for 15 minutes, then cut into
+    2 cm cubes.
+  minutes: 15
+  hands_on: 5
+  technique: press-tofu
+- id: s2
+  do: Slice the {cabbage} into thin strips, trim and halve the {green beans}, slice the {onions yellow}, halve the {tomatoes
+    cherry}, mince the {garlic} and halve the {olives ripe canned}.
+  minutes: 12
+  hands_on: 12
+  technique: knife-slice
+- id: s3
+  do: Heat a large nonstick skillet or wok over high heat with 1 tbsp {olive oil}. Sear the tofu in two batches until golden
+    on most sides, about 6 minutes each, and set aside. Season with half the {salt} and {oregano dried}.
+  minutes: 14
+  hands_on: 12
+  technique: sear
+- id: s4
+  do: Add the remaining {olive oil} to the pan. Stir-fry the onion, green beans and cabbage over high heat for 7 minutes until
+    browned at the edges but still crisp.
+  minutes: 7
+  hands_on: 7
+  technique: sear
+- id: s5
+  do: Add the garlic and the {edamame frozen prepared} and stir-fry 1 minute. Add the tomatoes, olives and a splash of water
+    and cook 2 minutes until the tomatoes just soften.
+  minutes: 3
+  hands_on: 3
+  technique: sear
+- id: s6
+  do: Return the tofu to the pan with the {lemon juice}, remaining {salt}, {oregano dried} and {black pepper}. Toss 1 minute
+    to coat. Remove from heat.
+  minutes: 2
+  hands_on: 2
+  technique: season-and-taste
+- id: s7
+  do: Chop the {dill weed fresh} and crumble the {feta cheese}, then fold both in. Cool, then divide into 4 containers.
+  minutes: 10
+  hands_on: 4
+  technique: knife-dice
+- id: s8
+  do: Refrigerate for up to 4 days. Reheat in a skillet or microwave until hot, adding a splash of water.
+  minutes: 3
+  hands_on: 1
+  technique: cool-and-store
+tags:
+- greek
+- tofu
+- stir-fry
+- vegetarian
+- high-protein
+- low-carb
+source: 'mealprep draft: cuisine=greek; protein=tofu; technique=stir-fry'
+notes: 'DRAFT written by `mealprep draft` from the idea ''cuisine=greek; protein=tofu; technique=stir-fry''. The model wrote
+  ingredients, amounts and steps only; FDC ids and macros come from the nutrition DB. Review every flag, check amounts, then
+  remove `draft: true`.'
+status: candidate

@@ -1,0 +1,126 @@
+name: Mediterranean lemon-oregano tofu stir-fry with eggplant, olives and chickpeas
+servings_basis: 4
+keeps_days: 4
+freezes: false
+components:
+  protein:
+  - food: tofu raw firm prepared with calcium sulfate
+    fdc: 172475
+    qty: 900 g
+    scalable: true
+  - food: feta cheese
+    fdc: 173420
+    qty: 50 g
+    scalable: true
+  carb:
+  - food: chickpeas canned drained
+    fdc: 173800
+    qty: 200 g
+    scalable: true
+  veg:
+  - food: eggplant raw
+    fdc: 169228
+    qty: 400 g
+    scalable: true
+  - food: red sweet pepper raw
+    fdc: 170108
+    qty: 300 g
+    scalable: true
+  - food: cherry tomatoes raw
+    fdc: 170457
+    qty: 250 g
+    scalable: true
+  - food: onion red raw
+    fdc: 170000
+    qty: 150 g
+    scalable: true
+  - food: artichoke hearts canned
+    fdc: 169205
+    qty: 200 g
+    scalable: true
+    note: CHECK weak FDC match -> 'Artichokes, (globe or french), raw'
+  other:
+  - food: olives ripe canned
+    fdc: 169094
+    qty: 50 g
+  sauce:
+  - food: olive oil
+    fdc: 171413
+    qty: 2 tbsp
+  - food: lemon juice
+    fdc: 167747
+    qty: 3 tbsp
+  - food: garlic raw
+    fdc: 169230
+    qty: 5 clove
+  - food: oregano dried
+    fdc: 171328
+    qty: 2 tsp
+  - food: tomato paste
+    fdc: 170459
+    qty: 2 tbsp
+  - food: paprika
+    fdc: 171329
+    qty: 1 tsp
+  - food: salt
+    fdc: 173468
+    qty: 1 tsp
+  - food: parsley fresh
+    fdc: 170416
+    qty: 20 g
+steps:
+- id: s1
+  do: Press the {tofu raw firm prepared with calcium sulfate} between towels under a weight, then cut into 2 cm cubes.
+  minutes: 15
+  hands_on: 5
+  technique: press-tofu
+- id: s2
+  do: Cut the {eggplant raw}, {red sweet pepper raw} and {onion red raw} into bite-size pieces, halve the {cherry tomatoes
+    raw}, quarter the {artichoke hearts canned}, halve the {olives ripe canned}, and mince the {garlic raw}.
+  minutes: 10
+  hands_on: 10
+  technique: knife-mince
+- id: s3
+  do: Heat half the {olive oil} in a large nonstick wok or skillet over high heat. Sear the tofu with half the {salt} and
+    the {paprika} until golden on most sides, about 8 minutes. Move to a plate.
+  minutes: 10
+  hands_on: 8
+  technique: sear
+- id: s4
+  do: Add the remaining oil, then stir-fry the eggplant and onion over high heat until browned and tender, about 7 minutes.
+  minutes: 7
+  hands_on: 7
+  technique: sear
+- id: s5
+  do: Add the pepper and stir-fry 3 minutes. Add the garlic, {oregano dried} and {tomato paste} and stir 1 minute.
+  minutes: 4
+  hands_on: 4
+  technique: sear
+- id: s6
+  do: Add the tomatoes, artichokes, {chickpeas canned drained}, olives, the remaining salt and 3 tbsp water. Cook until the
+    tomatoes just begin to burst, about 3 minutes.
+  minutes: 3
+  hands_on: 3
+  technique: season-and-taste
+- id: s7
+  do: Return the tofu to the pan with the {lemon juice} and toss 1 minute. Take off the heat.
+  minutes: 2
+  hands_on: 2
+- id: s8
+  do: Fold in chopped {parsley fresh} and crumble the {feta cheese} on top. Cool, then divide into 4 containers and refrigerate.
+  minutes: 15
+  hands_on: 5
+  technique: knife-dice
+tags:
+- mediterranean
+- tofu
+- stir-fry
+- high-protein
+- dairy-light
+source: 'mealprep draft: cuisine=mediterranean; protein=tofu; technique=stir-fry'
+notes: 'DRAFT written by `mealprep draft` from the idea ''cuisine=mediterranean; protein=tofu; technique=stir-fry''. The model
+  wrote ingredients, amounts and steps only; FDC ids and macros come from the nutrition DB. Review every flag, check amounts,
+  then remove `draft: true`.
+
+  - artichoke hearts canned: CHECK weak FDC match -> ''Artichokes, (globe or french), raw'''
+status: candidate

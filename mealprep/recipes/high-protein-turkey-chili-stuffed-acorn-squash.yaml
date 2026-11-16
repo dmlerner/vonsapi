@@ -1,0 +1,130 @@
+name: High-Protein Turkey Chili Stuffed Acorn Squash
+servings_basis: 4
+keeps_days: 4
+freezes: true
+components:
+  veg:
+  - food: acorn squash
+    fdc: 168472
+    qty: 862 g
+    scalable: true
+  - food: onion
+    fdc: 170000
+    qty: 53 g
+    scalable: true
+  - food: garlic
+    fdc: 169230
+    qty: 6 g
+    scalable: true
+  - food: red bell pepper
+    fdc: 170108
+    qty: 300 g
+    scalable: true
+  - food: tomatoes canned with green chilies
+    fdc: 170106
+    qty: 283 g
+    scalable: true
+  - food: cilantro
+    fdc: 169997
+    qty: 10 g
+    scalable: true
+  protein:
+  - food: turkey ground 93% lean raw
+    fdc: 172850
+    qty: 950 g
+    scalable: true
+  carb:
+  - food: black beans canned
+    fdc: 175238
+    qty: 180 g
+    scalable: true
+  sauce:
+  - food: tomato sauce canned
+    fdc: 169074
+    qty: 122 g
+  - food: salt
+    fdc: 173468
+    qty: 3 g
+  - food: black pepper
+    fdc: 170931
+    qty: 1 g
+  - food: cumin
+    fdc: 170923
+    qty: 1.6 g
+  - food: chili powder
+    fdc: 171319
+    qty: 0.7 g
+  - food: paprika
+    fdc: 171329
+    qty: 0.6 g
+  - food: bay leaf
+    fdc: 170917
+    qty: 0.4 g
+  - food: olive oil
+    fdc: 171413
+    qty: 1 tsp
+  other:
+  - food: water
+    fdc: 174158
+    qty: 118 g
+  - food: cheddar cheese sharp
+    fdc: 170899
+    qty: 60 g
+steps:
+- id: s1
+  do: Preheat the oven to 400F and brush a baking sheet with {olive oil}.
+  minutes: 10
+  hands_on: 2
+- id: s2
+  do: Halve and seed the {acorn squash}, place cut side down on the baking sheet and bake until soft, 30 to 35 minutes.
+  minutes: 35
+  hands_on: 5
+  technique: roast-vegetables
+- id: s3
+  do: Meanwhile brown the {turkey ground 93% lean raw} in a large skillet over medium-high heat, breaking it up, and season
+    with {salt} and {black pepper}.
+  minutes: 10
+  hands_on: 10
+  technique: brown-ground-meat
+- id: s4
+  do: Dice the {red bell pepper}, {onion} and {garlic}, then add them to the cooked turkey and cook 3 to 4 minutes over medium
+    heat.
+  minutes: 5
+  hands_on: 5
+  technique: knife-dice
+- id: s5
+  do: Add {tomatoes canned with green chilies}, {tomato sauce canned}, {water}, drained {black beans canned}, {cumin}, {chili
+    powder}, {paprika} and {bay leaf}.
+  minutes: 2
+  hands_on: 2
+- id: s6
+  do: Cover and simmer over medium-low heat about 25 minutes, stirring occasionally. Remove the bay leaf.
+  minutes: 25
+  hands_on: 5
+  technique: simmer
+- id: s7
+  do: Flip the squash halves over and fill each with about a quarter of the chili, heaping it up. Serve any extra chili alongside.
+  minutes: 3
+  hands_on: 3
+- id: s8
+  do: Top with {cheddar cheese sharp} and bake until melted, about 5 minutes. Top with {cilantro}.
+  minutes: 5
+  hands_on: 1
+  technique: roast-vegetables
+- id: s9
+  do: Cool, then store each squash half with its chili in a container. Reheat covered in the microwave 2 to 3 minutes.
+  minutes: 15
+  hands_on: 5
+  technique: cool-and-store
+tags:
+- high-protein
+- turkey
+- chili
+- gluten-free
+- batch-cook
+source: https://www.skinnytaste.com/turkey-chili/
+notes: 'DRAFT adapted by `mealprep import --adapt` from the tested recipe at https://www.skinnytaste.com/turkey-chili/. The
+  model rescaled/swapped ingredients to hit the targets; FDC ids and macros come from the nutrition DB. Review every flag,
+  then remove `draft: true`.'
+source_kind: tested-adapted
+status: candidate

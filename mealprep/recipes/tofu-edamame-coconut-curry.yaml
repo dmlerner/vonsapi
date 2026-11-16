@@ -1,0 +1,31 @@
+name: Tofu and edamame curry with cauliflower
+draft: true
+servings_basis: 4
+keeps_days: 4
+freezes: true
+components:
+  protein:
+    - {food: extra firm tofu, fdc: 174290, qty: 700, scalable: true}
+  veg:
+    - {food: cauliflower, fdc: 169986, qty: 1100, scalable: true, min_g_per_serving: 150}
+    - {food: spinach, fdc: 168462, qty: 8 oz}
+    - {food: yellow onion, fdc: 170000, qty: 1 medium}
+    - {food: diced tomatoes canned, fdc: 170051, qty: 14 oz}
+  carb:
+    - {food: shelled edamame, fdc: 168411, qty: 450, scalable: true}
+    - {food: lentils red dry, fdc: 174284, qty: 100, note: "grams dry", scalable: true, optional: true}
+  sauce:
+    - {food: coconut milk canned, fdc: 170173, qty: 70, note: "about 1/3 can full-fat (or 2/3 can light); sized to keep sat fat under 10 g"}
+    - {food: curry powder, fdc: 170924, qty: 2 tbsp}
+    - {food: fresh ginger, fdc: 169231, qty: 1 tbsp}
+    - {food: garlic, fdc: 169230, qty: 4 clove}
+    - {food: olive oil, fdc: 171413, qty: 2 tbsp}
+steps:
+  - {id: press, do: "Press {extra firm tofu} 20 min, then cube it into 2 cm pieces", minutes: 25, hands_on: 8, technique: press-tofu}
+  - {id: bake, do: "Toss tofu with {olive oil} and half the {curry powder}; roast until golden", minutes: 30, hands_on: 3, after: [press], uses: {oven: 425}, technique: roast-vegetables}
+  - {id: base, do: "Soften {yellow onion}, {fresh ginger}, {garlic} with remaining {curry powder}; add {lentils red dry}, {diced tomatoes canned}, {coconut milk canned}, 2 cups water; simmer", minutes: 25, hands_on: 8, uses: {stovetop: 1}, technique: bloom-spices}
+  - {id: combine, do: "Add {cauliflower} florets; cook 10 min, then fold in baked tofu, {shelled edamame} and {spinach}", minutes: 12, hands_on: 4, after: [bake, base], uses: {stovetop: 1}, technique: simmer}
+  - {id: pack, do: "Portion by weight into containers", minutes: 10, hands_on: 10, after: [combine], technique: cool-and-store}
+tags: [vegetarian, tofu, press-and-roast, indian, curry, roast, easy-moderate]
+techniques: [knife-grip, season-and-taste]
+source: house recipe

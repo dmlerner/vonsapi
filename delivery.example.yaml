@@ -1,0 +1,12 @@
+# Copy to ~/.config/vons/delivery.yaml. Used by `vons slots` / `vons checkout`.
+slots:              # only used if google_oauth_client is set in config.yaml
+  earliest_hour: 9
+  latest_hour: 20
+  away_busy_hours: 10     # busy this many hours of a day (all-day event, travel) = not home
+  home_helpers: []        # calendar event titles naming someone who can take the delivery, e.g. [robin]
+  horizon_days: 7
+checkout:
+  tip: 0                  # driver tip in dollars; `vons checkout --place` refuses until set
+  slot_type: ONEHR        # ONEHR, TWOHR or FOURHR delivery windows
+  days: 3                 # days of slots to list, starting today
+  max_total:              # optional: refuse to place if the final total is above this

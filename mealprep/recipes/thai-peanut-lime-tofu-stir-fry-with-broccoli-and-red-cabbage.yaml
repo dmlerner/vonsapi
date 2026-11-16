@@ -1,0 +1,131 @@
+name: Thai peanut-lime tofu stir-fry with broccoli and red cabbage
+servings_basis: 4
+keeps_days: 4
+freezes: false
+components:
+  protein:
+  - food: tofu raw firm
+    fdc: 172475
+    qty: 1000 g
+    scalable: true
+  - food: egg whole raw
+    fdc: 171287
+    qty: 3 large
+    scalable: true
+  - food: edamame frozen prepared
+    fdc: 168411
+    qty: 150 g
+    scalable: true
+  veg:
+  - food: broccoli
+    fdc: 170379
+    qty: 500 g
+    scalable: true
+  - food: cabbage red raw
+    fdc: 169977
+    qty: 300 g
+    scalable: true
+  - food: carrots raw
+    fdc: 170393
+    qty: 150 g
+    scalable: true
+  - food: scallions raw
+    fdc: 170005
+    qty: 60 g
+    scalable: true
+  sauce:
+  - food: peanut butter powder
+    fdc: 174267
+    qty: 50 g
+  - food: soy sauce
+    fdc: 174277
+    qty: 3 tbsp
+  - food: lime juice
+    fdc: 168156
+    qty: 3 tbsp
+  - food: rice vinegar
+    fdc: 172237
+    qty: 1 tbsp
+  - food: honey
+    fdc: 169640
+    qty: 1 tbsp
+  - food: hot chili sauce sriracha
+    fdc: 171186
+    qty: 1 tbsp
+  - food: ginger root raw
+    fdc: 169231
+    qty: 15 g
+  - food: garlic raw
+    fdc: 169230
+    qty: 4 clove
+  - food: peanut oil
+    fdc: 172431
+    qty: 2 tsp
+  other:
+  - food: water
+    fdc: 174158
+    qty: 120 g
+steps:
+- id: s1
+  do: Press {tofu raw firm} between towels under a weight, then cut into 2 cm cubes.
+  minutes: 15
+  hands_on: 5
+  technique: press-tofu
+- id: s2
+  do: Whisk {peanut butter powder}, {soy sauce}, {lime juice}, {rice vinegar}, {honey}, {hot chili sauce sriracha} and {water}
+    into a smooth sauce.
+  minutes: 3
+  hands_on: 3
+  technique: season-and-taste
+- id: s3
+  do: Mince {garlic raw} and {ginger root raw}. Cut {broccoli} into small florets, shred {cabbage red raw}, cut {carrots raw}
+    into thin matchsticks and slice {scallions raw}.
+  minutes: 10
+  hands_on: 10
+  technique: knife-mince
+- id: s4
+  do: Heat a large nonstick skillet or wok on medium-high with half the {peanut oil}. Sear the tofu 8 minutes, turning, until
+    golden on most sides, then remove.
+  minutes: 9
+  hands_on: 8
+  technique: sear
+- id: s5
+  do: Add the remaining {peanut oil}. Stir-fry broccoli and carrot 4 minutes, adding a splash of water if it sticks.
+  minutes: 4
+  hands_on: 4
+  technique: sear
+- id: s6
+  do: Add cabbage, garlic and ginger and stir-fry 2 minutes until the cabbage just wilts but stays crisp.
+  minutes: 2
+  hands_on: 2
+  technique: sear
+- id: s7
+  do: Push the vegetables aside, crack in {egg whole raw}, scramble until set, then stir through.
+  minutes: 2
+  hands_on: 2
+- id: s8
+  do: Return the tofu, add {edamame frozen prepared} and the sauce. Toss 2 minutes until thick and coating everything, then
+    stir in the scallions.
+  minutes: 3
+  hands_on: 3
+- id: s9
+  do: Cool and divide into 4 containers. Refrigerate. Reheat 2 minutes in the microwave with a splash of water.
+  minutes: 15
+  hands_on: 3
+  technique: cool-and-store
+tags:
+- thai
+- tofu
+- stir-fry
+- peanut
+- high-protein
+- low-carb
+source: 'mealprep draft: cuisine=thai; protein=tofu; technique=stir-fry'
+notes: 'DRAFT written by `mealprep draft` from the idea ''cuisine=thai; protein=tofu; technique=stir-fry''. The model wrote
+  ingredients, amounts and steps only; FDC ids and macros come from the nutrition DB. Review every flag, check amounts, then
+  remove `draft: true`.
+
+  - peanut butter powder: CHECK weak FDC match -> ''Peanut butter with omega-3, creamy''
+
+  - hot chili sauce sriracha: CHECK weak FDC match -> ''Sauce, hot chile, sriracha'''
+status: candidate

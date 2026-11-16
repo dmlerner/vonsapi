@@ -1,0 +1,21 @@
+id: cook-grains
+name: Cooking grains and rice
+category: prep
+level: 1
+prerequisites: []
+summary: Cook whole grains (brown rice, farro, barley) to a chewy, intact, fluffy finish.
+why: Whole grains need more water and time than white rice because the bran slows water in. The ratio and a rest make the difference between fluffy and gluey.
+how:
+  - Rice cooker - rinse brown rice, add about 2 parts water to 1 part rice (or the cooker's brown mark) and start.
+  - Farro and barley - simmer like pasta in plenty of salted water, 25 to 40 minutes, taste for chew, drain.
+  - Let rice rest, covered, 10 minutes off heat, then fluff with a fork.
+  - Cool rapidly if saving (see cool-and-store); cooked rice is a common cause of food poisoning if left out.
+cues:
+  - Grains are tender with a slight chew at the center.
+  - No water pooling at the bottom for rice.
+mistakes:
+  - Lifting the lid repeatedly.
+  - Not salting the water.
+  - Leaving cooked rice on the counter for hours.
+sources:
+  - https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety

@@ -1,0 +1,137 @@
+name: High-protein crispy braised chicken thighs with cabbage and bacon
+servings_basis: 4
+keeps_days: 4
+freezes: true
+components:
+  protein:
+  - food: chicken thigh boneless skinless raw
+    fdc: 173627
+    qty: 1000 g
+    scalable: true
+  - food: bacon raw
+    fdc: 168277
+    qty: 80 g
+    scalable: true
+  sauce:
+  - food: salt
+    fdc: 173468
+    qty: 2 g
+  - food: black pepper
+    fdc: 170931
+    qty: 1 g
+  - food: vegetable oil
+    fdc: 172370
+    qty: 7 g
+  - food: whole grain mustard
+    fdc: 172234
+    qty: 27 g
+  - food: apple cider vinegar
+    fdc: 173469
+    qty: 120 g
+  - food: chicken broth low sodium
+    fdc: 174536
+    qty: 720 g
+  - food: sugar
+    fdc: 169655
+    qty: 20 g
+  - food: thyme fresh
+    fdc: 170938
+    qty: 6 g
+  - food: bay leaf
+    fdc: 170917
+    qty: 2 g
+  veg:
+  - food: onion
+    fdc: 170000
+    qty: 150 g
+    scalable: true
+  - food: cabbage
+    fdc: 169975
+    qty: 800 g
+    scalable: true
+  - food: brussels sprouts
+    fdc: 170383
+    qty: 300 g
+    scalable: true
+  other:
+  - food: butter unsalted
+    fdc: 173410
+    qty: 14 g
+steps:
+- id: s1
+  do: Heat oven to 350°F (180°C) with the rack in the center.
+  minutes: 10
+  hands_on: 1
+- id: s2
+  do: Pat {chicken thigh boneless skinless raw} dry and season with {salt} and {black pepper}.
+  minutes: 3
+  hands_on: 3
+  technique: season-and-taste
+- id: s3
+  do: Heat {vegetable oil} in a large straight-sided oven-safe sauté pan over medium-high heat until shimmering.
+  minutes: 3
+  hands_on: 1
+  technique: saute-soften
+- id: s4
+  do: Sear the chicken in batches, well-browned on the first side (about 6 minutes), then 2 minutes on the second side. Move
+    to a plate.
+  minutes: 16
+  hands_on: 14
+  technique: sear
+- id: s5
+  do: Add {bacon raw} to the pan and cook, stirring, until lightly browned, about 3 minutes. Pour off all but about 1 tbsp
+    of fat.
+  minutes: 4
+  hands_on: 4
+- id: s6
+  do: Add {onion} and cook until softened and starting to brown, about 4 minutes.
+  minutes: 4
+  hands_on: 4
+  technique: saute-soften
+- id: s7
+  do: Add {cabbage} and {brussels sprouts} and cook, stirring, until starting to brown, about 5 minutes.
+  minutes: 5
+  hands_on: 5
+  technique: sear
+- id: s8
+  do: Stir in {whole grain mustard} and {apple cider vinegar}, scraping up the browned bits from the bottom of the pan.
+  minutes: 2
+  hands_on: 2
+- id: s9
+  do: Add {chicken broth low sodium}, {sugar}, {bay leaf} and {thyme fresh}, then bring to a simmer.
+  minutes: 4
+  hands_on: 2
+  technique: simmer
+- id: s10
+  do: Nestle the chicken back into the pan so most of it is submerged. Braise uncovered in the oven until the chicken is tender
+    and the liquid has reduced by about half, about 45 minutes.
+  minutes: 45
+  hands_on: 2
+  technique: braise
+- id: s11
+  do: Remove the bay leaf and thyme stems. Stir {butter unsalted} into the sauce and season with more salt and pepper to taste.
+  minutes: 3
+  hands_on: 3
+  technique: season-and-taste
+- id: s12
+  do: Cool and divide into 4 airtight containers with the chicken on top of the cabbage. Reheat gently, covered, in a microwave
+    or skillet.
+  minutes: 20
+  hands_on: 8
+  technique: cool-and-store
+tags:
+- braise
+- one-pan
+- high-protein
+- low-carb
+- oven
+source: https://www.seriouseats.com/braised-chicken-thighs-cabbage-bacon-recipe
+notes: 'DRAFT adapted by `mealprep import --adapt` from the tested recipe at https://www.seriouseats.com/braised-chicken-thighs-cabbage-bacon-recipe.
+  The model rescaled/swapped ingredients to hit the targets; FDC ids and macros come from the nutrition DB. Review every flag,
+  then remove `draft: true`.
+
+  - bacon raw: CHECK weak FDC match -> ''Taro, raw''
+
+  - whole grain mustard: CHECK weak FDC match -> ''Oil, mustard'''
+source_kind: tested-adapted
+status: candidate

@@ -1,0 +1,26 @@
+id: broil-char
+name: Broiling and charring
+category: heat
+level: 2
+prerequisites: []
+summary: Use intense overhead heat to crisp or char the surface in a few minutes.
+why: The broiler gives grill-like browning and crisp edges quickly. It is great for shredded meat, or marinated chicken cooked on a rack, where you want crunchy edges.
+how:
+  - Put the rack 4 to 6 inches from the element and preheat the broiler for 5 minutes (or use the high oven the recipe specifies).
+  - Spread food in a single layer on a rack-lined pan so the heat reaches all sides.
+  - Stay near the oven and look every 2 minutes. Turn or stir once.
+  - Pull when the edges are dark but not black.
+cues:
+  - Edges blister and darken, with smoke of browned food.
+  - Small dark spots (char) are good; black and bitter is not.
+mistakes:
+  - "Walking away: it goes from charred to burnt in seconds."
+  - Sugary marinades burn early; add them late.
+doneness:
+  - food: chicken pieces
+    safe_kind: poultry
+    safe_f: 165
+    quality_f: "thighs 175-185 F for tender texture (quality target, not a safety minimum)"
+    note: Chunks can char before the center is done; check the biggest piece.
+sources:
+  - https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-minimum-internal-temperature

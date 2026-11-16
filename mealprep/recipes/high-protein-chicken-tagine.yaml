@@ -1,0 +1,156 @@
+name: High-Protein Chicken Tagine
+servings_basis: 4
+keeps_days: 4
+freezes: true
+components:
+  protein:
+  - food: chicken thigh boneless skinless raw
+    fdc: 173627
+    qty: 900 g
+    scalable: true
+  - food: chickpeas canned
+    fdc: 173800
+    qty: 250 g
+    scalable: true
+  other:
+  - food: apricots dried
+    fdc: 173941
+    qty: 60 g
+  - food: lemon peel
+    fdc: 167749
+    qty: 10 g
+  - food: olives ripe canned
+    fdc: 169094
+    qty: 80 g
+  - food: almonds
+    fdc: 2262074
+    qty: 25 g
+  sauce:
+  - food: olive oil
+    fdc: 171413
+    qty: 14 g
+  - food: salt
+    fdc: 173468
+    qty: 6 g
+  - food: cinnamon ground
+    fdc: 171320
+    qty: 2 g
+  - food: cumin seed ground
+    fdc: 170923
+    qty: 1.1 g
+  - food: ginger ground
+    fdc: 170926
+    qty: 1 g
+  - food: black pepper
+    fdc: 170931
+    qty: 1.2 g
+  - food: allspice ground
+    fdc: 171315
+    qty: 0.7 g
+  - food: coriander seed ground
+    fdc: 170922
+    qty: 0.4 g
+  - food: cloves ground
+    fdc: 171321
+    qty: 0.15 g
+  - food: chicken broth
+    fdc: 174536
+    qty: 400 g
+  veg:
+  - food: onion
+    fdc: 170000
+    qty: 150 g
+    scalable: true
+  - food: garlic
+    fdc: 169230
+    qty: 4 g
+    scalable: true
+  - food: tomatoes crushed canned
+    fdc: 170501
+    qty: 600 g
+    scalable: true
+  - food: red bell pepper
+    fdc: 170108
+    qty: 400 g
+    scalable: true
+  - food: cauliflower
+    fdc: 169986
+    qty: 500 g
+    scalable: true
+  - food: coriander leaves fresh
+    fdc: 169997
+    qty: 10 g
+    scalable: true
+steps:
+- id: s1
+  do: Cover the {apricots dried} with boiling water and soak 30 minutes, then drain and halve them.
+  minutes: 30
+  hands_on: 3
+  technique: simmer
+- id: s2
+  do: Cut the {chicken thigh boneless skinless raw} into large chunks and season with half of the {salt}.
+  minutes: 5
+  hands_on: 5
+  technique: season-and-taste
+- id: s3
+  do: Chop the {onion}, mince the {garlic}, chop the {red bell pepper} and cut the {cauliflower} into florets. Chop the {lemon
+    peel}, halve the {olives ripe canned} and drain the {chickpeas canned}.
+  minutes: 10
+  hands_on: 10
+  technique: knife-dice
+- id: s4
+  do: Heat the {olive oil} in a large deep pot over high heat. Brown the chicken in two batches, about 4 minutes per batch,
+    and move to a plate.
+  minutes: 10
+  hands_on: 10
+  technique: sear
+- id: s5
+  do: Lower the heat to medium. Cook the onion and bell pepper 4 minutes, then add the garlic for 1 minute.
+  minutes: 5
+  hands_on: 5
+- id: s6
+  do: Stir in the {cinnamon ground}, {cumin seed ground}, {ginger ground}, {black pepper}, {allspice ground}, {coriander seed
+    ground} and {cloves ground} for 30 seconds.
+  minutes: 1
+  hands_on: 1
+- id: s7
+  do: Add the {tomatoes crushed canned}, {chicken broth}, chickpeas, apricots, lemon peel and the remaining salt. Return the
+    chicken to the pot and bring to a simmer.
+  minutes: 5
+  hands_on: 2
+  technique: season-and-taste
+- id: s8
+  do: Cover and simmer 10 minutes, then add the cauliflower, and simmer uncovered about 20 more minutes until the chicken
+    is at least 74C/165F and the sauce is thick.
+  minutes: 30
+  hands_on: 3
+  technique: simmer
+- id: s9
+  do: Toast the {almonds} in a dry pan 3 minutes and roughly chop. Stir the olives into the tagine and rest 5 minutes.
+  minutes: 8
+  hands_on: 4
+  technique: knife-dice
+- id: s10
+  do: Divide into 4 containers and top with the almonds and the {coriander leaves fresh}. Cool before refrigerating.
+  minutes: 10
+  hands_on: 5
+  technique: cool-and-store
+tags:
+- moroccan
+- braise
+- one-pot
+- high-protein
+- gluten-free
+- dairy-free
+source: https://www.recipetineats.com/chicken-tagine/
+notes: 'DRAFT adapted by `mealprep import --adapt` from the tested recipe at https://www.recipetineats.com/chicken-tagine/.
+  The model rescaled/swapped ingredients to hit the targets; FDC ids and macros come from the nutrition DB. Review every flag,
+  then remove `draft: true`.
+
+  - allspice ground: CHECK weak FDC match -> ''Spices, allspice, ground''
+
+  - coriander seed ground: CHECK weak FDC match -> ''Spices, coriander seed''
+
+  - cloves ground: CHECK weak FDC match -> ''Spices, cloves, ground'''
+source_kind: tested-adapted
+status: candidate

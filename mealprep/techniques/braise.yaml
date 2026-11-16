@@ -1,0 +1,34 @@
+id: braise
+name: Braising
+category: heat
+level: 2
+prerequisites: [sear]
+summary: Cook tough cuts slowly, partly covered in liquid, in a low oven or on a low simmer until they fall apart.
+why: Chuck, shoulder and thighs are full of collagen. Held around 180 to 205 F for hours, collagen turns to gelatin, which makes the meat tender and the liquid silky. Fast boiling toughens it instead.
+how:
+  - Sear the meat first (see sear) and cook aromatics in the fond.
+  - Add liquid to come about halfway up the meat, bring to a bare simmer, cover.
+  - Cook at 300 to 325 F in the oven (steadier than the stovetop), or on the lowest stovetop heat. Bubbles should be lazy.
+  - Test with a fork. It should slide in and twist easily. If it resists, give it another 20 to 30 minutes.
+  - Put in vegetables that need less time in the last 30 to 45 minutes.
+cues:
+  - Meat yields to a fork and shreds with little pressure.
+  - Liquid is glossy and has body.
+  - Barely moving bubbles, not a rolling boil.
+mistakes:
+  - Boiling hard (tough, stringy meat).
+  - Pulling it too soon; tough braised meat is usually under-cooked, not over-cooked.
+  - Too much liquid, which dilutes flavor.
+doneness:
+  - food: beef chuck, pork shoulder (braise)
+    safe_kind: whole-cut
+    safe_f: 145
+    quality_f: "195-205 F for fork-tender (quality target, not a safety minimum)"
+    note: Safe long before tender; it is the collagen that sets the time, so judge by the fork.
+  - food: chicken thighs (braise)
+    safe_kind: poultry
+    safe_f: 165
+    quality_f: "thighs 175-185 F for tender texture (quality target, not a safety minimum)"
+    note: Unlike breast, thighs improve past 165 F.
+sources:
+  - https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-minimum-internal-temperature

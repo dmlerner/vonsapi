@@ -1,0 +1,128 @@
+name: High-Protein Pulled Pork Carnitas Quesadillas
+servings_basis: 4
+keeps_days: 4
+freezes: true
+components:
+  protein:
+  - food: pork tenderloin raw
+    fdc: 168249
+    qty: 900 g
+    scalable: true
+  other:
+  - food: mozzarella cheese part skim
+    fdc: 170847
+    qty: 140 g
+  - food: black beans canned
+    fdc: 175238
+    qty: 150 g
+  - food: butter
+    fdc: 173410
+    qty: 10 g
+  carb:
+  - food: corn tortillas
+    fdc: 175036
+    qty: 120 g
+    scalable: true
+  veg:
+  - food: corn kernels frozen
+    fdc: 169217
+    qty: 70 g
+    scalable: true
+  - food: red bell pepper
+    fdc: 170108
+    qty: 450 g
+    scalable: true
+  - food: onion
+    fdc: 170000
+    qty: 220 g
+    scalable: true
+  - food: cabbage
+    fdc: 169975
+    qty: 200 g
+    scalable: true
+  sauce:
+  - food: olive oil
+    fdc: 171413
+    qty: 20 g
+  - food: brown sugar
+    fdc: 168833
+    qty: 8 g
+  - food: balsamic vinegar
+    fdc: 172241
+    qty: 16 g
+  - food: salt
+    fdc: 173468
+    qty: 4 g
+  - food: black pepper
+    fdc: 170931
+    qty: 1 g
+steps:
+- id: s1
+  do: Place {pork tenderloin raw} in a pot, add half the {salt} and half the {black pepper}, and cover with water. Simmer
+    gently, covered, until very tender.
+  minutes: 60
+  hands_on: 5
+  technique: season-and-taste
+- id: s2
+  do: Lift out the pork and shred it with two forks. Keep a splash of the cooking liquid to moisten it.
+  minutes: 10
+  hands_on: 10
+  technique: shred-meat
+- id: s3
+  do: Melt {butter} in a large fry pan over medium heat. Add sliced {onion} and cook, stirring now and then, for 7 minutes.
+  minutes: 7
+  hands_on: 3
+  technique: knife-slice
+- id: s4
+  do: Add {brown sugar}, {balsamic vinegar} and a pinch of the remaining {salt}. Cook 5 more minutes until sticky and caramelised.
+    Set aside.
+  minutes: 5
+  hands_on: 2
+  technique: sear
+- id: s5
+  do: Heat half the {olive oil} in a large pan over high heat. Press the shredded pork into the pan and cook until the underside
+    is golden and crisp, without flipping. Remove.
+  minutes: 5
+  hands_on: 4
+  technique: shred-meat
+- id: s6
+  do: Slice {red bell pepper} and {cabbage} thinly. Rinse and drain {black beans canned}. Mix with {corn kernels frozen} and
+    the caramelised onion.
+  minutes: 8
+  hands_on: 8
+  technique: knife-slice
+- id: s7
+  do: Lay out the {corn tortillas}, warming them briefly so they fold without cracking. Scatter {mozzarella cheese part skim}
+    over half of each.
+  minutes: 3
+  hands_on: 3
+- id: s8
+  do: Top with the crisp pork and the vegetable and bean mix. Season with the remaining {black pepper} and {salt}, then fold
+    in half.
+  minutes: 5
+  hands_on: 5
+  technique: season-and-taste
+- id: s9
+  do: Cool completely, then pack in containers in single layers with paper between. Refrigerate for up to 4 days, or wrap
+    tightly and freeze.
+  minutes: 15
+  hands_on: 5
+  technique: cool-and-store
+- id: s10
+  do: To serve, heat the rest of the {olive oil} in a pan over medium-high heat. Cook the quesadillas about 2 minutes per
+    side until browned and hot through. Stir-fry any extra filling alongside. Defrost frozen ones first.
+  minutes: 6
+  hands_on: 6
+  technique: sear
+tags:
+- mexican
+- quesadilla
+- high-protein
+- pork
+- freezer-friendly
+source: https://www.recipetineats.com/pulled-pork/
+notes: 'DRAFT adapted by `mealprep import --adapt` from the tested recipe at https://www.recipetineats.com/pulled-pork/. The
+  model rescaled/swapped ingredients to hit the targets; FDC ids and macros come from the nutrition DB. Review every flag,
+  then remove `draft: true`.'
+source_kind: tested-adapted
+status: candidate

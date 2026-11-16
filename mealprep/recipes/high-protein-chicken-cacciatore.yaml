@@ -1,0 +1,150 @@
+name: High-Protein Chicken Cacciatore
+servings_basis: 4
+keeps_days: 4
+freezes: true
+components:
+  protein:
+  - food: chicken thigh boneless skinless raw
+    fdc: 173627
+    qty: 800 g
+    scalable: true
+  - food: chicken drumstick skinless raw
+    fdc: 172373
+    qty: 500 g
+    scalable: true
+  sauce:
+  - food: salt
+    fdc: 173468
+    qty: 4 g
+  - food: black pepper
+    fdc: 170931
+    qty: 1.2 g
+  - food: olive oil
+    fdc: 171413
+    qty: 14 g
+  - food: tomato paste
+    fdc: 170459
+    qty: 88 g
+  - food: chicken broth
+    fdc: 174536
+    qty: 500 g
+  - food: oregano dried
+    fdc: 171328
+    qty: 1 g
+  - food: rosemary fresh
+    fdc: 171333
+    qty: 2 g
+  - food: bay leaf
+    fdc: 170917
+    qty: 1 g
+  veg:
+  - food: onion
+    fdc: 170000
+    qty: 200 g
+    scalable: true
+  - food: garlic
+    fdc: 169230
+    qty: 9 g
+    scalable: true
+  - food: mushrooms white
+    fdc: 169251
+    qty: 300 g
+    scalable: true
+  - food: red bell pepper
+    fdc: 170108
+    qty: 400 g
+    scalable: true
+  - food: tomatoes crushed canned
+    fdc: 170501
+    qty: 400 g
+    scalable: true
+  other:
+  - food: anchovy fillets canned in oil
+    fdc: 174183
+    qty: 25 g
+  - food: red wine
+    fdc: 173190
+    qty: 176 g
+  - food: olives ripe canned
+    fdc: 169094
+    qty: 64 g
+  carb:
+  - food: cannellini beans canned
+    fdc: 2644287
+    qty: 400 g
+    scalable: true
+steps:
+- id: s1
+  do: Pat {chicken thigh boneless skinless raw} and {chicken drumstick skinless raw} dry and season both sides with {salt}
+    and {black pepper}.
+  minutes: 5
+  hands_on: 5
+  technique: season-and-taste
+- id: s2
+  do: Heat {olive oil} in a large deep heavy pan over high heat and brown the thighs about 3 minutes per side, then the drumsticks
+    about 1.5 minutes per side. Move the chicken to a tray.
+  minutes: 12
+  hands_on: 12
+  technique: sear
+- id: s3
+  do: Lower the heat to medium. Add {onion}, {rosemary fresh}, {bay leaf} and {oregano dried} and cook 3 minutes until the
+    onion softens.
+  minutes: 3
+  hands_on: 3
+  technique: saute-soften
+- id: s4
+  do: Clear a space in the middle, add {anchovy fillets canned in oil} and {garlic}, mash the anchovies and cook until the
+    garlic is light golden, then stir in.
+  minutes: 2
+  hands_on: 2
+- id: s5
+  do: Turn the heat to high, add {mushrooms white} and {red bell pepper} and stir about 5 minutes until the mushroom water
+    evaporates.
+  minutes: 5
+  hands_on: 5
+- id: s6
+  do: Add {tomato paste} and cook 2 minutes to remove the sour flavour.
+  minutes: 2
+  hands_on: 2
+- id: s7
+  do: Add {red wine}, simmer until reduced by about 75%.
+  minutes: 5
+  hands_on: 2
+  technique: simmer
+- id: s8
+  do: Add {chicken broth} and {tomatoes crushed canned} and bring to a simmer.
+  minutes: 4
+  hands_on: 1
+  technique: simmer
+- id: s9
+  do: Return the chicken to the sauce with its tray juices, cover, and simmer energetically over medium heat for 20 minutes.
+  minutes: 20
+  hands_on: 2
+  technique: simmer
+- id: s10
+  do: Drain and rinse {cannellini beans canned}. Uncover, add the beans and {olives ripe canned}, and simmer 10 minutes until
+    the sauce thickens. Remove the bay leaf.
+  minutes: 10
+  hands_on: 2
+  technique: simmer
+- id: s11
+  do: Cool, divide into 4 containers with plenty of sauce, and refrigerate. Reheat gently with a splash of water.
+  minutes: 20
+  hands_on: 5
+  technique: cool-and-store
+tags:
+- italian
+- braise
+- high-protein
+- one-pot
+- freezer-friendly
+source: https://www.recipetineats.com/chicken-cacciatore/
+notes: 'DRAFT adapted by `mealprep import --adapt` from the tested recipe at https://www.recipetineats.com/chicken-cacciatore/.
+  The model rescaled/swapped ingredients to hit the targets; FDC ids and macros come from the nutrition DB. Review every flag,
+  then remove `draft: true`.
+
+  - anchovy fillets canned in oil: CHECK weak FDC match -> ''Fish, anchovy, european, canned in oil, drained solids''
+
+  - cannellini beans canned: CHECK weak FDC match -> ''Chili with beans, canned'''
+source_kind: tested-adapted
+status: candidate

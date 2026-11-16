@@ -1,0 +1,18 @@
+id: knife-slice
+name: Slicing, planks, wedges and cubes
+category: knife
+level: 1
+prerequisites: [knife-grip]
+summary: Cut vegetables and meat to a chosen even thickness, such as planks, wedges or chunks.
+why: Thickness decides cooking time. Matching thickness within a pan, or across pans, means everything is done at once.
+how:
+  - Make one flat face first so the piece sits stable.
+  - Cut in the shape the recipe calls for (planks 1.5 cm, wedges through the core, chunks 4 to 5 cm for braising) and keep them the same size.
+  - Cut meat across the grain after cooking, so the slices are tender.
+  - Cut denser vegetables (sweet potato, carrot) smaller than softer ones (pepper, zucchini) when they go in the same pan.
+cues:
+  - A pile of pieces that look like siblings.
+mistakes:
+  - Big pieces and tiny pieces on the same sheet pan.
+  - Cutting meat along the grain, which makes it chewy.
+sources: []

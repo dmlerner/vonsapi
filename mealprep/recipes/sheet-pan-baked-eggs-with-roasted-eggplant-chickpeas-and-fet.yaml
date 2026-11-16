@@ -1,0 +1,144 @@
+name: Sheet-Pan Baked Eggs with Roasted Eggplant, Chickpeas and Feta, Lemon-Dill Yogurt
+servings_basis: 4
+keeps_days: 4
+freezes: false
+components:
+  protein:
+  - food: egg whole raw fresh
+    fdc: 171287
+    qty: 12 large
+    scalable: true
+  - food: egg white raw fresh
+    fdc: 172183
+    qty: 600 g
+    scalable: true
+  - food: feta cheese
+    fdc: 173420
+    qty: 80 g
+    scalable: true
+  carb:
+  - food: chickpeas canned
+    fdc: 173800
+    qty: 480 g
+    scalable: true
+  veg:
+  - food: eggplant
+    fdc: 169228
+    qty: 700 g
+    scalable: true
+  - food: tomatoes red cherry
+    fdc: 170457
+    qty: 300 g
+    scalable: true
+  - food: onion red
+    fdc: 170000
+    qty: 150 g
+    scalable: true
+  other:
+  - food: olives kalamata
+    fdc: 169094
+    qty: 40 g
+  sauce:
+  - food: olive oil
+    fdc: 171413
+    qty: 2 tbsp
+  - food: cumin seed ground
+    fdc: 170923
+    qty: 2 tsp
+  - food: oregano dried
+    fdc: 171328
+    qty: 2 tsp
+  - food: garlic
+    fdc: 169230
+    qty: 4 clove
+  - food: salt
+    fdc: 173468
+    qty: 1.5 tsp
+  - food: black pepper
+    fdc: 170931
+    qty: 1 tsp
+  - food: yogurt greek plain nonfat
+    fdc: 170894
+    qty: 200 g
+  - food: lemon juice
+    fdc: 167747
+    qty: 3 tbsp
+  - food: dill weed fresh
+    fdc: 172233
+    qty: 15 g
+steps:
+- id: s1
+  do: Heat oven to 425 F and line a large rimmed sheet pan with parchment.
+  minutes: 10
+  hands_on: 2
+  technique: roast-vegetables
+- id: s2
+  do: Cut {eggplant} into 2 cm cubes, quarter {tomatoes red cherry} if large, and slice {onion red} into wedges.
+  minutes: 8
+  hands_on: 8
+  technique: knife-dice
+- id: s3
+  do: Drain and rinse {chickpeas canned}, then pat dry.
+  minutes: 2
+  hands_on: 2
+  technique: dry-the-surface
+- id: s4
+  do: Toss the eggplant, tomatoes, onion and chickpeas on the pan with {olive oil}, {cumin seed ground}, half the {oregano
+    dried}, half the {salt} and the {black pepper}. Mince 2 clove of {garlic} and stir it in.
+  minutes: 4
+  hands_on: 4
+  technique: season-and-taste
+- id: s5
+  do: Roast for 25 minutes, stirring once, until the eggplant is browned and tender.
+  minutes: 25
+  hands_on: 2
+  technique: roast-vegetables
+- id: s6
+  do: Whisk {egg white raw fresh} with the remaining oregano and a pinch of salt. Pour it evenly over the hot vegetables and
+    scatter {olives kalamata} on top.
+  minutes: 3
+  hands_on: 3
+  technique: season-and-taste
+- id: s7
+  do: Bake 6 minutes until the whites are just starting to set.
+  minutes: 6
+  hands_on: 0
+  technique: roast-vegetables
+- id: s8
+  do: Crack {egg whole raw fresh} over the pan in 12 spots, sprinkle with the remaining salt and crumble {feta cheese} on
+    top.
+  minutes: 3
+  hands_on: 3
+  technique: season-and-taste
+- id: s9
+  do: Bake 10 to 12 minutes more until the yolks are fully set, since firm yolks reheat best.
+  minutes: 12
+  hands_on: 0
+  technique: roast-vegetables
+- id: s10
+  do: Mince the remaining 2 clove of {garlic} and chop {dill weed fresh}. Stir both into {yogurt greek plain nonfat} with
+    {lemon juice} and a pinch of salt.
+  minutes: 4
+  hands_on: 4
+  technique: knife-mince
+- id: s11
+  do: Cool the pan 15 minutes, cut into 4 portions with 3 eggs each, and pack with a quarter of the yogurt sauce in a separate
+    small container. Reheat in the microwave at 70% power for 2 minutes.
+  minutes: 20
+  hands_on: 8
+  technique: cool-and-store
+tags:
+- mediterranean
+- sheet-pan
+- eggs
+- high-protein
+- meal-prep
+source: 'mealprep draft: cuisine=mediterranean; protein=eggs; technique=sheet-pan'
+notes: 'DRAFT written by `mealprep draft` from the idea ''cuisine=mediterranean; protein=eggs; technique=sheet-pan''. The
+  model wrote ingredients, amounts and steps only; FDC ids and macros come from the nutrition DB. Review every flag, check
+  amounts, then remove `draft: true`.
+
+  - tomatoes red cherry: CHECK weak FDC match -> ''Tomatoes, red, ripe, raw, year round average''
+
+  - olives kalamata: CHECK weak FDC match -> ''Olive loaf, pork'''
+status: candidate

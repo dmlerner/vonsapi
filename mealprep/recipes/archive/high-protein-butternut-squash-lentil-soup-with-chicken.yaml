@@ -1,0 +1,123 @@
+name: High-protein Butternut Squash Lentil Soup with Chicken
+servings_basis: 4
+keeps_days: 4
+freezes: true
+components:
+  sauce:
+  - food: olive oil
+    fdc: 171413
+    qty: 25 g
+  - food: tomato paste
+    fdc: 170459
+    qty: 32 g
+  - food: vegetable broth
+    fdc: 171583
+    qty: 1200 g
+  - food: salt
+    fdc: 173468
+    qty: 4 g
+  - food: black pepper
+    fdc: 170931
+    qty: 1 g
+  - food: bay leaf
+    fdc: 170917
+    qty: 0.5 g
+  veg:
+  - food: onion
+    fdc: 170000
+    qty: 150 g
+    scalable: true
+  - food: carrots
+    fdc: 170393
+    qty: 100 g
+    scalable: true
+  - food: celery
+    fdc: 169988
+    qty: 64 g
+    scalable: true
+  - food: leeks
+    fdc: 169246
+    qty: 178 g
+    scalable: true
+  - food: butternut squash
+    fdc: 169295
+    qty: 454 g
+    scalable: true
+  - food: kale
+    fdc: 168421
+    qty: 200 g
+    scalable: true
+  carb:
+  - food: lentils
+    fdc: 172420
+    qty: 100 g
+    scalable: true
+  protein:
+  - food: chicken breast raw
+    fdc: 171077
+    qty: 900 g
+    scalable: true
+  other:
+  - food: parmesan cheese
+    fdc: 171247
+    qty: 40 g
+steps:
+- id: s1
+  do: Dice {onion}, {carrots}, {celery} and {leeks}; cube {butternut squash}; strip and chop {kale}; cut {chicken breast raw}
+    into 4 cm chunks.
+  minutes: 15
+  hands_on: 15
+  technique: knife-dice
+- id: s2
+  do: Heat a heavy pot or Dutch oven over medium heat, then add {olive oil}.
+  minutes: 2
+  hands_on: 2
+- id: s3
+  do: Add {onion}, {carrots}, {leeks} and {celery}, reduce heat and cook 4 to 5 minutes, stirring.
+  minutes: 5
+  hands_on: 5
+- id: s4
+  do: Stir in {tomato paste} and cook 2 minutes.
+  minutes: 2
+  hands_on: 2
+- id: s5
+  do: Add {vegetable broth}, {bay leaf} and {lentils} and bring to a boil.
+  minutes: 5
+  hands_on: 1
+  technique: simmer
+- id: s6
+  do: Reduce heat, cover and simmer until lentils are halfway cooked, 20 minutes.
+  minutes: 20
+  hands_on: 0
+  technique: cook-grains
+- id: s7
+  do: Add {butternut squash} and {chicken breast raw}, cover and simmer gently until the squash is tender and the chicken
+    is cooked through, about 15 to 18 minutes.
+  minutes: 18
+  hands_on: 2
+  technique: simmer
+- id: s8
+  do: Lift out the chicken, shred it with two forks and return it to the pot; discard the {bay leaf}.
+  minutes: 4
+  hands_on: 4
+  technique: shred-meat
+- id: s9
+  do: Add {kale} and cook 7 minutes until tender.
+  minutes: 7
+  hands_on: 1
+- id: s10
+  do: Season with {salt} and {black pepper}. Portion into 4 containers and grate {parmesan cheese} over each when reheating.
+  minutes: 5
+  hands_on: 5
+  technique: season-and-taste
+tags:
+- soup
+- high-protein
+- batch
+- one-pot
+source: https://www.skinnytaste.com/lentil-soup/
+notes: 'DRAFT adapted by `mealprep import --adapt` from the tested recipe at https://www.skinnytaste.com/lentil-soup/. The
+  model rescaled/swapped ingredients to hit the targets; FDC ids and macros come from the nutrition DB. Review every flag,
+  then remove `draft: true`.'
+source_kind: tested-adapted
+status: candidate

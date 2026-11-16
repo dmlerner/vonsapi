@@ -1,0 +1,116 @@
+name: High-Protein Sheet Pan Honey Mustard Chicken and Veggies
+servings_basis: 4
+keeps_days: 4
+freezes: false
+components:
+  protein:
+  - food: chicken thigh boneless skinless raw
+    fdc: 173627
+    qty: 1000 g
+    scalable: true
+  veg:
+  - food: green beans
+    fdc: 169961
+    qty: 450 g
+    scalable: true
+  - food: brussels sprouts
+    fdc: 170383
+    qty: 200 g
+    scalable: true
+  - food: carrots
+    fdc: 170393
+    qty: 250 g
+    scalable: true
+  - food: red onion
+    fdc: 170000
+    qty: 200 g
+    scalable: true
+  carb:
+  - food: red potatoes
+    fdc: 170029
+    qty: 300 g
+    scalable: true
+  sauce:
+  - food: mayonnaise
+    fdc: 2758986
+    qty: 40 g
+  - food: greek yogurt plain nonfat
+    fdc: 170894
+    qty: 120 g
+  - food: dijon mustard
+    fdc: 172234
+    qty: 15 g
+  - food: yellow mustard
+    fdc: 172234
+    qty: 15 g
+  - food: honey
+    fdc: 169640
+    qty: 20 g
+  - food: apple cider vinegar
+    fdc: 173469
+    qty: 5 g
+  - food: garlic powder
+    fdc: 171325
+    qty: 0.4 g
+  - food: paprika
+    fdc: 171329
+    qty: 0.3 g
+  - food: salt
+    fdc: 173468
+    qty: 3 g
+  - food: black pepper
+    fdc: 170931
+    qty: 1.1 g
+  - food: vegetable oil
+    fdc: 172370
+    qty: 14 g
+steps:
+- id: s1
+  do: Preheat the oven to 400°F. Wash the vegetables; trim the {green beans}, halve the {brussels sprouts}, slice the {carrots},
+    wedge the {red onion} and cut the {red potatoes} into small 1.5 cm pieces.
+  minutes: 15
+  hands_on: 15
+  technique: trim-meat
+- id: s2
+  do: Whisk {mayonnaise}, {greek yogurt plain nonfat}, {dijon mustard}, {yellow mustard}, {honey}, {apple cider vinegar},
+    {garlic powder}, {paprika} and a third of the {salt} and {black pepper} in a medium bowl until smooth.
+  minutes: 5
+  hands_on: 5
+  technique: season-and-taste
+- id: s3
+  do: Add the {chicken thigh boneless skinless raw} to the honey mustard sauce and toss to coat.
+  minutes: 2
+  hands_on: 2
+- id: s4
+  do: Spread the potatoes, onion, beans, sprouts and carrots on a large sheet pan (use two pans if crowded). Drizzle with
+    {vegetable oil}, sprinkle with the remaining {salt} and {black pepper}, and toss.
+  minutes: 3
+  hands_on: 3
+  technique: roast-vegetables
+- id: s5
+  do: Lay the chicken on top of the vegetables and pour all the leftover sauce over it.
+  minutes: 2
+  hands_on: 2
+- id: s6
+  do: Roast 30 minutes, until the chicken reaches 165°F inside and the potatoes are tender.
+  minutes: 30
+  hands_on: 0
+  technique: roast-vegetables
+- id: s7
+  do: Divide chicken and vegetables among 4 containers, cool, and refrigerate. Reheat gently in the microwave with a splash
+    of water.
+  minutes: 10
+  hands_on: 5
+  technique: cool-and-store
+tags:
+- sheet pan
+- chicken
+- high-protein
+- oven
+- meal prep
+source: https://www.budgetbytes.com/sheet-pan-honey-mustard-chicken-and-veggies/
+notes: 'DRAFT adapted by `mealprep import --adapt` from the tested recipe at https://www.budgetbytes.com/sheet-pan-honey-mustard-chicken-and-veggies/.
+  The model rescaled/swapped ingredients to hit the targets; FDC ids and macros come from the nutrition DB. Review every flag,
+  then remove `draft: true`.'
+source_kind: tested-adapted
+status: candidate

@@ -1,0 +1,20 @@
+id: knife-dice
+name: Dicing an onion and firm vegetables
+category: knife
+level: 1
+prerequisites: [knife-grip]
+summary: Cut vegetables into even cubes so they cook at the same speed.
+why: Pieces of different sizes finish at different times, so you get burnt bits next to raw bits. Even size means even doneness.
+how:
+  - Onion - halve through the root, peel, and leave the root end on to hold the layers together.
+  - Make 2 or 3 horizontal cuts toward the root without cutting through it, then vertical cuts toward the root, then slice across for dice.
+  - Round or wobbly vegetables (zucchini, carrot) - cut a flat side first and lay it on that, so it can't roll.
+  - Cut planks, then sticks, then cubes. Aim for the size the recipe says; 1 cm is a good default.
+cues:
+  - Pieces look the same size at a glance.
+  - Onion pieces fall apart cleanly, not in long strips.
+mistakes:
+  - Cutting the root off first, so the onion falls apart.
+  - Mixing sizes in one pan.
+  - Chasing a rolling vegetable instead of making a flat side.
+sources: []

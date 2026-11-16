@@ -1,0 +1,122 @@
+name: Homemade Vegetarian Chili
+servings_basis: 4
+keeps_days: 4
+freezes: false
+components:
+  sauce:
+  - food: extra-virgin olive oil
+    fdc: 171413
+    qty: 2 tablespoon
+  - food: salt
+    fdc: 173468
+    qty: 0.5 teaspoon
+  - food: chili powder*
+    fdc: 171319
+    qty: 2 tablespoon
+  - food: ground cumin
+    fdc: 170923
+    qty: 2 teaspoon
+  - food: smoked paprika*
+    fdc: 171329
+    qty: 1.5 teaspoon
+  - food: dried oregano
+    fdc: 171328
+    qty: 1 teaspoon
+  - food: vegetable broth
+    fdc: 171583
+    qty: 2 cup
+  - food: sherry vinegar
+    fdc: 173469
+    qty: 1 teaspoon
+    note: 'CHECK weak FDC match -> ''Vinegar, cider'' [source line: 1 to 2 teaspoons sherry vinegar or red wine vinegar or
+      lime juice, to taste]'
+  veg:
+  - food: red onion
+    fdc: 170000
+    qty: 1 medium
+    scalable: true
+  - food: red bell pepper
+    fdc: 170108
+    qty: 1 large
+    scalable: true
+  - food: carrots
+    fdc: 170393
+    qty: 2 medium
+    scalable: true
+  - food: celery
+    fdc: 169988
+    qty: 80 g
+    scalable: true
+  - food: garlic
+    fdc: 169230
+    qty: 4 cloves
+    scalable: true
+  - food: fresh cilantro
+    fdc: 169997
+    qty: 2 tablespoon
+    scalable: true
+  other:
+  - food: 1 large can
+    fdc: 175174
+    qty: 1 can
+    note: 'CHECK weak FDC match -> ''Salmon, sockeye, canned, total can contents'' [source line: 1 large can (28 ounces) or
+      2 small cans (15 ounces each) diced tomatoes**, with their juices]'
+  - food: bay leaf
+    fdc: 170917
+    qty: '1'
+  protein:
+  - food: black beans
+    fdc: 175238
+    qty: 2 cans
+    scalable: true
+  - food: pinto beans
+    fdc: 175201
+    qty: 1 can
+    scalable: true
+steps:
+- id: s0
+  do: 'Gather: {carrots}.'
+  minutes: 0
+- id: s1
+  do: In a large Dutch oven or heavy-bottomed pot over medium heat, warm the olive {extra-virgin olive oil} until shimmering.
+    Add the chopped {red onion}, bell {red bell pepper}, carrot, {celery} and ¼ teaspoon of the {salt}. Stir to combine and
+    cook, stirring occasionally, until the vegetables are tender and the onion is translucent, about 7 to 10 minutes.
+  minutes: 0
+  technique: knife-dice
+- id: s2
+  do: Add the {garlic}, {chili powder*} powder, {ground cumin}, {smoked paprika*} paprika and {dried oregano}. Cook until
+    fragrant while stirring constantly, about 1 minute.
+  minutes: 0
+- id: s3
+  do: Add the diced tomatoes and their juices, the drained {black beans} and {pinto beans}, {vegetable broth} and {bay leaf}.
+    Stir to combine and let the mixture come to a simmer. Continue cooking, stirring occasionally and reducing heat as necessary
+    to maintain a gentle simmer, for 30 minutes.
+  minutes: 0
+  technique: knife-dice
+- id: s4
+  do: Remove the chili from the heat and discard the bay leaf. For the best texture and flavor, transfer 1 ½ cups of the chili
+    to a blender, making sure to get some of the liquid portion. Securely fasten the lid and blend until smooth (watch out
+    for hot steam), then pour the blended mixture back into the pot. (Or, you {1 large can} blend the chili briefly with an
+    immersion blender, or mash the chili with a potato masher until it reaches a thicker, more chili-like consistency.)
+  minutes: 0
+  technique: cool-and-store
+- id: s5
+  do: Add the chopped {fresh cilantro}, stir to combine, and then mix in the {sherry vinegar}, to taste. Add salt to taste,
+    too—I added ¼ teaspoon more at this point. Divide the mixture into individual bowls and serve with garnishes of your choice.
+    This chili will keep well in the refrigerator for about 4 days or you can freeze it for longer-term storage.
+  minutes: 0
+  technique: knife-dice
+tags:
+- chili
+- tested
+source: https://www.cookieandkate.com/vegetarian-chili-recipe/
+notes: 'DRAFT imported by `mealprep import`: review every flag below, set keeps_days/freezes, add step minutes/hands_on (page
+  total time: 60 min), then remove `draft: true`.
+
+  omitted (no amount on the page): Garnishes: chopped cilantro, sliced avocado, tortilla chips, sour cream or crème fraîche,
+  grated cheddar cheese, etc.
+
+  - 1 large can: CHECK weak FDC match -> ''Salmon, sockeye, canned, total can contents''
+
+  - sherry vinegar: CHECK weak FDC match -> ''Vinegar, cider'''
+status: candidate

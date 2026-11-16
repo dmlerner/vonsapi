@@ -1,0 +1,102 @@
+name: High-protein Chicken Shawarma Sheet Pan Dinner
+servings_basis: 4
+keeps_days: 4
+freezes: true
+components:
+  protein:
+  - food: chicken thigh boneless skinless raw
+    fdc: 173627
+    qty: 900 g
+    scalable: true
+  - food: chickpeas canned
+    fdc: 173800
+    qty: 400 g
+    scalable: true
+  veg:
+  - food: onion red
+    fdc: 170000
+    qty: 100 g
+    scalable: true
+  - food: bell pepper red
+    fdc: 170108
+    qty: 240 g
+    scalable: true
+  - food: carrots
+    fdc: 170393
+    qty: 180 g
+    scalable: true
+  - food: broccoli
+    fdc: 170379
+    qty: 400 g
+    scalable: true
+  sauce:
+  - food: olive oil
+    fdc: 171413
+    qty: 34 g
+  - food: smoked paprika
+    fdc: 171329
+    qty: 4.5 g
+  - food: cumin
+    fdc: 170923
+    qty: 4 g
+  - food: red pepper flakes
+    fdc: 170932
+    qty: 1 g
+  - food: garlic powder
+    fdc: 171325
+    qty: 3 g
+  - food: onion powder
+    fdc: 171327
+    qty: 2.3 g
+  - food: oregano dried
+    fdc: 171328
+    qty: 1 g
+  - food: cinnamon ground
+    fdc: 171320
+    qty: 1.6 g
+  - food: salt
+    fdc: 173468
+    qty: 10 g
+steps:
+- id: s1
+  do: Preheat the oven to 425°F and line two rimmed baking sheets.
+  minutes: 10
+  hands_on: 2
+- id: s2
+  do: Cut {chicken thigh boneless skinless raw} into 2 inch pieces. Cut {onion red}, {bell pepper red} and {carrots} into
+    bite-size chunks and break {broccoli} into florets. Drain and rinse {chickpeas canned}.
+  minutes: 15
+  hands_on: 15
+- id: s3
+  do: Toss the chicken, vegetables and chickpeas in a large bowl with {olive oil}, {smoked paprika}, {cumin}, {red pepper
+    flakes}, {garlic powder}, {onion powder}, {oregano dried}, {cinnamon ground} and {salt}.
+  minutes: 5
+  hands_on: 5
+  technique: season-and-taste
+- id: s4
+  do: Spread the mixture in an even layer across both baking sheets, without crowding.
+  minutes: 3
+  hands_on: 3
+- id: s5
+  do: Roast 30-35 minutes, swapping the pans halfway, until the chicken is cooked through (165°F) and the vegetables are tender.
+    Broil the last 2 minutes for char if desired.
+  minutes: 35
+  hands_on: 2
+  technique: roast-vegetables
+- id: s6
+  do: Cool, then divide into 4 containers. Serve with a little tzatziki if desired. Reheat gently with a splash of water.
+  minutes: 15
+  hands_on: 5
+  technique: cool-and-store
+tags:
+- sheet-pan
+- shawarma
+- chicken
+- high-protein
+- middle-eastern
+source: https://www.skinnytaste.com/chicken-shawarma-sheet-pan-dinner/
+notes: 'DRAFT adapted by `mealprep import --adapt` from the tested recipe at https://www.skinnytaste.com/chicken-shawarma-sheet-pan-dinner/.
+  The model rescaled/swapped ingredients to hit the targets; FDC ids and macros come from the nutrition DB. Review every flag,
+  then remove `draft: true`.'
+source_kind: tested-adapted
+status: candidate

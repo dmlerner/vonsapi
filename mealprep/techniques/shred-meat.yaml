@@ -1,0 +1,18 @@
+id: shred-meat
+name: Shredding and resting meat
+category: prep
+level: 1
+prerequisites: []
+summary: Pull braised meat into shreds, or rest and slice other cuts across the grain.
+why: Tender braised meat shreds along the fibers. Resting seared or grilled meat lets the juices redistribute so they stay in the slice.
+how:
+  - Braised meat - move to a bowl, pull apart with two forks, discard big fat pieces, and moisten with some of the cooking liquid.
+  - Seared or grilled meat - rest 5 minutes, find the direction of the grain, and slice across it.
+  - Season the shredded meat again; it needs salt.
+cues:
+  - Meat falls apart with light pressure.
+mistakes:
+  - Shredding dry; add a little braising liquid.
+  - Slicing with the grain.
+  - Slicing right away so juice runs onto the board.
+sources: []

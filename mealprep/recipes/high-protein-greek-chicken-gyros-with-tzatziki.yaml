@@ -1,0 +1,126 @@
+name: High-Protein Greek Chicken Gyros with Tzatziki
+servings_basis: 4
+keeps_days: 3
+freezes: false
+components:
+  protein:
+  - food: chicken thigh boneless skinless raw
+    fdc: 173627
+    qty: 1000 g
+    scalable: true
+  - food: yogurt greek plain nonfat
+    fdc: 170894
+    qty: 350 g
+    scalable: true
+  veg:
+  - food: garlic
+    fdc: 169230
+    qty: 12 g
+    scalable: true
+  - food: tomatoes
+    fdc: 170457
+    qty: 369 g
+    scalable: true
+  - food: onion red
+    fdc: 170000
+    qty: 98 g
+    scalable: true
+  - food: parsley
+    fdc: 170416
+    qty: 7 g
+    scalable: true
+  - food: cabbage
+    fdc: 169975
+    qty: 400 g
+    scalable: true
+  - food: cucumber
+    fdc: 168409
+    qty: 900 g
+    scalable: true
+  carb:
+  - food: whole wheat pita bread
+    fdc: 174916
+    qty: 120 g
+    scalable: true
+  sauce:
+  - food: white wine vinegar
+    fdc: 172237
+    qty: 15 g
+  - food: lemon juice
+    fdc: 167747
+    qty: 61 g
+  - food: olive oil
+    fdc: 171413
+    qty: 28 g
+  - food: oregano dried
+    fdc: 171328
+    qty: 4.5 g
+  - food: salt
+    fdc: 173468
+    qty: 7.5 g
+  - food: black pepper
+    fdc: 170931
+    qty: 0.5 g
+steps:
+- id: s1
+  do: Mince 9 g of the {garlic} and mix in a bowl with 46 g of the {lemon juice}, 14 g of the {olive oil}, the {oregano dried},
+    6 g of the {salt} and the {black pepper}.
+  minutes: 5
+  hands_on: 5
+  technique: knife-mince
+- id: s2
+  do: Add the {chicken thigh boneless skinless raw} to the marinade, turn to coat, and refrigerate at least 2 hours, ideally
+    overnight.
+  minutes: 120
+  hands_on: 2
+  technique: cool-and-store
+- id: s3
+  do: Halve 450 g of the {cucumber} lengthwise, scrape out the seeds, grate coarsely, then squeeze dry in a towel.
+  minutes: 8
+  hands_on: 8
+- id: s4
+  do: Mix the grated cucumber with the {yogurt greek plain nonfat}, the remaining 3 g {garlic} minced, 15 g {lemon juice},
+    1.5 g {salt} and a little of the remaining {olive oil}. Rest 20 minutes.
+  minutes: 20
+  hands_on: 3
+  technique: season-and-taste
+- id: s5
+  do: Dice the remaining {cucumber}, the {tomatoes} and the {onion red}. Shred the {cabbage} and chop the {parsley}. Toss
+    together with the {white wine vinegar} and the remaining {salt} if needed.
+  minutes: 12
+  hands_on: 12
+  technique: knife-dice
+- id: s6
+  do: Heat the remaining {olive oil} in a large pan over medium-high heat. Cook the chicken 3 to 4 minutes per side until
+    browned and cooked through at 74 C, in batches if needed.
+  minutes: 15
+  hands_on: 15
+- id: s7
+  do: Rest the chicken 5 minutes, then slice into strips.
+  minutes: 5
+  hands_on: 3
+  technique: knife-slice
+- id: s8
+  do: Divide chicken, salad and tzatziki into 4 separate containers each. Slice the {whole wheat pita bread} into 4 portions
+    and store separately. Refrigerate up to 3 days.
+  minutes: 10
+  hands_on: 10
+  technique: cool-and-store
+- id: s9
+  do: To serve, reheat the chicken until hot, warm the pita, and fill with salad, chicken and tzatziki.
+  minutes: 4
+  hands_on: 4
+tags:
+- greek
+- high-protein
+- chicken
+- meal-prep
+- lower-carb
+source: https://www.recipetineats.com/greek-chicken-gyros/
+notes: 'DRAFT adapted by `mealprep import --adapt` from the tested recipe at https://www.recipetineats.com/greek-chicken-gyros/.
+  The model rescaled/swapped ingredients to hit the targets; FDC ids and macros come from the nutrition DB. Review every flag,
+  then remove `draft: true`.
+
+  - white wine vinegar: CHECK weak FDC match -> ''Vinegar, red wine'''
+source_kind: tested-adapted
+status: candidate

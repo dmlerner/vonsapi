@@ -1,0 +1,31 @@
+id: sear
+name: Searing
+category: heat
+level: 2
+prerequisites: [dry-the-surface]
+summary: Brown the surface of the meat in a hot pan before finishing it another way.
+why: Browning makes deep savory flavor and color that boiling or steaming can't. In a braise or stew it is much of the flavor of the final dish.
+how:
+  - Heat a heavy pan over medium-high until a drop of water dances and evaporates in a second; add a thin film of oil with a high smoke point.
+  - Dry the meat well and season it.
+  - Lay the pieces in with space between them; work in batches if needed.
+  - Leave them alone for 2 to 4 minutes; the meat will release from the pan on its own when browned. Turn and brown the other sides.
+  - Keep the brown bits (fond) in the pan; you will use them.
+cues:
+  - A steady loud sizzle when meat goes in.
+  - Deep golden to mahogany brown, not grey and not black.
+  - Meat sticks at first and lets go when it is ready to turn.
+  - A nutty, roasty smell; acrid smoke means too hot.
+mistakes:
+  - Crowding the pan so the pieces steam in their own liquid.
+  - Turning too early, tearing the crust.
+  - A cold pan.
+  - Burning the fond; if it is black, wipe it out.
+doneness:
+  - food: chicken or turkey pieces (finishing)
+    safe_kind: poultry
+    safe_f: 165
+    quality_f: "thighs 175-185 F for tender texture (quality target, not a safety minimum)"
+    note: Searing only browns the outside; check the thickest part with a thermometer unless the pieces finish cooking in a braise.
+sources:
+  - https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-minimum-internal-temperature

@@ -1,0 +1,18 @@
+id: trim-meat
+name: Trimming meat (fat, silverskin, gristle)
+category: knife
+level: 2
+prerequisites: [knife-grip]
+summary: Remove the tough or chewy parts before cooking.
+why: Silverskin and gristle don't melt in cooking and shrink into a tough band. Big pockets of hard fat leave greasy spots.
+how:
+  - Chill the meat; it is firmer and easier to trim.
+  - Slide the tip of a thin sharp knife under the silverskin (the shiny white-blue strip), angle the blade up toward the skin, and slice away from you with short strokes.
+  - On shoulder or chuck, cut out thick lumps of hard white fat, but leave the marbling, which melts and keeps it moist.
+  - Thighs - trim only the obvious large fat and the gristle.
+cues:
+  - The surface looks matte red, with no shiny white strip.
+mistakes:
+  - Taking meat off with the silverskin (cut shallow, keep the blade angled up).
+  - Trimming away all the fat from braising cuts, so they turn out dry.
+sources: []

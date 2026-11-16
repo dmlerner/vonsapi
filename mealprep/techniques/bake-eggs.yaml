@@ -1,0 +1,25 @@
+id: bake-eggs
+name: Baking egg dishes (frittata)
+category: heat
+level: 1
+prerequisites: [saute-soften]
+summary: Cook eggs gently until just set.
+why: Egg proteins set from about 145 F and squeeze out water as they overcook. Gentle heat gives a tender, moist custard rather than a rubbery one.
+how:
+  - Cook the vegetables dry first; wet vegetables make a watery frittata.
+  - Pour the whisked egg over the vegetables in a hot oven-safe pan, let the edges set on the stove for a minute, then move to a 375 F oven.
+  - Bake until the center is just set, with only a slight wobble that stops when you nudge the pan; 20 to 30 minutes.
+  - Cool 10 minutes before cutting.
+cues:
+  - Puffed, lightly golden top; the center doesn't ripple.
+mistakes:
+  - Over-baking, which makes it dry and rubbery.
+  - Wet vegetables.
+  - Cutting while hot.
+doneness:
+  - food: egg dishes (frittata, quiche)
+    safe_kind: egg
+    safe_f: 160
+    note: A thermometer in the center should read 160 F.
+sources:
+  - https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-minimum-internal-temperature

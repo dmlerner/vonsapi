@@ -1,0 +1,159 @@
+name: Cajun Pressure-Cooker Beef Jambalaya-Style One-Pot with Cabbage and Black-Eyed Peas
+servings_basis: 4
+keeps_days: 4
+freezes: true
+components:
+  protein:
+  - food: beef round eye of round roast raw
+    fdc: 171819
+    qty: 900 g
+    scalable: true
+  carb:
+  - food: black-eyed peas canned drained
+    fdc: 2644293
+    qty: 150 g
+    scalable: true
+  - food: brown rice long-grain dry
+    fdc: 169703
+    qty: 90 g
+    scalable: true
+  veg:
+  - food: cabbage
+    fdc: 169975
+    qty: 500 g
+    scalable: true
+  - food: onion
+    fdc: 170000
+    qty: 200 g
+    scalable: true
+  - food: bell pepper green
+    fdc: 170427
+    qty: 200 g
+    scalable: true
+  - food: celery
+    fdc: 169988
+    qty: 100 g
+    scalable: true
+  - food: tomatoes canned diced
+    fdc: 170051
+    qty: 200 g
+    scalable: true
+  - food: garlic
+    fdc: 169230
+    qty: 5 clove
+    scalable: true
+  sauce:
+  - food: olive oil
+    fdc: 171413
+    qty: 3 tbsp
+  - food: tomato paste
+    fdc: 170459
+    qty: 30 g
+  - food: beef broth
+    fdc: 171538
+    qty: 1.5 cup
+  - food: worcestershire sauce
+    fdc: 171610
+    qty: 1 tbsp
+  - food: hot pepper sauce
+    fdc: 171605
+    qty: 1 tbsp
+  - food: paprika
+    fdc: 171329
+    qty: 1 tbsp
+  - food: garlic powder
+    fdc: 171325
+    qty: 1 tsp
+  - food: onion powder
+    fdc: 171327
+    qty: 1 tsp
+  - food: cayenne pepper
+    fdc: 170932
+    qty: 0.5 tsp
+  - food: black pepper
+    fdc: 170931
+    qty: 1 tsp
+  - food: thyme dried
+    fdc: 170938
+    qty: 1 tsp
+  - food: salt
+    fdc: 173468
+    qty: 1.5 tsp
+  - food: bay leaf
+    fdc: 170917
+    qty: 2 each
+steps:
+- id: s1
+  do: Cut {beef round eye of round roast raw} into 4 cm chunks and pat dry.
+  minutes: 8
+  hands_on: 8
+  technique: roast-vegetables
+- id: s2
+  do: Mix {paprika}, {garlic powder}, {onion powder}, {cayenne pepper}, {black pepper}, {thyme dried} and {salt}, then rub
+    all over the beef.
+  minutes: 3
+  hands_on: 3
+  technique: season-and-taste
+- id: s3
+  do: Chop {onion}, {bell pepper green}, {celery} and {cabbage}, and mince {garlic}.
+  minutes: 12
+  hands_on: 12
+  technique: knife-dice
+- id: s4
+  do: Heat {olive oil} in the pressure cooker on sauté and brown the beef in two batches, then set aside.
+  minutes: 10
+  hands_on: 10
+  technique: pressure-cook
+- id: s5
+  do: Sauté the onion, bell pepper and celery in the pot for 5 minutes, then stir in the garlic and {tomato paste} for 1 minute.
+  minutes: 6
+  hands_on: 6
+  technique: saute-soften
+- id: s6
+  do: Pour in {beef broth}, {worcestershire sauce} and {hot pepper sauce}, scrape up the browned bits, then return the beef
+    and add {bay leaf} and {tomatoes canned diced}.
+  minutes: 3
+  hands_on: 3
+  technique: knife-dice
+- id: s7
+  do: Seal and pressure-cook on high for 30 minutes, then quick release.
+  minutes: 40
+  hands_on: 2
+  technique: pressure-cook
+- id: s8
+  do: Stir in {brown rice long-grain dry}, {black-eyed peas canned drained} and the chopped cabbage, then add 1 cup water
+    so the rice is covered.
+  minutes: 2
+  hands_on: 2
+  technique: sear
+- id: s9
+  do: Seal and pressure-cook on high for 15 minutes, natural release for 10 minutes, then remove the bay leaves.
+  minutes: 30
+  hands_on: 2
+  technique: pressure-cook
+- id: s10
+  do: Stir well, breaking up the beef a little, and taste for salt and heat.
+  minutes: 3
+  hands_on: 3
+  technique: season-and-taste
+- id: s11
+  do: Cool and divide into 4 airtight containers. Refrigerate up to 4 days and reheat with a splash of water.
+  minutes: 30
+  hands_on: 5
+  technique: cool-and-store
+tags:
+- cajun
+- beef
+- pressure-cook
+- one-pot
+- high-protein
+- meal-prep
+source: 'mealprep draft: cuisine=cajun; protein=beef; technique=pressure-cook'
+notes: 'DRAFT written by `mealprep draft` from the idea ''cuisine=cajun; protein=beef; technique=pressure-cook''. The model
+  wrote ingredients, amounts and steps only; FDC ids and macros come from the nutrition DB. Review every flag, check amounts,
+  then remove `draft: true`.
+
+  - black-eyed peas canned drained: CHECK weak FDC match -> ''Peas, green, canned, no salt added, drained solids''
+
+  - brown rice long-grain dry: CHECK weak FDC match -> ''Rice, white, long-grain, regular, raw, enriched'''
+status: candidate

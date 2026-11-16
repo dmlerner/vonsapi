@@ -1,0 +1,19 @@
+id: marinate
+name: Marinating
+category: flavor
+level: 1
+prerequisites: []
+summary: Soak or coat meat or vegetables in a seasoned mixture before cooking.
+why: Salt and yogurt seasoning penetrate a little way and tenderize; most of the flavor stays near the surface, so marinades work best on thin or cut-up pieces. Acid works only on the surface and can turn it mushy if left too long.
+how:
+  - Mix oil, acid (lemon, yogurt), salt and spices; coat meat in a zip bag or covered bowl.
+  - Marinate in the fridge, never on the counter. 30 minutes to a few hours is plenty for chicken; do not exceed about 24 hours for acidic marinades.
+  - Discard used marinade, or boil it hard before reuse as a sauce.
+  - Lift meat out and pat dry before searing or grilling.
+cues:
+  - Meat is evenly coated, not pooling in liquid.
+mistakes:
+  - Marinating at room temperature.
+  - Very long soaks in lemon juice (the surface turns chalky).
+  - Cooking meat straight out of marinade, so it steams.
+sources: []

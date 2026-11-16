@@ -1,0 +1,139 @@
+name: Cajun Grilled Pork Loin with Smothered Peppers, Red Beans and Green Beans
+servings_basis: 4
+keeps_days: 4
+freezes: true
+components:
+  protein:
+  - food: pork loin boneless raw
+    fdc: 168230
+    qty: 900 g
+    scalable: true
+  carb:
+  - food: red kidney beans canned drained
+    fdc: 174285
+    qty: 450 g
+    scalable: true
+  veg:
+  - food: green bell pepper
+    fdc: 170427
+    qty: 400 g
+    scalable: true
+  - food: onion
+    fdc: 170000
+    qty: 300 g
+    scalable: true
+  - food: celery
+    fdc: 169988
+    qty: 100 g
+    scalable: true
+  - food: green beans
+    fdc: 169961
+    qty: 400 g
+    scalable: true
+  - food: tomatoes canned diced
+    fdc: 170051
+    qty: 400 g
+    scalable: true
+  - food: garlic
+    fdc: 169230
+    qty: 5 clove
+    scalable: true
+  sauce:
+  - food: olive oil
+    fdc: 171413
+    qty: 4 tbsp
+  - food: chicken broth
+    fdc: 174536
+    qty: 1 cup
+  - food: tomato paste
+    fdc: 170459
+    qty: 2 tbsp
+  - food: paprika
+    fdc: 171329
+    qty: 1.5 tbsp
+  - food: garlic powder
+    fdc: 171325
+    qty: 2 tsp
+  - food: onion powder
+    fdc: 171327
+    qty: 2 tsp
+  - food: cayenne pepper
+    fdc: 170932
+    qty: 1 tsp
+  - food: black pepper
+    fdc: 170931
+    qty: 1 tsp
+  - food: dried thyme
+    fdc: 170938
+    qty: 1 tsp
+  - food: dried oregano
+    fdc: 171328
+    qty: 1 tsp
+  - food: salt
+    fdc: 173468
+    qty: 2 tsp
+  - food: worcestershire sauce
+    fdc: 171610
+    qty: 1 tbsp
+  - food: hot pepper sauce
+    fdc: 171605
+    qty: 1 tbsp
+steps:
+- id: s1
+  do: Mix {paprika}, {garlic powder}, {onion powder}, {cayenne pepper}, {black pepper}, {dried thyme}, {dried oregano} and
+    {salt} into a Cajun rub.
+  minutes: 3
+  hands_on: 3
+  technique: season-and-taste
+- id: s2
+  do: Rub {pork loin boneless raw} with 1 tbsp of the {olive oil} and all of the rub. Rest 20 minutes at room temperature.
+  minutes: 20
+  hands_on: 3
+- id: s3
+  do: Heat the grill to medium-high. Cut {green bell pepper} into strips and {onion} into thick wedges, toss with 1 tbsp {olive
+    oil}, and grill until charred at the edges, about 8 minutes.
+  minutes: 10
+  hands_on: 8
+  technique: grill
+- id: s4
+  do: Grill the pork 5 to 6 minutes per side until it reaches 62 C (145 F) inside. Rest 10 minutes, then slice 1 cm thick.
+  minutes: 25
+  hands_on: 15
+  technique: grill
+- id: s5
+  do: Chop the grilled peppers and onion. Dice {celery} and mince {garlic}.
+  minutes: 5
+  hands_on: 5
+  technique: knife-dice
+- id: s6
+  do: Heat 2 tbsp {olive oil} in a large pot over medium heat. Cook the {celery} 3 minutes, then add {garlic} and {tomato
+    paste} and stir 1 minute.
+  minutes: 5
+  hands_on: 4
+- id: s7
+  do: Add {tomatoes canned diced}, {chicken broth}, {worcestershire sauce}, {hot pepper sauce}, {red kidney beans canned drained},
+    {green beans} and the grilled peppers and onion. Simmer covered 15 minutes until the green beans are tender.
+  minutes: 18
+  hands_on: 3
+  technique: knife-dice
+- id: s8
+  do: Stir the sliced pork into the sauce and simmer gently 3 minutes to warm through. Do not boil.
+  minutes: 4
+  hands_on: 2
+  technique: knife-slice
+- id: s9
+  do: Cool and divide into 4 containers. Refrigerate up to 4 days. Reheat gently with a splash of water.
+  minutes: 20
+  hands_on: 5
+  technique: cool-and-store
+tags:
+- cajun
+- pork
+- grill
+- high-protein
+- meal-prep
+source: 'mealprep draft: cuisine=cajun; protein=pork; technique=grill'
+notes: 'DRAFT written by `mealprep draft` from the idea ''cuisine=cajun; protein=pork; technique=grill''. The model wrote
+  ingredients, amounts and steps only; FDC ids and macros come from the nutrition DB. Review every flag, check amounts, then
+  remove `draft: true`.'
+status: candidate

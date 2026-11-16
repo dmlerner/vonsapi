@@ -1,0 +1,122 @@
+name: High-protein Ground Turkey Skillet with Sweet Potatoes and Black Beans
+servings_basis: 4
+keeps_days: 4
+freezes: true
+components:
+  protein:
+  - food: turkey ground 93% lean raw
+    fdc: 172850
+    qty: 800 g
+    scalable: true
+  - food: black beans canned
+    fdc: 175238
+    qty: 400 g
+    scalable: true
+  carb:
+  - food: sweet potato
+    fdc: 168482
+    qty: 220 g
+    scalable: true
+  veg:
+  - food: corn kernels
+    fdc: 169998
+    qty: 109 g
+    scalable: true
+  - food: red bell pepper
+    fdc: 170108
+    qty: 300 g
+    scalable: true
+  - food: tomato
+    fdc: 170457
+    qty: 182 g
+    scalable: true
+  - food: onion
+    fdc: 170000
+    qty: 80 g
+    scalable: true
+  - food: jalapeno pepper
+    fdc: 168576
+    qty: 20 g
+    scalable: true
+  - food: garlic
+    fdc: 169230
+    qty: 3 g
+    scalable: true
+  - food: cilantro
+    fdc: 169997
+    qty: 10 g
+    scalable: true
+  - food: avocado
+    fdc: 171705
+    qty: 113 g
+    scalable: true
+  other:
+  - food: lime
+    fdc: 168155
+    qty: 1 medium
+  sauce:
+  - food: olive oil
+    fdc: 171413
+    qty: 25 g
+  - food: tomato paste
+    fdc: 170459
+    qty: 32 g
+  - food: cumin
+    fdc: 170923
+    qty: 4 g
+  - food: salt
+    fdc: 173468
+    qty: 8 g
+  - food: chicken broth
+    fdc: 174536
+    qty: 250 g
+steps:
+- id: s1
+  do: Dice the sweet potato small (about 1 cm) so it cooks quickly. Dice the bell pepper, tomato and onion. Mince the jalapeno,
+    garlic and cilantro. Drain and rinse the black beans.
+  minutes: 15
+  hands_on: 15
+  technique: knife-dice
+- id: s2
+  do: Heat {olive oil} in a large deep skillet over high heat. Add the {turkey ground 93% lean raw}, season with half the
+    {salt} and half the {cumin}, and cook, breaking it up, until cooked through, about 5 minutes.
+  minutes: 6
+  hands_on: 6
+  technique: season-and-taste
+- id: s3
+  do: Push the meat to one side. Add the {onion} and {tomato paste} to the empty side and cook 1 minute.
+  minutes: 1
+  hands_on: 1
+- id: s4
+  do: Add the {sweet potato}, {black beans canned}, {corn kernels}, {red bell pepper}, {tomato}, {jalapeno pepper}, {garlic},
+    half the {cilantro} and the {chicken broth}. Stir in the remaining {cumin} and {salt}.
+  minutes: 2
+  hands_on: 2
+  technique: season-and-taste
+- id: s5
+  do: Cover and cook on low until the sweet potato is tender, 12 to 14 minutes. Taste and adjust salt.
+  minutes: 14
+  hands_on: 2
+  technique: season-and-taste
+- id: s6
+  do: Divide into 4 containers and cool. Stir in the remaining {cilantro} and a squeeze of {lime} at serving. Slice the {avocado}
+    fresh onto each portion when eating (about 28 g each) so it does not brown.
+  minutes: 10
+  hands_on: 5
+  technique: cool-and-store
+- id: s7
+  do: Reheat covered in the microwave 2 to 3 minutes, stirring halfway, adding a splash of water if dry.
+  minutes: 3
+  hands_on: 1
+tags:
+- skillet
+- tex-mex
+- high-protein
+- one-pan
+- gluten-free
+source: https://www.skinnytaste.com/ground-turkey-skillet-with-sweet-potatoes-and-black-bean/
+notes: 'DRAFT adapted by `mealprep import --adapt` from the tested recipe at https://www.skinnytaste.com/ground-turkey-skillet-with-sweet-potatoes-and-black-bean/.
+  The model rescaled/swapped ingredients to hit the targets; FDC ids and macros come from the nutrition DB. Review every flag,
+  then remove `draft: true`.'
+source_kind: tested-adapted
+status: candidate

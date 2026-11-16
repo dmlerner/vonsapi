@@ -1,0 +1,94 @@
+name: Spinach, pepper and feta frittata
+draft: true
+servings_basis: 4
+keeps_days: 4
+freezes: false
+components:
+  protein:
+  - food: whole eggs
+    fdc: 171287
+    qty: 5 large
+    scalable: true
+  - food: egg whites
+    fdc: 172183
+    qty: 920
+    scalable: true
+  - food: lowfat cottage cheese
+    fdc: 173417
+    qty: 920
+    scalable: true
+  veg:
+  - food: spinach
+    fdc: 168462
+    qty: 1000
+    scalable: true
+    min_g_per_serving: 150
+  - food: red bell pepper
+    fdc: 170108
+    qty: 2 medium
+  - food: white mushrooms
+    fdc: 169251
+    qty: 8 oz
+  - food: yellow onion
+    fdc: 170000
+    qty: 1 medium
+  other:
+  - food: feta cheese
+    fdc: 173420
+    qty: 120
+  sauce:
+  - food: olive oil
+    fdc: 171413
+    qty: 1 tbsp
+  - food: garlic
+    fdc: 169230
+    qty: 3 clove
+steps:
+- id: chop
+  do: Dice {yellow onion}, {red bell pepper}, {white mushrooms}; mince {garlic}
+  minutes: 12
+  hands_on: 12
+  technique: knife-dice
+- id: saute
+  do: Saute vegetables in {olive oil} in a large oven-safe skillet until dry; wilt {spinach}
+  minutes: 10
+  hands_on: 8
+  after:
+  - chop
+  uses:
+    stovetop: 1
+  technique: saute-soften
+- id: whisk
+  do: Whisk {whole eggs}, {egg whites}, {lowfat cottage cheese}; pour over vegetables and top with {feta cheese}
+  minutes: 5
+  hands_on: 5
+  after:
+  - saute
+  technique: season-and-taste
+- id: bake
+  do: Bake until set in the middle; cool before cutting
+  minutes: 30
+  hands_on: 2
+  after:
+  - whisk
+  uses:
+    oven: 375
+  technique: bake-eggs
+- id: pack
+  do: Cut and portion by weight into containers
+  minutes: 10
+  hands_on: 10
+  after:
+  - bake
+  technique: cool-and-store
+tags:
+- eggs
+- vegetarian
+- mediterranean
+- bake
+- saute
+- easy
+techniques:
+- knife-grip
+- season-and-taste
+source: house recipe

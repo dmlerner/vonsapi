@@ -1,0 +1,18 @@
+id: press-tofu
+name: Pressing and roasting tofu
+category: prep
+level: 1
+prerequisites: [knife-slice]
+summary: Squeeze water out of extra-firm tofu so it browns and soaks up flavor.
+why: Tofu is mostly water. Pressed tofu browns and gets chewy edges, and absorbs sauce instead of diluting it.
+how:
+  - Drain, wrap in a clean towel or paper towels, and put a heavy pan or book on top for 15 to 20 minutes.
+  - Cut into 2 cm cubes.
+  - Toss with oil and spices, spread in a single layer, and roast at 425 F, turning once, for 25 to 30 minutes.
+cues:
+  - Golden brown edges and a firm, dry surface.
+mistakes:
+  - Skipping the press, so the tofu steams.
+  - Crowding the pan.
+  - Silken tofu in place of extra-firm; it falls apart.
+sources: []

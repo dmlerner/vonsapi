@@ -1,0 +1,106 @@
+name: Turkey meatballs in marinara with white beans and kale
+draft: true
+servings_basis: 4
+keeps_days: 4
+freezes: true
+components:
+  protein:
+  - food: 93% lean ground turkey
+    fdc: 172850
+    qty: 1.75 lb
+    scalable: true
+  carb:
+  - food: canned white beans drained
+    fdc: 175204
+    qty: 425
+    packaged: true
+    scalable: true
+  - food: rolled oats
+    fdc: 2346396
+    qty: 40
+    note: grams, binder
+    scalable: true
+  veg:
+  - food: kale
+    fdc: 168421
+    qty: 700
+    scalable: true
+    min_g_per_serving: 150
+  - food: zucchini
+    fdc: 169291
+    qty: 1 lb
+  - food: yellow onion
+    fdc: 170000
+    qty: 1 medium
+  - food: marinara sauce low sugar
+    fdc: 171192
+    qty: 380
+  other:
+  - food: egg
+    fdc: 171287
+    qty: 1 large
+  - food: parmesan
+    fdc: 171247
+    qty: 0.25 cup
+  sauce:
+  - food: olive oil
+    fdc: 171413
+    qty: 2 tbsp
+  - food: garlic
+    fdc: 169230
+    qty: 4 clove
+  - food: dried oregano
+    fdc: 171328
+    qty: 2 tsp
+steps:
+- id: mix
+  do: Mix {93% lean ground turkey}, {rolled oats}, {egg}, {parmesan}, {dried oregano}, half the {garlic}; roll into 4 cm balls
+  minutes: 20
+  hands_on: 20
+  technique: mix-and-shape
+- id: bake
+  do: Brown meatballs on a sheet pan
+  minutes: 20
+  hands_on: 2
+  after:
+  - mix
+  uses:
+    oven: 425
+  technique: sear
+- id: base
+  do: Soften {yellow onion}, {zucchini} and remaining garlic in {olive oil}; add {marinara sauce low sugar} and {canned white
+    beans drained}
+  minutes: 15
+  hands_on: 8
+  uses:
+    stovetop: 1
+  technique: saute-soften
+- id: finish
+  do: Add meatballs and chopped {kale}; simmer until kale is tender
+  minutes: 15
+  hands_on: 3
+  after:
+  - bake
+  - base
+  uses:
+    stovetop: 1
+  technique: simmer
+- id: pack
+  do: Portion by weight into containers
+  minutes: 10
+  hands_on: 10
+  after:
+  - finish
+  technique: cool-and-store
+tags:
+- turkey
+- italian
+- meatballs
+- bake
+- simmer
+- knife-work
+- easy-moderate
+techniques:
+- knife-grip
+- season-and-taste
+source: house recipe

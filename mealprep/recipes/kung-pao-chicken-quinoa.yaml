@@ -1,0 +1,137 @@
+name: Kung pao chicken with quinoa
+servings_basis: 4
+keeps_days: 4
+freezes: false
+components:
+  protein:
+  - food: chicken thigh boneless skinless raw
+    fdc: 173627
+    qty: 900 g
+    scalable: true
+  carb:
+  - food: quinoa
+    fdc: 168874
+    qty: 120 g
+    scalable: true
+  veg:
+  - food: celery raw
+    fdc: 169988
+    qty: 250 g
+    scalable: true
+  - food: red sweet pepper raw
+    fdc: 170108
+    qty: 300 g
+    scalable: true
+  - food: zucchini
+    fdc: 169291
+    qty: 350 g
+    scalable: true
+  - food: scallions raw
+    fdc: 170005
+    qty: 60 g
+    scalable: true
+  - food: garlic
+    fdc: 169230
+    qty: 6 clove
+  - food: ginger root raw
+    fdc: 169231
+    qty: 20 g
+  - food: peppers dried chili
+    fdc: 170106
+    qty: 8 g
+  other:
+  - food: peanuts dry roasted
+    fdc: 174262
+    qty: 60 g
+    scalable: true
+  sauce:
+  - food: soy sauce
+    fdc: 174277
+    qty: 4 tbsp
+  - food: rice vinegar
+    fdc: 172237
+    qty: 2 tbsp
+  - food: sugar
+    fdc: 169655
+    qty: 1 tbsp
+  - food: cornstarch
+    fdc: 169698
+    qty: 2 tbsp
+  - food: peanut oil
+    fdc: 172431
+    qty: 2 tbsp
+  - food: sesame oil
+    fdc: 171016
+    qty: 1 tsp
+steps:
+- id: s1
+  phase: Prep (do all of this before the wok goes on; the cook is fast)
+  do: Rinse {quinoa}, then simmer covered in 1.75x its volume of water for 15 minutes. Rest 5 minutes, then fluff.
+  minutes: 22
+  hands_on: 3
+  technique: cook-grains
+- id: s2
+  phase: Prep (do all of this before the wok goes on; the cook is fast)
+  do: Cut {chicken thigh boneless skinless raw} into 2 cm pieces. Toss with a quarter of the {soy sauce} and half the
+    {cornstarch}. Let it sit 15 minutes while you do the next steps.
+  minutes: 18
+  hands_on: 6
+  technique: marinate
+- id: s3
+  phase: Prep (do all of this before the wok goes on; the cook is fast)
+  do: 'Chop and keep in three piles. Vegetables: dice {celery raw}, {red sweet pepper raw} and {zucchini} into 1.5 cm
+    pieces. Aromatics: mince {garlic} and {ginger root raw}; slice {scallions raw}, keeping whites with the aromatics
+    and greens aside for the end. Chilies: snip {peppers dried chili} in half and shake out most seeds.'
+  minutes: 15
+  hands_on: 15
+  technique: knife-dice
+- id: s4
+  phase: Prep (do all of this before the wok goes on; the cook is fast)
+  do: 'Sauce: whisk the rest of the {soy sauce} and the rest of the {cornstarch} with {rice vinegar}, {sugar}, {sesame oil}
+    and 4 tbsp water.'
+  minutes: 2
+  hands_on: 2
+  technique: season-and-taste
+- id: s5
+  phase: Cook (high heat)
+  do: Heat half the {peanut oil} until shimmering. Sear the chicken in two batches until browned and cooked through. Set
+    aside.
+  minutes: 10
+  hands_on: 10
+  technique: sear
+- id: s6
+  phase: Cook (high heat)
+  do: Add the rest of the {peanut oil}. Fry the chilies 30 seconds until dark red. Add the aromatics (garlic, ginger,
+    scallion whites) for 30 seconds.
+  minutes: 1
+  hands_on: 1
+  technique: sear
+- id: s7
+  phase: Cook (high heat)
+  do: Add the diced vegetables and stir-fry 4 minutes, until crisp-tender.
+  minutes: 5
+  hands_on: 5
+  technique: sear
+- id: s8
+  phase: Cook (high heat)
+  do: Return the chicken. Re-whisk the sauce, pour it in and toss about 1 minute until glossy. Off the heat, stir in the
+    {peanuts dry roasted} (keep a handful back for reheating) and the scallion greens.
+  minutes: 3
+  hands_on: 3
+- id: s9
+  phase: Pack
+  do: Divide quinoa and kung pao into 4 containers. Refrigerate once cool. Reheat with a splash of water, then top with the
+    saved peanuts.
+  minutes: 15
+  hands_on: 5
+  technique: cool-and-store
+tags:
+- chinese
+- sichuan
+- stir-fry
+- chicken
+- high-protein
+source: original
+notes: Quinoa comes from the pantry, not bought. Peanuts go in after cooking so they stay crunchy; for the best texture keep a
+  few aside and add on reheat.
+status: library

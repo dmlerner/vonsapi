@@ -1,0 +1,40 @@
+id: sous-vide
+name: Sous vide
+category: heat
+level: 3
+prerequisites: [marinate, sear]
+summary: Cook sealed food in a water bath held at the exact final temperature, then sear to finish.
+why: The food can never get hotter than the water, so it can't overcook, and a precise temperature gives repeatable texture. The safety comes from holding temperature for long enough, not from hitting a single number.
+how:
+  - Season, put the food in a bag in one layer, and remove the air (water displacement method, or a vacuum sealer).
+  - Heat the bath to the target. Submerge fully; weigh down floating bags.
+  - Cook at least the minimum time for the thickness (see table), and no more than the max in the recipe; extra time at low temperature turns meat mushy.
+  - Hot-bath food that will not be eaten right away - chill in ice water for 15 to 30 minutes, then refrigerate (see cool-and-store).
+  - Pat very dry and sear hard and briefly, 1 to 2 minutes a side, to brown without overcooking the inside.
+cues:
+  - Bath is at the set temperature before the bag goes in.
+  - Bag is fully underwater, with no air pockets.
+  - The meat is evenly colored through when sliced, with a firm-but-juicy bite.
+mistakes:
+  - Skipping the sear and serving pale meat.
+  - Searing too long and undoing the careful cook.
+  - Not drying before the sear.
+  - Using a low-temperature bath for too short a time for the thickness (the safety table matters).
+  - Bag floating partly out of the water.
+doneness:
+  - food: chicken thighs, 165 F bath
+    safe_kind: poultry
+    safe_f: 165
+    quality_f: "thighs 175-185 F for tender texture (quality target, not a safety minimum)"
+    note: At 165 F the bath itself is the FSIS instant minimum, so a thickness-based table is not needed.
+  - food: chicken breast, low-temperature bath
+    safe_kind: time-temp
+    safe_f: 140
+    note: "Baldwin, Table 4.1, for 25 mm (about 1 in) thick starting at 41 F: 140 F 1 h 30 min, 145.5 F 1 h 15 min, 149 F 55 min. 35 mm: 2 h 15 min / 1 h 45 min / 1 h 30 min. 40 mm: 2 h 30 min / 2 h / 1 h 45 min. These are pasteurization times from a cold start; they are longer than the 165 F instant rule but equivalent by lethality. Double the time with an acidic marinade."
+  - food: pork tenderloin or beef, 140 F bath
+    safe_kind: time-temp
+    safe_f: 140
+    note: "Baldwin, Table 5.1, 140 F (60 C) starting at 41 F: 25 mm 1 h 30 min, 35 mm 1 h 45 min, 40 mm 2 h, 45 mm 2 h 15 min, 50 mm 2 h 30 min. A 140 F bath is below the FSIS 145 F whole-cut instant minimum and is safe only through the time-and-temperature table; for a pork tenderloin 2 h is right for about 40 mm thickness. Quality: 140 F pork is juicy and slightly pink."
+sources:
+  - https://www.douglasbaldwin.com/sous-vide.html
+  - https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-minimum-internal-temperature

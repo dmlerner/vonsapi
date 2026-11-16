@@ -1,0 +1,5 @@
+#!/bin/bash
+# Run the mealprep CLI with the repo's venv:  scripts/mealprep fdc-load
+ROOT="$(cd "$(dirname "$(readlink -f "$0")")/.." && pwd)"
+export PYTHONPATH="$ROOT/mealprep:$ROOT${PYTHONPATH:+:$PYTHONPATH}"
+exec "$ROOT/venv/bin/python" -m mealprep "$@"

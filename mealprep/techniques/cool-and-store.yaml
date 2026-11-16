@@ -1,0 +1,27 @@
+id: cool-and-store
+name: Cooling, portioning and storing safely
+category: safety
+level: 1
+prerequisites: []
+summary: Get cooked food into the fridge fast, in shallow containers, and eat within the safe window.
+why: Bacteria multiply fastest between 40 and 140 F (the danger zone). Cooking kills most of them, but spores and later contamination grow back if food stays warm. Meal prep sits in the fridge for days, so cooling is the main safety step.
+how:
+  - Divide into shallow containers (about 2 inches deep) as soon as cooking is done. Leave the lids off until the steam stops.
+  - Refrigerate within 2 hours of cooking (1 hour if it is above 90 F), ideally within about an hour. Keep the fridge at 40 F or below; 37 F is a good target.
+  - Eat refrigerated leftovers within 3 to 4 days; freeze what you will not eat by then.
+  - Pack sauces and crunchy toppings separately.
+  - Reheat to 165 F before eating, and stir halfway through so it heats evenly.
+cues:
+  - Containers are no longer steaming and feel cool within the hour.
+mistakes:
+  - One big hot pot left on the stove or in the fridge.
+  - Leaving food out more than 2 hours.
+  - Reheating partway only.
+doneness:
+  - food: leftovers (reheating)
+    safe_kind: leftovers
+    safe_f: 165
+    note: Reheat to 165 F.
+sources:
+  - https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/leftovers-and-food-safety
+  - https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-minimum-internal-temperature

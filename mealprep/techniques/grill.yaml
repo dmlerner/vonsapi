@@ -1,0 +1,28 @@
+id: grill
+name: Grilling
+category: heat
+level: 2
+prerequisites: [marinate]
+summary: Cook over direct high heat for char and smoke, using a cooler zone to manage flare-ups.
+why: Direct heat gives fast browning and char flavor. A two-zone fire lets you sear then finish gently.
+how:
+  - Preheat 10 to 15 minutes, scrape the grates clean, and oil them lightly (oil the food, not a hot grate).
+  - Put food on the hot side. Don't move it until it releases (3 to 5 minutes), then turn once.
+  - Move to the cool side if it is browned but not done, or if flames flare.
+  - Vegetables - cook to marked and tender, thicker planks (1.5 cm) hold together best.
+  - Rest meat 5 minutes before cutting.
+cues:
+  - Dark grill marks and clean release from the grate.
+  - Juices run clear-ish; a thermometer is better.
+mistakes:
+  - Poking and flipping repeatedly.
+  - Sugary marinade directly over flame.
+  - Cutting immediately, which loses juices.
+doneness:
+  - food: chicken thighs
+    safe_kind: poultry
+    safe_f: 165
+    quality_f: "thighs 175-185 F for tender texture (quality target, not a safety minimum)"
+    note: Thighs stay juicy well past 165 F; use the high end if they feel rubbery at 165.
+sources:
+  - https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-minimum-internal-temperature

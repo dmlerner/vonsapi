@@ -1,0 +1,21 @@
+id: saute-soften
+name: Sauteing and softening aromatics
+category: heat
+level: 1
+prerequisites: [knife-dice]
+summary: Cook chopped onion, peppers, garlic or other vegetables in fat until soft, without browning (sweat) or with light color (saute).
+why: Heat and fat soften the vegetable's structure, tame the raw bite, and dissolve flavor compounds into the oil, which then carries them through the whole dish.
+how:
+  - Heat the pan on medium, add oil, then the vegetables with a pinch of salt (salt draws water and helps them soften).
+  - Stir every minute or so. Sweat for 5 to 8 minutes until soft and translucent; for more flavor keep going until golden.
+  - Add garlic and ginger for the last 30 to 60 seconds only.
+  - Dry vegetables like mushrooms - cook until their water has evaporated and they start to brown.
+cues:
+  - Onion turns translucent and sweet-smelling.
+  - A gentle sizzle, not a roar.
+  - "Mushrooms: first they release water, then the pan dries and the sizzle gets louder; that is when they brown."
+mistakes:
+  - Heat too high, so the outsides burn before the centers soften.
+  - Garlic added at the start and burnt.
+  - Overcrowded pan, so vegetables steam instead.
+sources: []

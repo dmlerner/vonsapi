@@ -1,0 +1,19 @@
+id: knife-mince
+name: Mincing garlic and ginger
+category: knife
+level: 1
+prerequisites: [knife-grip]
+summary: Chop garlic and ginger into tiny pieces that melt into the dish.
+why: Small pieces spread flavor evenly and cook in seconds. Larger chunks give harsh, uneven bites and burn more easily.
+how:
+  - Smash the garlic clove with the flat of the knife; the skin slips off.
+  - Slice thin, then chop across the slices, rocking the knife and gathering the pile back together, until it looks like coarse sand.
+  - Ginger - peel with the edge of a spoon, slice thin against the grain, stack the slices, cut to matchsticks, then cut across.
+  - A pinch of salt on the board helps garlic turn to paste.
+cues:
+  - Pieces smaller than a grain of rice.
+  - The board smells strongly of garlic.
+mistakes:
+  - Adding minced garlic to a very hot dry pan; it goes bitter in under 30 seconds. Add it last, to a moist pan.
+  - Leaving large chunks in a slow-cooked dish.
+sources: []

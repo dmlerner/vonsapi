@@ -1,0 +1,283 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>__TITLE__</title>
+<style>
+:root{--bg:#faf8f4;--fg:#1d1b18;--mute:#6d675e;--card:#fff;--line:#ddd6ca;--accent:#2b7a4b;--accent-fg:#fff;--warn:#b4440e;--chip:#fff3d6}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#14130f;--fg:#efebe3;--mute:#a49d90;--card:#1f1d18;--line:#38342c;--accent:#4fb37b;--accent-fg:#06210f;--warn:#ff9a62;--chip:#3b3216}}
+:root[data-theme=dark]{--bg:#14130f;--fg:#efebe3;--mute:#a49d90;--card:#1f1d18;--line:#38342c;--accent:#4fb37b;--accent-fg:#06210f;--warn:#ff9a62;--chip:#3b3216}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.45 system-ui,-apple-system,sans-serif;padding:0 16px calc(24px + env(safe-area-inset-bottom))}
+main{max-width:640px;margin:0 auto}
+header.top{position:sticky;top:0;background:var(--bg);padding:10px 0 8px;z-index:5;border-bottom:1px solid var(--line)}
+.bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden}
+.bar>i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+.meta{display:flex;justify-content:space-between;color:var(--mute);font-size:15px;margin-top:6px}
+#timers{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+#timers:empty{display:none}
+.chip{background:var(--chip);border:2px solid var(--line);border-radius:999px;padding:8px 14px;font-weight:600;font-variant-numeric:tabular-nums;min-height:44px;color:var(--fg);font-size:17px}
+.chip.ring{border-color:var(--warn);animation:pulse 1s infinite}
+@keyframes pulse{50%{background:var(--warn);color:#fff}}
+h1{font-size:22px;margin:18px 0 4px}
+h2{font-size:19px;margin:22px 0 8px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;margin:12px 0}
+button{font:inherit;color:inherit}
+.btn{display:block;width:100%;min-height:64px;border:0;border-radius:14px;background:var(--accent);color:var(--accent-fg);font-size:24px;font-weight:700;margin-top:14px}
+.btn.alt{background:var(--card);color:var(--fg);border:2px solid var(--line);font-size:18px;min-height:52px;font-weight:600}
+.btn:active{transform:scale(.98)}
+.tag{display:inline-block;font-size:13px;color:var(--mute);text-transform:uppercase;letter-spacing:.05em}
+#now .text{font-size:26px;line-height:1.3;margin:6px 0 8px;font-weight:600}
+#next{opacity:.5;margin:14px 2px;font-size:17px}
+.uses{color:var(--mute);font-size:15px}
+.getout label{display:flex;gap:12px;align-items:center;min-height:52px;padding:6px 0;border-bottom:1px solid var(--line)}
+.getout label:last-child{border-bottom:0}
+.getout input{width:26px;height:26px;flex:none;accent-color:var(--accent)}
+.getout .amt{font-weight:700}
+.getout .buy{font-size:12px;color:var(--mute);margin-left:auto;white-space:nowrap}
+.getout input:checked~span{opacity:.45;text-decoration:line-through}
+.portion input{width:100%;font:inherit;font-size:22px;padding:10px;border-radius:10px;border:2px solid var(--line);background:var(--bg);color:var(--fg);min-height:52px}
+.portion .res{font-size:22px;font-weight:700;margin:8px 0}
+details.how{margin-top:10px}
+details.how h3{font-size:18px;margin:8px 0}
+details.how ol,details.how ul{padding-left:22px;margin:4px 0 10px}
+details.how li{margin:4px 0}
+#banner ul{margin:6px 0 0}
+#banner ul.plain li{border-bottom:0;padding:4px 0}
+.pill{display:inline-block;background:var(--chip);border-radius:999px;padding:2px 10px;font-size:13px;margin-left:6px}
+details.how summary{min-height:44px;display:flex;align-items:center;color:var(--mute)}
+.hidden{display:none!important}
+ul.plain{list-style:none;padding:0;margin:0}
+ul.plain li{padding:8px 0;border-bottom:1px solid var(--line)}
+#banner:empty{display:none}
+#banner{background:var(--chip);border-radius:12px;padding:12px 14px;margin:12px 0}
+.link{background:none;border:0;color:var(--mute);text-decoration:underline;min-height:44px;font-size:15px}
+</style>
+</head>
+<body>
+<main>
+<header class="top">
+  <div class="bar"><i id="prog"></i></div>
+  <div class="meta"><span id="progtxt"></span><span id="eta"></span></div>
+  <div id="timers"></div>
+</header>
+<div id="banner"><!-- slot: "today you're practicing X" --></div>
+
+<section id="getout-section">
+  <h1>Get out</h1>
+  <div id="equip" class="uses"></div>
+  <div id="getout"></div>
+  <button class="btn" id="start">Start cooking</button>
+</section>
+
+<section id="cook-section" class="hidden">
+  <div class="card" id="now">
+    <span class="tag" id="tag"></span>
+    <div class="text" id="text"></div>
+    <div class="uses" id="uses"></div>
+    <div id="steptimers"></div>
+    <div class="portion" id="portion"></div>
+    <details class="how hidden" id="how"><summary id="howsum">How and why</summary><div id="howbody"></div></details>
+    <button class="btn" id="done">Done</button>
+  </div>
+  <div id="next"></div>
+  <button class="link" id="back">Back one step</button>
+</section>
+
+<section id="finish-section" class="hidden">
+  <h1>Cooling and labels</h1>
+  <div class="card"><ul class="plain" id="finish"></ul></div>
+  <h2>Eating order</h2>
+  <div class="card"><ul class="plain" id="eating"></ul></div>
+  <div id="after-cook"></div>
+  <button class="link" id="reset">Start over</button>
+</section>
+</main>
+
+<script id="data" type="application/json">__DATA__</script>
+<script>
+"use strict";
+const D = JSON.parse(document.getElementById("data").textContent);
+const KEY = "mealprep:" + D.week;
+const $ = id => document.getElementById(id);
+const el = (tag, attrs, ...kids) => { const e = document.createElement(tag); Object.assign(e, attrs || {}); kids.forEach(k => e.append(k)); return e; };
+let S = {idx: -1, checked: {}, timers: [], weights: {}, started: null};
+try { Object.assign(S, JSON.parse(localStorage.getItem(KEY) || "{}")); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) {} };
+const steps = D.steps, N = steps.length;
+const fmtClock = ms => new Date(ms).toLocaleTimeString([], {hour: "numeric", minute: "2-digit"});
+const fmtMS = s => Math.floor(s / 60) + ":" + String(Math.floor(s % 60)).padStart(2, "0");
+
+// ---- wake lock
+let lock = null;
+async function wake() { try { if ("wakeLock" in navigator && !lock) { lock = await navigator.wakeLock.request("screen"); lock.addEventListener("release", () => lock = null); } } catch (e) {} }
+document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible" && S.idx >= 0 && S.idx < N) wake(); });
+
+// ---- get out
+function buildGetOut() {
+  const g = $("getout"); g.textContent = "";
+  $("equip").textContent = D.equipment.length ? "Equipment: " + D.equipment.join(", ") : "";
+  D.getout.forEach(r => {
+    const card = el("div", {className: "card getout"}, el("strong", {textContent: r.recipe}));
+    r.items.forEach(it => {
+      const cb = el("input", {type: "checkbox", checked: !!S.checked[it.id]});
+      cb.onchange = () => { S.checked[it.id] = cb.checked; save(); };
+      const lab = el("label", {}, cb, el("span", {}, el("span", {className: "amt", textContent: it.amount}), " " + it.food + (it.optional ? " (optional)" : "")));
+      if (it.shop) lab.append(el("span", {className: "buy", textContent: "from the store"}));
+      card.append(lab);
+    });
+    g.append(card);
+  });
+  if (D.staples.length) g.append(el("div", {className: "uses", textContent: "Low on staples: " + D.staples.join(", ")}));
+}
+
+// ---- timers
+let audio = null;
+function beep() {
+  try {
+    audio = audio || new (window.AudioContext || window.webkitAudioContext)();
+    [0, .35, .7].forEach(t => { const o = audio.createOscillator(), gn = audio.createGain(); o.frequency.value = 880; o.connect(gn); gn.connect(audio.destination); gn.gain.value = .3; o.start(audio.currentTime + t); o.stop(audio.currentTime + t + .2); });
+  } catch (e) {}
+}
+function startTimer(label, minutes) {
+  if (audio === null) { try { audio = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) {} }   // unlock audio on a tap
+  S.timers.push({label, end: Date.now() + minutes * 60000, fired: false}); save(); renderTimers();
+}
+function renderTimers() {
+  const box = $("timers"); box.textContent = "";
+  S.timers.forEach((t, i) => {
+    const left = Math.max(0, Math.round((t.end - Date.now()) / 1000));
+    const chip = el("button", {className: "chip" + (left === 0 ? " ring" : ""), textContent: t.label + " " + (left ? fmtMS(left) : "DONE")});
+    chip.onclick = () => { if (left === 0 || confirm("Cancel " + t.label + "?")) { S.timers.splice(i, 1); save(); renderTimers(); } };
+    box.append(chip);
+  });
+}
+setInterval(() => {
+  let fire = false;
+  S.timers.forEach(t => { if (!t.fired && Date.now() >= t.end) { t.fired = true; fire = true; } });
+  if (fire) { save(); beep(); if (navigator.vibrate) navigator.vibrate([400, 150, 400, 150, 400]); }
+  renderTimers(); renderMeta();
+}, 1000);
+
+// ---- progress / ETA
+function renderMeta() {
+  const done = Math.max(0, Math.min(S.idx, N));
+  $("prog").style.width = (100 * done / N) + "%";
+  $("progtxt").textContent = S.idx < 0 ? N + " steps, about " + Math.round(D.total_minutes) + " min" : done + " of " + N + " done";
+  const rem = S.idx < 0 ? D.total_minutes : S.idx >= N ? 0 : D.total_minutes - steps[S.idx].start;
+  $("eta").textContent = S.idx >= N ? "finished" : "done about " + fmtClock(Date.now() + rem * 60000);
+}
+
+// ---- portion by weight
+function portionUI(st) {
+  const box = $("portion"); box.textContent = "";
+  if (!st.portion) return;
+  const mk = (key, label) => {
+    const inp = el("input", {type: "number", inputMode: "decimal", placeholder: "grams, container tared", value: S.weights[key] || ""});
+    const res = el("div", {className: "res"});
+    const calc = () => {
+      const w = parseFloat(inp.value); S.weights[key] = inp.value; save();
+      res.textContent = w > 0 ? st.portion.people.map(p => p.n + " × " + Math.round(w * p.share) + " g " + p.eater).join(", ") : "";
+    };
+    inp.oninput = calc; calc();
+    return el("div", {}, el("label", {textContent: label}), inp, res);
+  };
+  box.append(mk(st.id + ":main", "Weigh everything cooked in the pot (g), without the container:"));
+  st.portion.sauce.length && box.append(mk(st.id + ":sauce", "If " + st.portion.sauce.join(", ") + " is packed separately, weigh it (g):"));
+}
+
+// ---- main step view
+function show() {
+  const started = S.idx >= 0, fin = S.idx >= N;
+  $("getout-section").classList.toggle("hidden", started);
+  $("cook-section").classList.toggle("hidden", !started || fin);
+  $("finish-section").classList.toggle("hidden", !fin);
+  if (started && !fin) {
+    const st = steps[S.idx], nx = steps[S.idx + 1];
+    $("tag").textContent = (st.kind === "cleanup" ? "Cleanup" : st.recipe) + "  ·  step " + (S.idx + 1) + " of " + N;
+    $("text").textContent = st.text;
+    $("uses").textContent = (st.uses.length ? "Uses: " + st.uses.join(", ") + ".  " : "") + (st.hands ? Math.round(st.hands) + " min hands-on" : "") + (st.passive ? ", then " + Math.round(st.passive) + " min on its own" : "");
+    const tb = $("steptimers"); tb.textContent = "";
+    st.timers.forEach(t => tb.append(el("button", {className: "btn alt", textContent: "Start timer: " + t.label + " (" + Math.round(t.minutes) + " min)", onclick: () => { wake(); startTimer(t.label, t.minutes); }})));
+    portionUI(st);
+    $("how").classList.toggle("hidden", !st.details);
+    $("how").open = false;   // collapsed so Done stays on screen; the banner says what to open
+    $("howsum").textContent = st.technique ? "How and why: " + st.technique : "How and why";
+    $("howbody").innerHTML = st.details || "";
+    $("next").textContent = nx ? "Next up: " + nx.text : "Next up: cooling and labels";
+    $("done").textContent = st.portion ? "Packed, done" : "Done";
+    $("back").classList.toggle("hidden", S.idx === 0);
+    window.scrollTo(0, 0);
+  }
+  renderMeta();
+}
+$("start").onclick = () => { S.idx = 0; S.started = Date.now(); save(); wake(); show(); };
+$("done").onclick = () => { S.idx++; if (S.idx >= N && !S.finished) S.finished = Date.now(); save(); if (S.idx >= N && lock) { lock.release(); } show(); };
+$("back").onclick = () => { if (S.idx > 0) { S.idx--; save(); show(); } };
+$("reset").onclick = () => { if (confirm("Clear progress for this week?")) { S = {idx: -1, checked: {}, timers: [], weights: {}, started: null, finished: null, rate: S.rate}; save(); buildGetOut(); buildRating(); renderTimers(); show(); } };
+
+// ---- finish
+D.finish.forEach(t => $("finish").append(el("li", {textContent: t})));
+const byDay = {};
+D.eating.forEach(s => (byDay[s.day] = byDay[s.day] || {date: s.date, wd: s.weekday, items: []}).items.push(s));
+Object.keys(byDay).sort((a, b) => a - b).forEach(d => {
+  const g = byDay[d];
+  $("eating").append(el("li", {}, el("strong", {textContent: g.wd + " " + g.date.slice(5)}), el("br"),
+    g.items.map(s => s.eater + ": " + s.recipe + " #" + s.container + (s.freeze ? " (freeze, move to fridge the night before)" : "")).join("; ")));
+});
+
+// ---- rating form: makes a code to paste into `mealprep rate --paste` (no server, works offline)
+function b64url(str) {
+  const bytes = new TextEncoder().encode(str); let bin = "";
+  bytes.forEach(b => bin += String.fromCharCode(b));
+  return btoa(bin).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+}
+function buildRating() {
+  const box = $("after-cook"); box.textContent = "";
+  S.rate = S.rate || {};
+  box.append(el("h2", {textContent: "How did it go?"}),
+    el("div", {className: "uses", textContent: "Fill in what you can now (difficulty, notes) and the rest after you have eaten it (taste, held up). Leave anything blank to skip it."}));
+  const out = el("textarea", {readOnly: true, rows: 3, className: "code"});
+  const hint = el("div", {className: "uses"});
+  const refresh = () => {
+    const entries = D.recipes.map(r => {
+      const v = S.rate[r.name] || {};
+      return {n: r.name, t: v.t || undefined, y: v.y, d: v.d || undefined, h: v.h, x: (v.x || "").trim() || undefined};
+    }).filter(e => e.t || e.y !== undefined || e.d || e.h !== undefined || e.x);
+    out.value = entries.length ? "MP1:" + b64url(JSON.stringify({w: D.week, r: entries})) : "";
+    const mins = S.started && S.finished ? Math.max(1, Math.round((S.finished - S.started) / 60000)) : 0;
+    hint.textContent = (entries.length ? "On the desktop: mealprep rate --paste '" + out.value + "'" : "") +
+      (mins ? "\n\nIf you have not logged the cook yet: mealprep cooked --minutes " + mins : "");
+    hint.style.whiteSpace = "pre-wrap"; hint.style.wordBreak = "break-all";
+  };
+  const choices = (rec, key, label, opts) => {
+    const row = el("div", {className: "rrow"}, el("span", {textContent: label + " "}));
+    opts.forEach(([val, txt]) => {
+      const b = el("button", {className: "chip", textContent: txt});
+      const paint = () => b.style.outline = (S.rate[rec] || {})[key] === val ? "3px solid currentColor" : "none";
+      b.onclick = () => { const v = S.rate[rec] = S.rate[rec] || {}; v[key] = v[key] === val ? undefined : val; save(); row.querySelectorAll("button").forEach(x => x.paint && x.paint()); refresh(); };
+      b.paint = paint; paint(); row.append(b);
+    });
+    return row;
+  };
+  D.recipes.forEach(r => {
+    const card = el("div", {className: "card"}, el("strong", {textContent: r.name + (r.trial ? " (NEW: rate it, it graduates or retires on your answer)" : "")}));
+    const n5 = [1, 2, 3, 4, 5].map(i => [i, String(i)]), yn = [[true, "yes"], [false, "no"]];
+    card.append(choices(r.name, "d", "Difficulty (5 = hard)", n5), choices(r.name, "t", "Taste (5 = great)", n5),
+      choices(r.name, "y", "Cook it again?", yn), choices(r.name, "h", "Still good on day 4?", yn));
+    const ta = el("input", {type: "text", placeholder: "notes: too salty, thighs dry by day 4...", value: (S.rate[r.name] || {}).x || ""});
+    ta.oninput = () => { (S.rate[r.name] = S.rate[r.name] || {}).x = ta.value; save(); refresh(); };
+    card.append(ta); box.append(card);
+  });
+  box.append(out, hint);
+  box.append(el("button", {className: "btn alt", textContent: "Copy code", onclick: () => { out.select(); try { navigator.clipboard.writeText(out.value); } catch (e) { document.execCommand("copy"); } }}));
+  refresh();
+}
+if (D.banner) $("banner").innerHTML = D.banner;
+buildGetOut(); renderTimers(); buildRating(); show();
+if (S.idx >= 0 && S.idx < N) wake();
+</script>
+</body>
+</html>

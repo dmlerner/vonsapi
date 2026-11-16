@@ -1,0 +1,26 @@
+id: mix-and-shape
+name: Mixing and shaping meatballs
+category: prep
+level: 1
+prerequisites: []
+summary: Combine ground meat with binders gently and portion into even balls.
+why: Overmixing makes ground meat dense and rubbery. Even size means even cooking.
+how:
+  - Combine the binders (oats, egg, cheese) and seasoning first, then add the meat.
+  - Mix with your fingertips just until combined.
+  - Wet your hands and portion with a scoop, then roll lightly into 4 cm balls.
+  - Space them on a lined sheet pan.
+cues:
+  - Mix looks combined, not pasty.
+  - Balls are the same size.
+mistakes:
+  - Overmixing.
+  - Packing the balls tightly.
+  - Uneven sizes.
+doneness:
+  - food: ground turkey or chicken meatballs
+    safe_kind: ground-poultry
+    safe_f: 165
+    note: Probe the center of the biggest ball.
+sources:
+  - https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-minimum-internal-temperature

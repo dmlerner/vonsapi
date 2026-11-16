@@ -1,0 +1,146 @@
+name: High-protein Beef Stew
+servings_basis: 4
+keeps_days: 4
+freezes: true
+components:
+  protein:
+  - food: beef round top round raw
+    fdc: 169534
+    qty: 900 g
+    scalable: true
+  sauce:
+  - food: salt
+    fdc: 173468
+    qty: 4 g
+  - food: black pepper
+    fdc: 170931
+    qty: 1 g
+  - food: olive oil
+    fdc: 171413
+    qty: 18 g
+  - food: all-purpose flour
+    fdc: 168894
+    qty: 25 g
+  - food: beef broth
+    fdc: 171538
+    qty: 600 g
+  - food: red wine
+    fdc: 173190
+    qty: 250 g
+  - food: worcestershire sauce
+    fdc: 171610
+    qty: 11 g
+  - food: tomato paste
+    fdc: 170459
+    qty: 32 g
+  - food: thyme dried
+    fdc: 170938
+    qty: 3 g
+  - food: bay leaf
+    fdc: 170917
+    qty: 2 g
+  veg:
+  - food: onion
+    fdc: 170000
+    qty: 200 g
+    scalable: true
+  - food: garlic
+    fdc: 169230
+    qty: 12 g
+    scalable: true
+  - food: carrots
+    fdc: 170393
+    qty: 250 g
+    scalable: true
+  - food: celery
+    fdc: 169988
+    qty: 200 g
+    scalable: true
+  - food: mushrooms white
+    fdc: 169251
+    qty: 300 g
+    scalable: true
+  - food: parsnips
+    fdc: 170417
+    qty: 150 g
+    scalable: true
+  - food: green beans
+    fdc: 169961
+    qty: 300 g
+    scalable: true
+  - food: parsley
+    fdc: 170416
+    qty: 2 g
+    scalable: true
+  carb:
+  - food: potatoes baby
+    fdc: 170028
+    qty: 300 g
+    scalable: true
+steps:
+- id: s1
+  do: Cut the {beef round top round raw} into large chunks and pat dry. Season with {salt} and {black pepper}.
+  minutes: 10
+  hands_on: 10
+  technique: dry-the-surface
+- id: s2
+  do: Heat half the {olive oil} in a heavy casserole pot over high heat until almost smoking. Brown the beef aggressively
+    in two batches, about 4 minutes per batch, then remove to a bowl.
+  minutes: 14
+  hands_on: 14
+  technique: sear
+- id: s3
+  do: Lower heat to medium high and add the remaining {olive oil}. Cook the {onion} and {garlic} for 2 minutes until golden
+    at the edges.
+  minutes: 3
+  hands_on: 3
+- id: s4
+  do: Add {carrots}, {celery}, {parsnips} and {mushrooms white}. Stir for 3 minutes to coat in the flavours.
+  minutes: 4
+  hands_on: 4
+- id: s5
+  do: Sprinkle {all-purpose flour} over the vegetables and stir to coat.
+  minutes: 1
+  hands_on: 1
+- id: s6
+  do: Add {beef broth}, {red wine}, {tomato paste} and {worcestershire sauce}. Stir to dissolve the paste and flour.
+  minutes: 2
+  hands_on: 2
+- id: s7
+  do: Return the beef with its juices to the pot. Add {thyme dried}, {bay leaf} and {potatoes baby}, and stir. Add a splash
+    of water if the liquid does not nearly cover everything.
+  minutes: 2
+  hands_on: 2
+- id: s8
+  do: Bring to a simmer, then reduce to low. Cover and cook gently for 1 hour 45 minutes until the beef is tender.
+  minutes: 105
+  hands_on: 5
+  technique: simmer
+- id: s9
+  do: Uncover, add the {green beans} and simmer for 30 minutes until the sauce reduces to a thin gravy. Taste and add more
+    salt if needed. Remove the bay leaf.
+  minutes: 30
+  hands_on: 3
+  technique: simmer
+- id: s10
+  do: Stir in the chopped {parsley}. Cool, then portion into 4 containers and refrigerate.
+  minutes: 20
+  hands_on: 5
+  technique: knife-dice
+tags:
+- stew
+- braise
+- beef
+- high-protein
+- one-pot
+source: https://www.recipetineats.com/beef-stew/
+notes: 'DRAFT adapted by `mealprep import --adapt` from the tested recipe at https://www.recipetineats.com/beef-stew/. The
+  model rescaled/swapped ingredients to hit the targets; FDC ids and macros come from the nutrition DB. Review every flag,
+  then remove `draft: true`.
+
+  - beef round top round raw: CHECK weak FDC match -> ''Beef, round, top round, separable lean and fat, trimmed to 1/8" fat,
+  prime, raw''
+
+  - potatoes baby: CHECK weak FDC match -> ''Potatoes, raw, skin'''
+source_kind: tested-adapted
+status: candidate

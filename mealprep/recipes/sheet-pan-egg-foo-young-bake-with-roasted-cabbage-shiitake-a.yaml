@@ -1,0 +1,150 @@
+name: Sheet-Pan Egg Foo Young Bake with Roasted Cabbage, Shiitake and Edamame
+servings_basis: 4
+keeps_days: 4
+freezes: false
+components:
+  protein:
+  - food: egg whole raw fresh
+    fdc: 171287
+    qty: 8 large
+    scalable: true
+  - food: egg white raw fresh
+    fdc: 172183
+    qty: 750 g
+    scalable: true
+  - food: tofu extra firm
+    fdc: 174290
+    qty: 250 g
+    scalable: true
+  veg:
+  - food: edamame frozen shelled
+    fdc: 168411
+    qty: 200 g
+    scalable: true
+  - food: cabbage
+    fdc: 169975
+    qty: 400 g
+    scalable: true
+  - food: green beans
+    fdc: 169961
+    qty: 300 g
+    scalable: true
+  - food: mushrooms shiitake
+    fdc: 169242
+    qty: 200 g
+    scalable: true
+  - food: scallions
+    fdc: 170005
+    qty: 100 g
+    scalable: true
+  carb:
+  - food: brown rice
+    fdc: 169703
+    qty: 90 g
+    scalable: true
+  sauce:
+  - food: canola oil
+    fdc: 172336
+    qty: 1 tbsp
+  - food: sesame oil
+    fdc: 171016
+    qty: 1 tbsp
+  - food: soy sauce
+    fdc: 174277
+    qty: 4 tbsp
+  - food: rice vinegar
+    fdc: 172237
+    qty: 2 tbsp
+  - food: chili-garlic sauce
+    fdc: 171186
+    qty: 1 tbsp
+  - food: ginger root
+    fdc: 169231
+    qty: 20 g
+  - food: garlic
+    fdc: 169230
+    qty: 4 clove
+  - food: white pepper
+    fdc: 170933
+    qty: 0.5 tsp
+  other:
+  - food: cornstarch
+    fdc: 169698
+    qty: 1 tbsp
+steps:
+- id: s1
+  do: Heat oven to 425 F. Line two rimmed sheet pans with parchment.
+  minutes: 15
+  hands_on: 2
+  technique: roast-vegetables
+- id: s2
+  do: Cook {brown rice} in 1.5 cup water until tender, then keep covered.
+  minutes: 45
+  hands_on: 5
+  technique: cook-grains
+- id: s3
+  do: Cut {cabbage} into thin strips, trim and halve {green beans}, and slice {mushrooms shiitake}. Slice {scallions}, keeping
+    the whites and greens apart.
+  minutes: 12
+  hands_on: 12
+  technique: trim-meat
+- id: s4
+  do: Press {tofu extra firm} dry and cut into 1 cm cubes.
+  minutes: 5
+  hands_on: 5
+  technique: press-tofu
+- id: s5
+  do: Toss cabbage, green beans, mushrooms, scallion whites, tofu and frozen {edamame frozen shelled} with {canola oil} and
+    a splash of {soy sauce}. Spread across both pans.
+  minutes: 5
+  hands_on: 5
+- id: s6
+  do: Roast the vegetables for 22 minutes, stirring once, until browned at the edges.
+  minutes: 22
+  hands_on: 2
+  technique: roast-vegetables
+- id: s7
+  do: Mince {garlic} and {ginger root}. Whisk with the remaining {soy sauce}, {rice vinegar}, {chili-garlic sauce}, {sesame
+    oil} and {cornstarch} into a sauce. Set half aside for serving.
+  minutes: 5
+  hands_on: 5
+  technique: knife-mince
+- id: s8
+  do: Whisk {egg whole raw fresh}, {egg white raw fresh}, {white pepper} and the other half of the sauce until smooth.
+  minutes: 3
+  hands_on: 3
+  technique: season-and-taste
+- id: s9
+  do: Lower the oven to 375 F. Pour the egg mixture evenly over the roasted vegetables on both pans.
+  minutes: 3
+  hands_on: 3
+  technique: roast-vegetables
+- id: s10
+  do: Bake 16 to 18 minutes until just set in the center and not browned. Overcooking makes it rubbery on reheat.
+  minutes: 18
+  hands_on: 1
+  technique: roast-vegetables
+- id: s11
+  do: Sprinkle with scallion greens. Cut into 8 squares. Pack 2 squares with a quarter of the rice and drizzle with the reserved
+    sauce. Cool before lidding. Reheat gently at 50% power in the microwave.
+  minutes: 15
+  hands_on: 10
+  technique: cool-and-store
+tags:
+- asian
+- eggs
+- roast
+- sheet-pan
+- high-protein
+- chinese-inspired
+source: 'mealprep draft: cuisine=asian; protein=eggs; technique=roast'
+notes: 'DRAFT written by `mealprep draft` from the idea ''cuisine=asian; protein=eggs; technique=roast''. The model wrote
+  ingredients, amounts and steps only; FDC ids and macros come from the nutrition DB. Review every flag, check amounts, then
+  remove `draft: true`.
+
+  - edamame frozen shelled: CHECK weak FDC match -> ''Edamame, frozen, prepared''
+
+  - chili-garlic sauce: CHECK weak FDC match -> ''Sauce, tomato chili sauce, bottled, with salt''
+
+  - white pepper: CHECK weak FDC match -> ''Spices, pepper, white'''
+status: candidate

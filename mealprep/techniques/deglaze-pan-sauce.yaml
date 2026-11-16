@@ -1,0 +1,21 @@
+id: deglaze-pan-sauce
+name: Deglazing and quick pan sauce
+category: flavor
+level: 2
+prerequisites: [sear]
+summary: Dissolve the browned bits left in a pan with liquid, and use them as a sauce base.
+why: The fond (stuck brown bits) is concentrated roasted flavor. A little liquid dissolves it so it goes into the food.
+how:
+  - After searing, pour off excess fat but leave the browned bits.
+  - With the pan on medium heat, add a splash of liquid (water, stock, vinegar, wine, bag juices, tomato paste thinned with water).
+  - Scrape the bottom with a wooden spoon so the bits lift off.
+  - Simmer until reduced by about half, or add the beans or vegetables and let them pick it up.
+  - Taste; add a bit of acid (vinegar, lemon) or salt to finish.
+cues:
+  - The pan bottom comes up clean and the liquid turns brown.
+  - The sauce coats the back of a spoon.
+mistakes:
+  - Deglazing a black, burnt fond; the sauce tastes bitter.
+  - Too much liquid, so it takes forever to reduce.
+  - Skipping the final acid taste.
+sources: []

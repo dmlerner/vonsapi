@@ -1,0 +1,27 @@
+id: pressure-cook
+name: Pressure cooking (Instant Pot)
+category: heat
+level: 2
+prerequisites: []
+summary: Cook tough cuts in sealed steam pressure, which cuts a braise from hours to about an hour.
+why: Pressure raises the boiling point to about 240 F, so collagen breaks down much faster than in an open pot.
+how:
+  - Use the saute function to sear and soften aromatics, then deglaze the bottom thoroughly so nothing is stuck (a stuck bit can trigger a burn warning).
+  - Add the required minimum of thin liquid (usually 1/2 to 1 cup) and lock the lid with the valve on sealing.
+  - Cook on high pressure for the recipe's time, then leave to natural release for 10 to 15 minutes (or as long as the recipe says) before opening.
+  - Open away from your face. Shred with two forks.
+cues:
+  - The pot takes 10 to 15 minutes to come up to pressure before the timer starts; that is normal.
+  - Meat shreds easily when done.
+mistakes:
+  - Too little liquid, which gives a burn warning.
+  - Quick release on big meat cuts, which can leave them tough and dry.
+  - Thick sauces or tomato products at the bottom, which scorch.
+doneness:
+  - food: pork shoulder
+    safe_kind: whole-cut
+    safe_f: 145
+    quality_f: "195-205 F for shreddable (quality target, not a safety minimum)"
+    note: Safe quickly; it needs the time for texture.
+sources:
+  - https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-minimum-internal-temperature

@@ -1,0 +1,117 @@
+name: High-protein Mexican Shredded Chicken
+servings_basis: 4
+keeps_days: 4
+freezes: true
+components:
+  protein:
+  - food: chicken breast raw
+    fdc: 171077
+    qty: 900 g
+    scalable: true
+  carb:
+  - food: black beans canned
+    fdc: 175238
+    qty: 400 g
+    scalable: true
+  veg:
+  - food: tomatoes crushed canned
+    fdc: 170501
+    qty: 397 g
+    scalable: true
+  - food: red bell pepper
+    fdc: 170108
+    qty: 300 g
+    scalable: true
+  - food: onion
+    fdc: 170000
+    qty: 100 g
+    scalable: true
+  - food: garlic
+    fdc: 169230
+    qty: 6 g
+    scalable: true
+  sauce:
+  - food: chipotle peppers in adobo sauce canned
+    fdc: 170107
+    qty: 124 g
+  - food: oregano dried
+    fdc: 171328
+    qty: 1 g
+  - food: sugar granulated
+    fdc: 169655
+    qty: 8 g
+  - food: salt
+    fdc: 173468
+    qty: 5 g
+  - food: black pepper
+    fdc: 170931
+    qty: 0.5 g
+  - food: olive oil
+    fdc: 171413
+    qty: 40 g
+  - food: lime juice
+    fdc: 168156
+    qty: 31 g
+  other:
+  - food: avocado
+    fdc: 171705
+    qty: 150 g
+steps:
+- id: s1
+  do: Slice the {red bell pepper} and {onion}, and mince the {garlic}.
+  minutes: 10
+  hands_on: 10
+  technique: knife-slice
+- id: s2
+  do: Put {chicken breast raw}, {chipotle peppers in adobo sauce canned}, {tomatoes crushed canned}, {garlic}, {oregano dried},
+    {sugar granulated}, {salt}, {black pepper}, {red bell pepper}, {onion} and 1 cup water in a saucepan.
+  minutes: 3
+  hands_on: 3
+  technique: season-and-taste
+- id: s3
+  do: Simmer covered on medium-low for 40 to 50 minutes, turning the chicken now and then, until it shreds easily with 2 forks
+    (or pressure cook 35 minutes on high, or slow cook 4 hours on low).
+  minutes: 45
+  hands_on: 5
+  technique: simmer
+- id: s4
+  do: Remove the chicken and shred it with 2 forks.
+  minutes: 8
+  hands_on: 8
+  technique: shred-meat
+- id: s5
+  do: Stir {lime juice} and half of the {olive oil} into the sauce and vegetables, then puree with a stick blender. Adjust
+    salt and pepper.
+  minutes: 5
+  hands_on: 5
+  technique: season-and-taste
+- id: s6
+  do: Heat the remaining {olive oil} in a large skillet over high heat. Brown the shredded chicken in 2 batches until dark
+    golden on one side, then remove.
+  minutes: 12
+  hands_on: 12
+  technique: sear
+- id: s7
+  do: Stir the browned chicken and the drained {black beans canned} into the sauce and warm through.
+  minutes: 5
+  hands_on: 3
+- id: s8
+  do: Divide into 4 containers. Slice {avocado} fresh at serving and add on the side. Reheat in the microwave on days 3 and
+    4.
+  minutes: 5
+  hands_on: 5
+  technique: cool-and-store
+tags:
+- mexican
+- high-protein
+- braised
+- shredded chicken
+- batch
+source: https://www.recipetineats.com/mexican-shredded-chicken/
+notes: 'DRAFT adapted by `mealprep import --adapt` from the tested recipe at https://www.recipetineats.com/mexican-shredded-chicken/.
+  The model rescaled/swapped ingredients to hit the targets; FDC ids and macros come from the nutrition DB. Review every flag,
+  then remove `draft: true`.
+
+  - chipotle peppers in adobo sauce canned: CHECK weak FDC match -> ''Spaghetti, with meatballs in tomato sauce, canned'''
+source_kind: tested-adapted
+status: candidate

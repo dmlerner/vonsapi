@@ -1,0 +1,29 @@
+id: roast-vegetables
+name: Roasting vegetables and sheet-pan cooking
+category: heat
+level: 1
+prerequisites: [knife-slice]
+summary: Cook oiled vegetables in a hot oven until browned and caramelized at the edges.
+why: Dry heat of 425 F or more drives off water and browns the sugars at the surface, making vegetables sweet and savory rather than soggy.
+how:
+  - Heat the oven fully (425 to 450 F) and put the sheet pan in while heating if you want extra sizzle.
+  - Cut pieces to a similar size, toss with oil and salt in a bowl, and spread in one layer with gaps.
+  - Use two pans rather than crowding one. Rotate and flip halfway.
+  - Sheet-pan chicken - put the thighs on one pan and vegetables on another so each can brown; thigh pieces take about 25 to 35 minutes at 425 F.
+  - Roast until the edges are dark brown and a knife goes in with no resistance.
+cues:
+  - Browning at the edges, crisp tips on cauliflower and sprouts.
+  - Smell of sweet toasty roasted vegetables.
+mistakes:
+  - Crowded pan, so vegetables steam and go limp.
+  - Oven not preheated.
+  - Too little oil or no salt.
+  - Mixing quick-cooking and slow vegetables cut at the same size.
+doneness:
+  - food: chicken thighs (roast)
+    safe_kind: poultry
+    safe_f: 165
+    quality_f: "thighs 175-185 F for tender texture (quality target, not a safety minimum)"
+    note: Probe the thickest piece without touching bone.
+sources:
+  - https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-minimum-internal-temperature

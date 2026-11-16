@@ -1,0 +1,107 @@
+name: High-Protein Sous Vide Chicken Breast and Cilantro Lime Chicken Avocado Salad
+servings_basis: 4
+keeps_days: 3
+freezes: false
+components:
+  protein:
+  - food: chicken breast
+    fdc: 171077
+    qty: 900 g
+    scalable: true
+  sauce:
+  - food: salt
+    fdc: 173468
+    qty: 4 g
+  - food: olive oil
+    fdc: 171413
+    qty: 24 g
+  other:
+  - food: lime
+    fdc: 168155
+    qty: 100 g
+  veg:
+  - food: avocado
+    fdc: 171705
+    qty: 400 g
+    scalable: true
+  - food: red onion
+    fdc: 170000
+    qty: 80 g
+    scalable: true
+  - food: cilantro
+    fdc: 169997
+    qty: 20 g
+    scalable: true
+  - food: red bell pepper
+    fdc: 170108
+    qty: 400 g
+    scalable: true
+  - food: cabbage
+    fdc: 169975
+    qty: 300 g
+    scalable: true
+  carb:
+  - food: black beans canned
+    fdc: 175238
+    qty: 240 g
+    scalable: true
+steps:
+- id: s1
+  do: Heat a water bath in a sous vide cooker or the multi cooker (half-full) to 145°F (63°C).
+  minutes: 15
+  hands_on: 3
+  technique: sous-vide
+- id: s2
+  do: Season {chicken breast} with {salt}, split it into two gallon-size resealable bags in a single layer, and press out
+    the air.
+  minutes: 5
+  hands_on: 5
+  technique: season-and-taste
+- id: s3
+  do: Submerge the bags with the seals above the water and cook for 2 hours.
+  minutes: 120
+  hands_on: 2
+- id: s4
+  do: Meanwhile, dice {red bell pepper}, finely slice {cabbage}, dice {red onion}, and chop {cilantro}.
+  minutes: 15
+  hands_on: 15
+  technique: knife-dice
+- id: s5
+  do: Rinse and drain {black beans canned}. Juice {lime} and whisk the juice with {olive oil}.
+  minutes: 5
+  hands_on: 5
+  technique: season-and-taste
+- id: s6
+  do: Remove the bags, take out the chicken, and dice it small. Chill for 10 minutes.
+  minutes: 10
+  hands_on: 5
+  technique: knife-dice
+- id: s7
+  do: Combine the chicken with the pepper, cabbage, onion, cilantro, beans, and the lime dressing. Add salt to taste if needed.
+  minutes: 5
+  hands_on: 5
+  technique: season-and-taste
+- id: s8
+  do: Dice {avocado} and fold it in gently so it stays coated in lime juice.
+  minutes: 3
+  hands_on: 3
+  technique: knife-dice
+- id: s9
+  do: Divide into 4 airtight containers and refrigerate. Serve cold.
+  minutes: 5
+  hands_on: 5
+  technique: cool-and-store
+tags:
+- sous-vide
+- high-protein
+- cold
+- salad
+- lime
+- cilantro
+- no-reheat
+source: https://www.skinnytaste.com/sous-vide-chicken-breast/
+notes: 'DRAFT adapted by `mealprep import --adapt` from the tested recipe at https://www.skinnytaste.com/sous-vide-chicken-breast/.
+  The model rescaled/swapped ingredients to hit the targets; FDC ids and macros come from the nutrition DB. Review every flag,
+  then remove `draft: true`.'
+source_kind: tested-adapted
+status: candidate

@@ -1,0 +1,6178 @@
+{
+ "1 large can": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 175174,
+  "query": [
+   "large can"
+  ],
+  "require_all": [
+   "large",
+   "can"
+  ],
+  "unit": "lb"
+ },
+ "_doc": "Shipped defaults. ~/.config/mealprep/foods.json overrides entries by key. Entry: either {pinned: [bpn, ...] (ranked), query, fdc} or a commodity spec {query: [...], shelf: [...], require_any: [...], exclude: [...], accept: {lean_pct: [lo, hi]}, unit: lb, fdc: id | {default: id, lean_pct: {90: id}}, aliases: [...]}. Names and aliases match recipe ingredient names, case-insensitively.",
+ "acorn squash": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 168472,
+  "query": [
+   "acorn squash"
+  ],
+  "require_all": [
+   "acorn",
+   "squash"
+  ],
+  "unit": "lb"
+ },
+ "adobo seasoning": {
+  "exclude": [
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet "
+  ],
+  "fdc": 171331,
+  "query": [
+   "adobo seasoning"
+  ],
+  "require_all": [
+   "adobo",
+   "seasoning"
+  ],
+  "unit": "lb"
+ },
+ "all-purpose flour": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 168894,
+  "query": [
+   "all purpose flour"
+  ],
+  "require_all": [
+   "all",
+   "purpose",
+   "flour"
+  ],
+  "unit": "lb"
+ },
+ "allspice ground": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 171315,
+  "query": [
+   "allspice ground"
+  ],
+  "require_all": [
+   "allspice",
+   "ground"
+  ],
+  "unit": "lb"
+ },
+ "almonds": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 2262074,
+  "query": [
+   "almonds"
+  ],
+  "require_all": [
+   "almond"
+  ],
+  "unit": "lb"
+ },
+ "anchovy fillets canned in oil": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 174183,
+  "query": [
+   "anchovy fillets oil"
+  ],
+  "require_all": [
+   "fillet",
+   "oil"
+  ],
+  "unit": "lb"
+ },
+ "apple cider vinegar": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 173469,
+  "query": [
+   "apple cider vinegar"
+  ],
+  "require_all": [
+   "apple",
+   "cider",
+   "vinegar"
+  ],
+  "unit": "lb"
+ },
+ "apricots dried": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 173941,
+  "query": [
+   "apricots dried"
+  ],
+  "require_all": [
+   "apricot",
+   "dried"
+  ],
+  "unit": "lb"
+ },
+ "avocado": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 171705,
+  "query": [
+   "avocado"
+  ],
+  "require_all": [
+   "avocado"
+  ],
+  "unit": "lb"
+ },
+ "bacon": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 172439,
+  "query": [
+   "bacon"
+  ],
+  "require_all": [
+   "bacon"
+  ],
+  "unit": "lb"
+ },
+ "bacon raw": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 169308,
+  "query": [
+   "bacon"
+  ],
+  "require_all": [
+   "bacon"
+  ],
+  "unit": "lb"
+ },
+ "balsamic vinegar": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 172241,
+  "query": [
+   "balsamic vinegar"
+  ],
+  "require_all": [
+   "balsamic",
+   "vinegar"
+  ],
+  "unit": "lb"
+ },
+ "basil fresh": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 172232,
+  "query": [
+   "basil"
+  ],
+  "require_all": [
+   "basil"
+  ],
+  "unit": "lb"
+ },
+ "beef broth": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 171538,
+  "query": [
+   "beef broth"
+  ],
+  "require_all": [
+   "beef",
+   "broth"
+  ],
+  "unit": "lb"
+ },
+ "beef chuck roast boneless": {
+  "aliases": [
+   "beef chuck roast"
+  ],
+  "exclude": [
+   "cross rib",
+   "seasoned",
+   "bone-in",
+   "bone in",
+   "skin-on"
+  ],
+  "fdc": 174056,
+  "query": [
+   "beef chuck pot roast boneless"
+  ],
+  "require_any": [
+   "chuck"
+  ],
+  "shelf": [
+   "Beef Whole Cuts & Roasts"
+  ],
+  "unit": "lb"
+ },
+ "beef round eye of round roast raw": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 171819,
+  "query": [
+   "beef round eye round roast"
+  ],
+  "require_all": [
+   "beef",
+   "round",
+   "eye",
+   "round",
+   "roast"
+  ],
+  "unit": "lb"
+ },
+ "beef round top round raw": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 169534,
+  "query": [
+   "beef round top round"
+  ],
+  "require_all": [
+   "beef",
+   "round",
+   "top",
+   "round"
+  ],
+  "unit": "lb"
+ },
+ "beef top sirloin steak raw": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 2727574,
+  "query": [
+   "beef top sirloin steak"
+  ],
+  "require_all": [
+   "beef",
+   "top",
+   "sirloin",
+   "steak"
+  ],
+  "unit": "lb"
+ },
+ "bell pepper green": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170427,
+  "query": [
+   "bell pepper green"
+  ],
+  "require_all": [
+   "bell",
+   "pepper",
+   "green"
+  ],
+  "unit": "lb"
+ },
+ "bell pepper red": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170108,
+  "query": [
+   "bell pepper red"
+  ],
+  "require_all": [
+   "bell",
+   "pepper",
+   "red"
+  ],
+  "unit": "lb"
+ },
+ "black beans canned": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 175238,
+  "query": [
+   "black beans"
+  ],
+  "require_all": [
+   "black",
+   "bean"
+  ],
+  "unit": "lb"
+ },
+ "black pepper": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170931,
+  "query": [
+   "black pepper"
+  ],
+  "require_all": [
+   "black",
+   "pepper"
+  ],
+  "unit": "lb"
+ },
+ "black-eyed peas canned drained": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170104,
+  "query": [
+   "black eyed peas"
+  ],
+  "require_all": [
+   "black",
+   "pea"
+  ],
+  "unit": "lb"
+ },
+ "broccoli": {
+  "aliases": [
+   "broccoli florets",
+   "broccoli crowns"
+  ],
+  "exclude": [
+   "broccolini",
+   "organic"
+  ],
+  "fdc": 170379,
+  "query": [
+   "broccoli crowns"
+  ],
+  "require_any": [
+   "broccoli"
+  ],
+  "shelf": [
+   "Broccoli & Cauliflower"
+  ],
+  "unit": "lb"
+ },
+ "brown rice": {
+  "aliases": [
+   "dry brown rice"
+  ],
+  "exclude": [
+   "basmati",
+   "ready",
+   "pouch"
+  ],
+  "fdc": 169703,
+  "query": [
+   "brown rice"
+  ],
+  "require_any": [
+   "brown"
+  ],
+  "shelf": [
+   "Brown Rice"
+  ],
+  "unit": "lb"
+ },
+ "brown rice long-grain dry": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 168877,
+  "query": [
+   "brown rice long grain dry"
+  ],
+  "require_all": [
+   "brown",
+   "rice",
+   "long",
+   "grain"
+  ],
+  "unit": "lb"
+ },
+ "brown rice long-grain raw": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 168877,
+  "query": [
+   "brown rice long grain"
+  ],
+  "require_all": [
+   "brown",
+   "rice",
+   "long",
+   "grain"
+  ],
+  "unit": "lb"
+ },
+ "brown sugar": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 168833,
+  "query": [
+   "brown sugar"
+  ],
+  "require_all": [
+   "brown",
+   "sugar"
+  ],
+  "unit": "lb"
+ },
+ "brussels sprouts": {
+  "exclude": [
+   "organic",
+   "sliced",
+   "frozen",
+   "fire roasted"
+  ],
+  "fdc": 170383,
+  "query": [
+   "brussels sprouts"
+  ],
+  "require_any": [
+   "brussels sprouts"
+  ],
+  "shelf": [
+   "Beans & Peas",
+   "Packaged Vegetables",
+   "Specialty Vegetables"
+  ],
+  "unit": "lb"
+ },
+ "butter": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 173410,
+  "query": [
+   "butter"
+  ],
+  "require_all": [
+   "butter"
+  ],
+  "unit": "lb"
+ },
+ "butter unsalted": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 173410,
+  "query": [
+   "butter unsalted"
+  ],
+  "require_all": [
+   "butter",
+   "unsalted"
+  ],
+  "unit": "lb"
+ },
+ "cabbage": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 169975,
+  "query": [
+   "cabbage"
+  ],
+  "require_all": [
+   "cabbage"
+  ],
+  "unit": "lb"
+ },
+ "cabbage raw": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 169975,
+  "query": [
+   "cabbage"
+  ],
+  "require_all": [
+   "cabbage"
+  ],
+  "unit": "lb"
+ },
+ "cabbage red raw": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 169977,
+  "query": [
+   "cabbage red"
+  ],
+  "require_all": [
+   "cabbage",
+   "red"
+  ],
+  "unit": "lb"
+ },
+ "canned black beans": {
+  "aliases": [
+   "black beans",
+   "canned black beans drained"
+  ],
+  "exclude": [
+   "sauce",
+   "refried",
+   "seasoned",
+   "garlic",
+   "mixed"
+  ],
+  "fdc": 2644285,
+  "query": [
+   "canned black beans"
+  ],
+  "require_any": [
+   "black"
+  ],
+  "shelf": [
+   "Black Beans",
+   "Pinto Beans"
+  ],
+  "unit": "lb"
+ },
+ "canned chickpeas": {
+  "aliases": [
+   "canned chickpeas drained",
+   "chickpeas"
+  ],
+  "exclude": [
+   "hummus",
+   "roasted"
+  ],
+  "fdc": 173800,
+  "query": [
+   "canned chickpeas"
+  ],
+  "require_any": [
+   "garbanz",
+   "chickpea"
+  ],
+  "shelf": [
+   "Garbanzo Beans"
+  ],
+  "unit": "lb"
+ },
+ "canned kidney beans": {
+  "aliases": [
+   "kidney beans"
+  ],
+  "exclude": [
+   "sauce",
+   "refried",
+   "cannellini",
+   "white",
+   "mixed"
+  ],
+  "fdc": 174285,
+  "query": [
+   "canned kidney beans"
+  ],
+  "require_any": [
+   "kidney"
+  ],
+  "shelf": [
+   "Kidney Beans",
+   "Pinto Beans"
+  ],
+  "unit": "lb"
+ },
+ "canned white beans": {
+  "aliases": [
+   "canned white beans drained",
+   "white beans",
+   "cannellini beans"
+  ],
+  "exclude": [
+   "dry",
+   "chili sauce",
+   "baked",
+   "mixed"
+  ],
+  "fdc": 175204,
+  "query": [
+   "canned white beans"
+  ],
+  "require_any": [
+   "white",
+   "cannellini",
+   "great northern"
+  ],
+  "shelf": [
+   "Pinto Beans",
+   "Navy & White Beans",
+   "Kidney Beans"
+  ],
+  "unit": "lb"
+ },
+ "cannellini beans canned": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 175207,
+  "query": [
+   "cannellini beans"
+  ],
+  "require_all": [
+   "cannellini",
+   "bean"
+  ],
+  "unit": "lb"
+ },
+ "cannellini beans canned drained": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 174286,
+  "query": [
+   "cannellini beans"
+  ],
+  "require_all": [
+   "cannellini",
+   "bean"
+  ],
+  "unit": "lb"
+ },
+ "canola oil": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 172336,
+  "query": [
+   "canola oil"
+  ],
+  "require_all": [
+   "canola",
+   "oil"
+  ],
+  "unit": "lb"
+ },
+ "caraway seed": {
+  "exclude": [
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet "
+  ],
+  "fdc": 170918,
+  "query": [
+   "caraway seed"
+  ],
+  "require_all": [
+   "caraway",
+   "seed"
+  ],
+  "unit": "lb"
+ },
+ "carrots": {
+  "aliases": [
+   "shredded carrot",
+   "carrot"
+  ],
+  "exclude": [
+   "chips",
+   "shredded",
+   "rainbow"
+  ],
+  "fdc": 170393,
+  "query": [
+   "carrots"
+  ],
+  "require_any": [
+   "carrot"
+  ],
+  "shelf": [
+   "Carrots"
+  ],
+  "unit": "lb"
+ },
+ "carrots raw": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170393,
+  "query": [
+   "carrots"
+  ],
+  "require_all": [
+   "carrot"
+  ],
+  "unit": "lb"
+ },
+ "cauliflower": {
+  "exclude": [
+   "riced",
+   "steam",
+   "medley",
+   "broccoli",
+   "buffalo",
+   "breaded",
+   "organic"
+  ],
+  "fdc": 169986,
+  "query": [
+   "cauliflower"
+  ],
+  "require_any": [
+   "cauliflower"
+  ],
+  "shelf": [
+   "Lettuce & Greens",
+   "Broccoli & Cauliflower",
+   "Packaged Vegetables"
+  ],
+  "unit": "lb"
+ },
+ "cayenne pepper": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170932,
+  "query": [
+   "cayenne pepper"
+  ],
+  "require_all": [
+   "cayenne",
+   "pepper"
+  ],
+  "unit": "lb"
+ },
+ "celery": {
+  "each_g": 450,
+  "exclude": [
+   "salt",
+   "seed",
+   "soup",
+   "juice",
+   "cup",
+   "sticks"
+  ],
+  "fdc": 169988,
+  "query": [
+   "celery"
+  ],
+  "require_any": [
+   "celery"
+  ],
+  "shelf": [
+   "Lettuce & Greens",
+   "Celery",
+   "Packaged Vegetables"
+  ],
+  "unit": "lb"
+ },
+ "cheddar cheese": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 328637,
+  "query": [
+   "cheddar cheese"
+  ],
+  "require_all": [
+   "cheddar",
+   "cheese"
+  ],
+  "unit": "lb"
+ },
+ "cheddar cheese sharp": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170899,
+  "query": [
+   "cheddar cheese sharp"
+  ],
+  "require_all": [
+   "cheddar",
+   "cheese",
+   "sharp"
+  ],
+  "unit": "lb"
+ },
+ "chicken breast raw": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 171077,
+  "query": [
+   "chicken breast"
+  ],
+  "require_all": [
+   "chicken",
+   "breast"
+  ],
+  "unit": "lb"
+ },
+ "chicken broth": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 174536,
+  "query": [
+   "chicken broth"
+  ],
+  "require_all": [
+   "chicken",
+   "broth"
+  ],
+  "unit": "lb"
+ },
+ "chicken broth low sodium": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 174536,
+  "query": [
+   "chicken broth"
+  ],
+  "require_all": [
+   "chicken",
+   "broth"
+  ],
+  "unit": "lb"
+ },
+ "chicken drumstick skinless raw": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 172373,
+  "query": [
+   "chicken drumstick skinless"
+  ],
+  "require_all": [
+   "chicken",
+   "skinles"
+  ],
+  "unit": "lb"
+ },
+ "chicken thigh boneless skinless raw": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 173627,
+  "query": [
+   "chicken thigh boneless skinless"
+  ],
+  "require_all": [
+   "chicken",
+   "thigh",
+   "boneles",
+   "skinles"
+  ],
+  "unit": "lb"
+ },
+ "chicken thighs": {
+  "aliases": [
+   "boneless skinless chicken thighs",
+   "chicken thigh"
+  ],
+  "exclude": [
+   "tandoori",
+   "taco",
+   "hot",
+   "fried",
+   "roasted",
+   "baked",
+   "frozen",
+   "bone-in",
+   "leg",
+   "bone in",
+   "skin-on"
+  ],
+  "fdc": 2646171,
+  "query": [
+   "boneless skinless chicken thighs"
+  ],
+  "require_all": [
+   "boneless",
+   "skinless"
+  ],
+  "require_any": [
+   "thigh"
+  ],
+  "shelf": [
+   "Chicken"
+  ],
+  "unit": "lb"
+ },
+ "chickpeas canned": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 173800,
+  "query": [
+   "chickpeas"
+  ],
+  "require_all": [
+   "chickpea"
+  ],
+  "unit": "lb"
+ },
+ "chili powder*": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 171319,
+  "query": [
+   "chili powder"
+  ],
+  "require_all": [
+   "chili",
+   "powder"
+  ],
+  "unit": "lb"
+ },
+ "chili-garlic sauce": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "soup",
+   "pet "
+  ],
+  "fdc": 171595,
+  "query": [
+   "chili garlic sauce"
+  ],
+  "require_all": [
+   "chili",
+   "garlic",
+   "sauce"
+  ],
+  "unit": "lb"
+ },
+ "chipotle peppers in adobo sauce": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "soup",
+   "pet "
+  ],
+  "fdc": 173344,
+  "query": [
+   "chipotle peppers adobo sauce"
+  ],
+  "require_all": [
+   "chipotle",
+   "pepper",
+   "adobo",
+   "sauce"
+  ],
+  "unit": "lb"
+ },
+ "chipotle peppers in adobo sauce canned": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "soup",
+   "pet "
+  ],
+  "fdc": 172099,
+  "query": [
+   "chipotle peppers adobo sauce"
+  ],
+  "require_all": [
+   "chipotle",
+   "pepper",
+   "adobo",
+   "sauce"
+  ],
+  "unit": "lb"
+ },
+ "cilantro": {
+  "aliases": [
+   "fresh cilantro"
+  ],
+  "each_g": 50,
+  "exclude": [
+   "gourmet",
+   "micro",
+   "mccormick",
+   "dried"
+  ],
+  "fdc": 169997,
+  "query": [
+   "cilantro"
+  ],
+  "require_any": [
+   "cilantro"
+  ],
+  "shelf": [
+   "Herbs"
+  ],
+  "unit": "lb"
+ },
+ "cinnamon ground": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 171320,
+  "query": [
+   "cinnamon ground"
+  ],
+  "require_all": [
+   "cinnamon",
+   "ground"
+  ],
+  "unit": "lb"
+ },
+ "cloves ground": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 171321,
+  "query": [
+   "cloves ground"
+  ],
+  "require_all": [
+   "clove",
+   "ground"
+  ],
+  "unit": "lb"
+ },
+ "coconut milk canned": {
+  "aliases": [
+   "coconut milk"
+  ],
+  "exclude": [
+   "light",
+   "cream",
+   "flakes"
+  ],
+  "fdc": 170173,
+  "query": [
+   "canned coconut milk"
+  ],
+  "require_any": [
+   "coconut milk"
+  ],
+  "shelf": [
+   "Coconut Flakes & Milk"
+  ],
+  "unit": "lb"
+ },
+ "coriander leaves fresh": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 169997,
+  "query": [
+   "cilantro"
+  ],
+  "require_all": [
+   "cilantro"
+  ],
+  "unit": "lb"
+ },
+ "coriander seed ground": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170922,
+  "query": [
+   "coriander seed ground"
+  ],
+  "require_all": [
+   "coriander",
+   "ground"
+  ],
+  "unit": "lb"
+ },
+ "corn frozen": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 173345,
+  "query": [
+   "corn frozen"
+  ],
+  "require_all": [
+   "corn",
+   "frozen"
+  ],
+  "unit": "lb"
+ },
+ "corn kernels": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 169998,
+  "query": [
+   "corn kernels"
+  ],
+  "require_all": [
+   "corn",
+   "kernel"
+  ],
+  "unit": "lb"
+ },
+ "corn kernels frozen": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 169217,
+  "query": [
+   "corn kernels frozen"
+  ],
+  "require_all": [
+   "corn",
+   "frozen"
+  ],
+  "unit": "lb"
+ },
+ "corn sweet yellow frozen": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 168400,
+  "query": [
+   "corn sweet yellow frozen"
+  ],
+  "require_all": [
+   "corn",
+   "sweet",
+   "frozen"
+  ],
+  "unit": "lb"
+ },
+ "corn tortillas": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 175036,
+  "query": [
+   "corn tortillas"
+  ],
+  "require_all": [
+   "corn",
+   "tortilla"
+  ],
+  "unit": "lb"
+ },
+ "cornstarch": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "baby",
+   "powder",
+   "syrup"
+  ],
+  "fdc": 169698,
+  "query": [
+   "corn starch"
+  ],
+  "require_all": [
+   "corn",
+   "starch"
+  ],
+  "unit": "lb"
+ },
+ "crushed tomatoes": {
+  "exclude": [
+   "organic",
+   "diced",
+   "puree no salt"
+  ],
+  "fdc": 170501,
+  "query": [
+   "crushed tomatoes 28 oz"
+  ],
+  "require_any": [
+   "crushed"
+  ],
+  "shelf": [
+   "Crushed Tomatoes",
+   "Tomato Sauce & Puree"
+  ],
+  "unit": "lb"
+ },
+ "cucumber": {
+  "each_g": 300,
+  "exclude": [
+   "brine",
+   "bowl",
+   "sliced",
+   "dressing",
+   "wash",
+   "pickling"
+  ],
+  "fdc": 168409,
+  "query": [
+   "cucumber"
+  ],
+  "require_any": [
+   "cucumber"
+  ],
+  "shelf": [
+   "Cucumbers"
+  ],
+  "unit": "lb"
+ },
+ "cumin ground": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170923,
+  "query": [
+   "cumin ground"
+  ],
+  "require_all": [
+   "cumin",
+   "ground"
+  ],
+  "unit": "lb"
+ },
+ "cumin seed ground": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170923,
+  "query": [
+   "cumin seed ground"
+  ],
+  "require_all": [
+   "cumin",
+   "ground"
+  ],
+  "unit": "lb"
+ },
+ "diced tomatoes canned": {
+  "aliases": [
+   "canned diced tomatoes"
+  ],
+  "exclude": [
+   "fire",
+   "rotel",
+   "ro-tel",
+   "chilies",
+   "garlic",
+   "salsa"
+  ],
+  "fdc": 170051,
+  "query": [
+   "canned diced tomatoes"
+  ],
+  "require_any": [
+   "diced"
+  ],
+  "shelf": [
+   "Diced Tomatoes"
+  ],
+  "unit": "lb"
+ },
+ "dill weed fresh": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 172233,
+  "query": [
+   "dill weed"
+  ],
+  "require_all": [
+   "dill",
+   "weed"
+  ],
+  "unit": "lb"
+ },
+ "edamame frozen prepared": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 168411,
+  "query": [
+   "edamame frozen prepared"
+  ],
+  "require_all": [
+   "edamame",
+   "frozen"
+  ],
+  "unit": "lb"
+ },
+ "edamame frozen shelled": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 168411,
+  "query": [
+   "edamame frozen shelled"
+  ],
+  "require_all": [
+   "edamame",
+   "shelled"
+  ],
+  "unit": "lb"
+ },
+ "egg white raw fresh": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 172183,
+  "query": [
+   "egg white"
+  ],
+  "require_all": [
+   "egg",
+   "white"
+  ],
+  "unit": "lb"
+ },
+ "egg whites": {
+  "aliases": [
+   "liquid egg whites"
+  ],
+  "exclude": [
+   "organics"
+  ],
+  "fdc": 172183,
+  "query": [
+   "liquid egg whites"
+  ],
+  "require_any": [
+   "egg whites"
+  ],
+  "shelf": [
+   "Egg Substitute"
+  ],
+  "unit": "lb"
+ },
+ "egg whole raw": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 171287,
+  "query": [
+   "eggs"
+  ],
+  "require_all": [
+   "egg"
+  ],
+  "unit": "lb"
+ },
+ "egg whole raw fresh": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 171287,
+  "query": [
+   "eggs"
+  ],
+  "require_all": [
+   "egg"
+  ],
+  "unit": "lb"
+ },
+ "eggplant": {
+  "exclude": [
+   "chinese",
+   "japanese",
+   "parmigiana",
+   "sausage"
+  ],
+  "fdc": 169228,
+  "query": [
+   "eggplant"
+  ],
+  "require_any": [
+   "eggplant"
+  ],
+  "shelf": [
+   "Specialty Vegetables"
+  ],
+  "unit": "lb"
+ },
+ "eggs": {
+  "aliases": [
+   "egg",
+   "whole eggs",
+   "large eggs"
+  ],
+  "count_g": 50,
+  "exclude": [
+   "liquid",
+   "substitute"
+  ],
+  "fdc": 171287,
+  "query": [
+   "eggs"
+  ],
+  "require_any": [
+   "eggs"
+  ],
+  "shelf": [
+   "Eggs"
+  ],
+  "unit": "lb"
+ },
+ "extra firm tofu": {
+  "exclude": [
+   "silken",
+   "sprouted",
+   "baked"
+  ],
+  "fdc": 174290,
+  "query": [
+   "extra firm tofu"
+  ],
+  "require_any": [
+   "extra firm"
+  ],
+  "shelf": [
+   "Tofu & Meat Alternatives"
+  ],
+  "unit": "lb"
+ },
+ "extra-virgin olive oil": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 171413,
+  "query": [
+   "extra virgin olive oil"
+  ],
+  "require_all": [
+   "extra",
+   "virgin",
+   "olive",
+   "oil"
+  ],
+  "unit": "lb"
+ },
+ "farro": {
+  "aliases": [
+   "pearled farro"
+  ],
+  "fdc": 2710828,
+  "query": [
+   "farro"
+  ],
+  "require_any": [
+   "farro"
+  ],
+  "shelf": [
+   "Rice Sides",
+   "Barley",
+   "Bulgur",
+   "Grains"
+  ],
+  "unit": "lb"
+ },
+ "feta cheese": {
+  "aliases": [
+   "feta"
+  ],
+  "fdc": 173420,
+  "pinned": [
+   "137650445",
+   "970518046"
+  ],
+  "query": "feta cheese"
+ },
+ "fire roasted diced tomatoes canned": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170501,
+  "query": [
+   "fire roasted diced tomatoes"
+  ],
+  "require_all": [
+   "fire",
+   "roasted",
+   "diced",
+   "tomatoe"
+  ],
+  "unit": "lb"
+ },
+ "fire-roasted diced tomatoes": {
+  "aliases": [
+   "fire roasted diced tomatoes"
+  ],
+  "exclude": [
+   "chilies",
+   "garlic",
+   "salsa",
+   "rotel",
+   "ro-tel"
+  ],
+  "fdc": 170051,
+  "query": [
+   "fire roasted diced tomatoes"
+  ],
+  "require_any": [
+   "fire"
+  ],
+  "shelf": [
+   "Diced Tomatoes"
+  ],
+  "unit": "lb"
+ },
+ "fish sauce": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "soup",
+   "pet "
+  ],
+  "fdc": 174531,
+  "query": [
+   "fish sauce"
+  ],
+  "require_all": [
+   "fish",
+   "sauce"
+  ],
+  "unit": "lb"
+ },
+ "garlic": {
+  "aliases": [
+   "garlic raw",
+   "garlic clove",
+   "garlic cloves",
+   "minced garlic"
+  ],
+  "fdc": 169230,
+  "pinned": [
+   "960051448",
+   "960086090"
+  ],
+  "query": "signature farms minced garlic"
+ },
+ "garlic powder": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 171325,
+  "query": [
+   "garlic powder"
+  ],
+  "require_all": [
+   "garlic",
+   "powder"
+  ],
+  "unit": "lb"
+ },
+ "ginger ground": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170926,
+  "query": [
+   "ginger ground"
+  ],
+  "require_all": [
+   "ginger",
+   "ground"
+  ],
+  "unit": "lb"
+ },
+ "ginger root": {
+  "aliases": [
+   "fresh ginger"
+  ],
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 169231,
+  "query": [
+   "ginger root"
+  ],
+  "require_all": [
+   "ginger",
+   "root"
+  ],
+  "unit": "lb"
+ },
+ "ginger root raw": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 169231,
+  "query": [
+   "ginger root"
+  ],
+  "require_all": [
+   "ginger",
+   "root"
+  ],
+  "unit": "lb"
+ },
+ "green beans": {
+  "aliases": [
+   "fresh green beans"
+  ],
+  "fdc": 169961,
+  "query": [
+   "green beans"
+  ],
+  "require_any": [
+   "green beans"
+  ],
+  "shelf": [
+   "Packaged Vegetables"
+  ],
+  "unit": "lb"
+ },
+ "green bell pepper": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170427,
+  "query": [
+   "green bell pepper"
+  ],
+  "require_all": [
+   "green",
+   "bell",
+   "pepper"
+  ],
+  "unit": "lb"
+ },
+ "green cabbage": {
+  "exclude": [
+   "organic",
+   "napa",
+   "slaw"
+  ],
+  "fdc": 169975,
+  "query": [
+   "green cabbage"
+  ],
+  "require_any": [
+   "green cabbage"
+  ],
+  "shelf": [
+   "Cabbages"
+  ],
+  "unit": "lb"
+ },
+ "green onions": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170005,
+  "query": [
+   "green onions"
+  ],
+  "require_all": [
+   "green",
+   "onion"
+  ],
+  "unit": "lb"
+ },
+ "ground beef lean": {
+  "accept": {
+   "lean_pct": [
+    90,
+    96
+   ]
+  },
+  "aliases": [
+   "93% lean ground beef",
+   "lean ground beef",
+   "ground beef"
+  ],
+  "exclude": [
+   "patties",
+   "pub burger",
+   "wagyu",
+   "plant based",
+   "chub",
+   "seasoned",
+   "bone-in",
+   "bone in",
+   "skin-on"
+  ],
+  "fdc": {
+   "default": 173110,
+   "lean_pct": {
+    "90": 174030,
+    "91": 174030,
+    "93": 173110,
+    "95": 171790,
+    "96": 171790
+   }
+  },
+  "query": [
+   "ground beef 93% lean",
+   "ground beef 90% lean",
+   "ground beef 96% lean"
+  ],
+  "require_any": [
+   "ground beef"
+  ],
+  "shelf": [
+   "Ground Beef",
+   "Beef",
+   "Beef Steaks"
+  ],
+  "unit": "lb"
+ },
+ "ground cumin": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170923,
+  "query": [
+   "ground cumin"
+  ],
+  "require_all": [
+   "ground",
+   "cumin"
+  ],
+  "unit": "lb"
+ },
+ "ground turkey": {
+  "accept": {
+   "lean_pct": [
+    93,
+    93
+   ]
+  },
+  "aliases": [
+   "93% lean ground turkey"
+  ],
+  "exclude": [
+   "patties",
+   "breast",
+   "seasoned",
+   "organic",
+   "bone-in",
+   "bone in",
+   "skin-on"
+  ],
+  "fdc": {
+   "default": 172850,
+   "lean_pct": {
+    "93": 172850
+   }
+  },
+  "query": [
+   "ground turkey 93% lean"
+  ],
+  "require_any": [
+   "ground turkey"
+  ],
+  "shelf": [
+   "Turkey"
+  ],
+  "unit": "lb"
+ },
+ "ground turkey 93% lean raw": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 172850,
+  "query": [
+   "ground turkey"
+  ],
+  "require_all": [
+   "ground",
+   "turkey"
+  ],
+  "unit": "lb"
+ },
+ "hoisin sauce": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "soup",
+   "pet "
+  ],
+  "fdc": 172886,
+  "query": [
+   "hoisin sauce"
+  ],
+  "require_all": [
+   "hoisin",
+   "sauce"
+  ],
+  "unit": "lb"
+ },
+ "hot chili sauce sriracha": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "soup",
+   "pet "
+  ],
+  "fdc": 171186,
+  "query": [
+   "hot chili sauce sriracha"
+  ],
+  "require_all": [
+   "hot",
+   "chili",
+   "sauce"
+  ],
+  "unit": "lb"
+ },
+ "hot pepper sauce": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "soup",
+   "pet "
+  ],
+  "fdc": 171605,
+  "query": [
+   "hot pepper sauce"
+  ],
+  "require_all": [
+   "hot",
+   "pepper",
+   "sauce"
+  ],
+  "unit": "lb"
+ },
+ "italian seasoning": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 174913,
+  "query": [
+   "italian seasoning"
+  ],
+  "require_all": [
+   "italian",
+   "seasoning"
+  ],
+  "unit": "lb"
+ },
+ "jalapeno": {
+  "aliases": [
+   "jalapeno pepper"
+  ],
+  "exclude": [
+   "pickled"
+  ],
+  "fdc": 168576,
+  "query": [
+   "jalapeno peppers"
+  ],
+  "require_any": [
+   "jalapeno pepper"
+  ],
+  "shelf": [
+   "Peppers"
+  ],
+  "unit": "lb"
+ },
+ "kale": {
+  "each_g": 300,
+  "exclude": [
+   "salad",
+   "super",
+   "red",
+   "blend"
+  ],
+  "fdc": 168421,
+  "query": [
+   "kale"
+  ],
+  "require_any": [
+   "kale"
+  ],
+  "shelf": [
+   "Lettuce & Greens"
+  ],
+  "unit": "lb"
+ },
+ "kidney beans canned": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 174285,
+  "query": [
+   "kidney beans"
+  ],
+  "require_all": [
+   "kidney",
+   "bean"
+  ],
+  "unit": "lb"
+ },
+ "kosher salt": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 173468,
+  "query": [
+   "kosher salt"
+  ],
+  "require_all": [
+   "kosher",
+   "salt"
+  ],
+  "unit": "lb"
+ },
+ "lemon juice": {
+  "aliases": [
+   "fresh lemon juice"
+  ],
+  "exclude": [
+   "organic",
+   "key",
+   "meyer",
+   "baby"
+  ],
+  "fdc": 167747,
+  "query": [
+   "lemon"
+  ],
+  "require_all": [
+   "lemon"
+  ],
+  "shelf": [
+   "Citrus"
+  ],
+  "unit": "lb",
+  "yield": 0.45
+ },
+ "lemon peel": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 167749,
+  "query": [
+   "lemon peel"
+  ],
+  "require_all": [
+   "lemon",
+   "peel"
+  ],
+  "unit": "lb"
+ },
+ "lime": {
+  "aliases": [
+   "limes"
+  ],
+  "exclude": [
+   "organic",
+   "key",
+   "meyer",
+   "baby"
+  ],
+  "fdc": 168155,
+  "query": [
+   "lime"
+  ],
+  "require_all": [
+   "lime"
+  ],
+  "shelf": [
+   "Citrus"
+  ],
+  "unit": "lb"
+ },
+ "lime juice": {
+  "aliases": [
+   "fresh lime juice"
+  ],
+  "exclude": [
+   "organic",
+   "key",
+   "meyer",
+   "baby"
+  ],
+  "fdc": 168156,
+  "query": [
+   "lime"
+  ],
+  "require_all": [
+   "lime"
+  ],
+  "shelf": [
+   "Citrus"
+  ],
+  "unit": "lb",
+  "yield": 0.45
+ },
+ "lowfat cottage cheese": {
+  "aliases": [
+   "cottage cheese"
+  ],
+  "fdc": 173417,
+  "pinned": [
+   "960109549",
+   "960075120"
+  ],
+  "query": "lowfat cottage cheese"
+ },
+ "marinara sauce low sugar": {
+  "aliases": [
+   "marinara sauce",
+   "marinara"
+  ],
+  "fdc": 171192,
+  "pinned": [
+   "128350474",
+   "970111474"
+  ],
+  "query": "marinara sauce"
+ },
+ "mozzarella cheese part skim": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170847,
+  "query": [
+   "mozzarella cheese part skim"
+  ],
+  "require_all": [
+   "mozzarella",
+   "cheese",
+   "part",
+   "skim"
+  ],
+  "unit": "lb"
+ },
+ "mushrooms shiitake": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 169242,
+  "query": [
+   "mushrooms shiitake"
+  ],
+  "require_all": [
+   "mushroom",
+   "shiitake"
+  ],
+  "unit": "lb"
+ },
+ "mushrooms white": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 169251,
+  "query": [
+   "mushrooms white"
+  ],
+  "require_all": [
+   "mushroom",
+   "white"
+  ],
+  "unit": "lb"
+ },
+ "olives kalamata": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 172926,
+  "query": [
+   "olives kalamata"
+  ],
+  "require_all": [
+   "olive",
+   "kalamata"
+  ],
+  "unit": "lb"
+ },
+ "olives ripe canned": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 169094,
+  "query": [
+   "olives ripe"
+  ],
+  "require_all": [
+   "olive",
+   "ripe"
+  ],
+  "unit": "lb"
+ },
+ "onion powder": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 171327,
+  "query": [
+   "onion powder"
+  ],
+  "require_all": [
+   "onion",
+   "powder"
+  ],
+  "unit": "lb"
+ },
+ "onion raw": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170000,
+  "query": [
+   "onion"
+  ],
+  "require_all": [
+   "onion"
+  ],
+  "unit": "lb"
+ },
+ "onion red": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170000,
+  "query": [
+   "onion red"
+  ],
+  "require_all": [
+   "onion",
+   "red"
+  ],
+  "unit": "lb"
+ },
+ "onions": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170000,
+  "query": [
+   "onions"
+  ],
+  "require_all": [
+   "onion"
+  ],
+  "unit": "lb"
+ },
+ "onions yellow": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170000,
+  "query": [
+   "onions yellow"
+  ],
+  "require_all": [
+   "onion",
+   "yellow"
+  ],
+  "unit": "lb"
+ },
+ "oregano": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 171328,
+  "query": [
+   "oregano"
+  ],
+  "require_all": [
+   "oregano"
+  ],
+  "unit": "lb"
+ },
+ "oyster sauce": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "soup",
+   "pet "
+  ],
+  "fdc": 174529,
+  "query": [
+   "oyster sauce"
+  ],
+  "require_all": [
+   "oyster",
+   "sauce"
+  ],
+  "unit": "lb"
+ },
+ "parmesan": {
+  "aliases": [
+   "parmesan cheese"
+  ],
+  "fdc": 171247,
+  "pinned": [
+   "960255842",
+   "970462654"
+  ],
+  "query": "parmesan cheese"
+ },
+ "parsley": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170416,
+  "query": [
+   "parsley"
+  ],
+  "require_all": [
+   "parsley"
+  ],
+  "unit": "lb"
+ },
+ "parsley fresh": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170416,
+  "query": [
+   "parsley"
+  ],
+  "require_all": [
+   "parsley"
+  ],
+  "unit": "lb"
+ },
+ "parsnips": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170417,
+  "query": [
+   "parsnips"
+  ],
+  "require_all": [
+   "parsnip"
+  ],
+  "unit": "lb"
+ },
+ "peanut butter powder": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 172471,
+  "query": [
+   "peanut butter powder"
+  ],
+  "require_all": [
+   "peanut",
+   "butter",
+   "powder"
+  ],
+  "unit": "lb"
+ },
+ "peanut oil": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 172431,
+  "query": [
+   "peanut oil"
+  ],
+  "require_all": [
+   "peanut",
+   "oil"
+  ],
+  "unit": "lb"
+ },
+ "pearled barley": {
+  "aliases": [
+   "pearl barley"
+  ],
+  "fdc": 170284,
+  "query": [
+   "pearled barley"
+  ],
+  "require_any": [
+   "barley"
+  ],
+  "shelf": [
+   "Barley",
+   "Bulgur"
+  ],
+  "unit": "lb"
+ },
+ "peppers hot chili raw": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170106,
+  "query": [
+   "peppers hot chili"
+  ],
+  "require_all": [
+   "pepper",
+   "hot",
+   "chili"
+  ],
+  "unit": "lb"
+ },
+ "pinto beans": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 175201,
+  "query": [
+   "pinto beans"
+  ],
+  "require_all": [
+   "pinto",
+   "bean"
+  ],
+  "unit": "lb"
+ },
+ "plain nonfat greek yogurt": {
+  "aliases": [
+   "nonfat greek yogurt",
+   "greek yogurt",
+   "fage 0% greek yogurt"
+  ],
+  "fdc": 170894,
+  "pinned": [
+   "960050143"
+  ],
+  "query": "fage greek yogurt"
+ },
+ "poblano pepper": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170931,
+  "query": [
+   "poblano pepper"
+  ],
+  "require_all": [
+   "poblano",
+   "pepper"
+  ],
+  "unit": "lb"
+ },
+ "pork loin": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 168376,
+  "query": [
+   "pork loin"
+  ],
+  "require_all": [
+   "pork",
+   "loin"
+  ],
+  "unit": "lb"
+ },
+ "pork loin boneless raw": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 168230,
+  "query": [
+   "pork loin boneless"
+  ],
+  "require_all": [
+   "pork",
+   "loin",
+   "boneles"
+  ],
+  "unit": "lb"
+ },
+ "pork shoulder boneless": {
+  "aliases": [
+   "pork shoulder"
+  ],
+  "exclude": [
+   "picnic",
+   "ribs",
+   "seasoned",
+   "bone-in",
+   "bone in",
+   "skin-on"
+  ],
+  "fdc": 167845,
+  "query": [
+   "pork cushion meat",
+   "pork shoulder boneless"
+  ],
+  "require_any": [
+   "cushion",
+   "shoulder"
+  ],
+  "shelf": [
+   "Pork Roasts & Tenderloin"
+  ],
+  "unit": "lb"
+ },
+ "pork tenderloin": {
+  "exclude": [
+   "hormel",
+   "lemon",
+   "garlic",
+   "seasoned",
+   "marinated",
+   "filet",
+   "fillet",
+   "bone-in",
+   "bone in",
+   "skin-on"
+  ],
+  "fdc": 168249,
+  "query": [
+   "pork tenderloin"
+  ],
+  "require_any": [
+   "tenderloin"
+  ],
+  "shelf": [
+   "Pork Roasts & Tenderloin"
+  ],
+  "unit": "lb"
+ },
+ "pork tenderloin raw": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 168249,
+  "query": [
+   "pork tenderloin"
+  ],
+  "require_all": [
+   "pork",
+   "tenderloin"
+  ],
+  "unit": "lb"
+ },
+ "potatoes baby": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170032,
+  "query": [
+   "potatoes baby"
+  ],
+  "require_all": [
+   "potatoe",
+   "baby"
+  ],
+  "unit": "lb"
+ },
+ "potatoes yukon gold": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170032,
+  "query": [
+   "potatoes yukon gold"
+  ],
+  "require_all": [
+   "potatoe",
+   "yukon",
+   "gold"
+  ],
+  "unit": "lb"
+ },
+ "red bell pepper": {
+  "exclude": [
+   "organic",
+   "mini",
+   "diced"
+  ],
+  "fdc": 170108,
+  "query": [
+   "bell pepper"
+  ],
+  "require_any": [
+   "red bell pepper"
+  ],
+  "shelf": [
+   "Peppers"
+  ],
+  "unit": "lb"
+ },
+ "red cabbage": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 169977,
+  "query": [
+   "red cabbage"
+  ],
+  "require_all": [
+   "red",
+   "cabbage"
+  ],
+  "unit": "lb"
+ },
+ "red kidney beans canned drained": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 174285,
+  "query": [
+   "red kidney beans"
+  ],
+  "require_all": [
+   "red",
+   "kidney",
+   "bean"
+  ],
+  "unit": "lb"
+ },
+ "red lentils": {
+  "aliases": [
+   "lentils red dry",
+   "dry red lentils"
+  ],
+  "exclude": [
+   "penne",
+   "pasta",
+   "snack",
+   "crisps"
+  ],
+  "fdc": 174284,
+  "query": [
+   "red lentils"
+  ],
+  "require_any": [
+   "red lentil"
+  ],
+  "shelf": [
+   "Lentils & Peas"
+  ],
+  "unit": "lb"
+ },
+ "red onion": {
+  "exclude": [
+   "pickled",
+   "organic",
+   "diced",
+   "chopped",
+   "sliced",
+   "cup",
+   "fried",
+   "crispy"
+  ],
+  "fdc": 170000,
+  "query": [
+   "red onion"
+  ],
+  "require_any": [
+   "red onion",
+   "onions red"
+  ],
+  "shelf": [
+   "Onions & Garlic"
+  ],
+  "unit": "lb"
+ },
+ "red pepper flakes": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170932,
+  "query": [
+   "red pepper flakes"
+  ],
+  "require_all": [
+   "red",
+   "flake"
+  ],
+  "unit": "lb"
+ },
+ "red sweet pepper raw": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "roasted",
+   "flake",
+   "crushed",
+   "chili",
+   "onion",
+   "strips"
+  ],
+  "fdc": 170108,
+  "query": [
+   "red bell pepper",
+   "red sweet pepper"
+  ],
+  "require_all": [
+   "red",
+   "pepper"
+  ],
+  "unit": "lb"
+ },
+ "red wine": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 173190,
+  "query": [
+   "red wine"
+  ],
+  "require_all": [
+   "red",
+   "wine"
+  ],
+  "unit": "lb"
+ },
+ "rice vinegar": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 173161,
+  "query": [
+   "rice vinegar"
+  ],
+  "require_all": [
+   "rice",
+   "vinegar"
+  ],
+  "unit": "lb"
+ },
+ "rice white long-grain raw": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 168877,
+  "query": [
+   "rice white long grain"
+  ],
+  "require_all": [
+   "rice",
+   "long",
+   "grain"
+  ],
+  "unit": "lb"
+ },
+ "rolled oats": {
+  "aliases": [
+   "old fashioned oats"
+  ],
+  "exclude": [
+   "cup",
+   "protein",
+   "kodiak",
+   "instant",
+   "apple"
+  ],
+  "fdc": 2346396,
+  "query": [
+   "old fashioned rolled oats"
+  ],
+  "require_any": [
+   "rolled oats",
+   "old fashioned"
+  ],
+  "shelf": [
+   "Oatmeal & Hot Cereal"
+  ],
+  "unit": "lb"
+ },
+ "rosemary fresh": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 171333,
+  "query": [
+   "rosemary"
+  ],
+  "require_all": [
+   "rosemary"
+  ],
+  "unit": "lb"
+ },
+ "salsa": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 174524,
+  "query": [
+   "salsa"
+  ],
+  "require_all": [
+   "salsa"
+  ],
+  "unit": "lb"
+ },
+ "salsa verde": {
+  "fdc": 171824,
+  "pinned": [
+   "127102948",
+   "960088666",
+   "127100174"
+  ],
+  "query": "salsa verde"
+ },
+ "salt": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 173468,
+  "query": [
+   "salt"
+  ],
+  "require_all": [
+   "salt"
+  ],
+  "unit": "lb"
+ },
+ "sazon seasoning": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 172242,
+  "query": [
+   "sazon seasoning"
+  ],
+  "require_all": [
+   "sazon",
+   "seasoning"
+  ],
+  "unit": "lb"
+ },
+ "scallions": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170005,
+  "query": [
+   "green onions"
+  ],
+  "require_all": [
+   "green",
+   "onion"
+  ],
+  "unit": "lb"
+ },
+ "scallions raw": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170005,
+  "query": [
+   "green onions"
+  ],
+  "require_all": [
+   "green",
+   "onion"
+  ],
+  "unit": "lb"
+ },
+ "shelled edamame": {
+  "aliases": [
+   "edamame"
+  ],
+  "exclude": [
+   "pod"
+  ],
+  "fdc": 168411,
+  "query": [
+   "shelled edamame"
+  ],
+  "require_any": [
+   "shelled"
+  ],
+  "shelf": [
+   "Frozen Edamame",
+   "Other Frozen Vegetables"
+  ],
+  "unit": "lb"
+ },
+ "sherry vinegar": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 173469,
+  "query": [
+   "sherry vinegar"
+  ],
+  "require_all": [
+   "sherry",
+   "vinegar"
+  ],
+  "unit": "lb"
+ },
+ "smoked paprika": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 171329,
+  "query": [
+   "smoked paprika"
+  ],
+  "require_all": [
+   "smoked",
+   "paprika"
+  ],
+  "unit": "lb"
+ },
+ "smoked paprika*": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 171329,
+  "query": [
+   "smoked paprika"
+  ],
+  "require_all": [
+   "smoked",
+   "paprika"
+  ],
+  "unit": "lb"
+ },
+ "snap green beans raw": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 169961,
+  "query": [
+   "snap green beans"
+  ],
+  "require_all": [
+   "green",
+   "bean"
+  ],
+  "unit": "lb"
+ },
+ "spinach": {
+  "aliases": [
+   "baby spinach"
+  ],
+  "each_g": 450,
+  "exclude": [
+   "salad",
+   "super",
+   "blend"
+  ],
+  "fdc": 168462,
+  "query": [
+   "spinach"
+  ],
+  "require_any": [
+   "spinach"
+  ],
+  "shelf": [
+   "Packaged Salads",
+   "Lettuce & Greens"
+  ],
+  "unit": "lb"
+ },
+ "sugar": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 169655,
+  "query": [
+   "sugar"
+  ],
+  "require_all": [
+   "sugar"
+  ],
+  "unit": "lb"
+ },
+ "sugar granulated": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 169655,
+  "query": [
+   "sugar granulated"
+  ],
+  "require_all": [
+   "sugar",
+   "granulated"
+  ],
+  "unit": "lb"
+ },
+ "sweet potato": {
+  "exclude": [
+   "organic",
+   "oriental",
+   "fries"
+  ],
+  "fdc": 168482,
+  "query": [
+   "sweet potato"
+  ],
+  "require_any": [
+   "sweet potato"
+  ],
+  "shelf": [
+   "Potatoes & Yams"
+  ],
+  "unit": "lb"
+ },
+ "taco seasoning mix": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 172243,
+  "query": [
+   "taco seasoning mix"
+  ],
+  "require_all": [
+   "taco",
+   "seasoning",
+   "mix"
+  ],
+  "unit": "lb"
+ },
+ "tahini": {
+  "exclude": [
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet "
+  ],
+  "fdc": 168604,
+  "query": [
+   "tahini"
+  ],
+  "require_all": [
+   "tahini"
+  ],
+  "unit": "lb"
+ },
+ "thyme fresh": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170938,
+  "query": [
+   "thyme"
+  ],
+  "require_all": [
+   "thyme"
+  ],
+  "unit": "lb"
+ },
+ "tofu extra firm": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 174290,
+  "query": [
+   "tofu extra firm"
+  ],
+  "require_all": [
+   "tofu",
+   "extra",
+   "firm"
+  ],
+  "unit": "lb"
+ },
+ "tofu firm raw prepared with calcium sulfate": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 172475,
+  "query": [
+   "extra firm tofu"
+  ],
+  "require_all": [
+   "extra",
+   "firm",
+   "tofu"
+  ],
+  "unit": "lb"
+ },
+ "tofu raw firm": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 172475,
+  "query": [
+   "tofu firm"
+  ],
+  "require_all": [
+   "tofu",
+   "firm"
+  ],
+  "unit": "lb"
+ },
+ "tomato": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170457,
+  "query": [
+   "tomato"
+  ],
+  "require_all": [
+   "tomato"
+  ],
+  "unit": "lb"
+ },
+ "tomato paste": {
+  "fdc": 170459,
+  "query": [
+   "tomato paste"
+  ],
+  "require_any": [
+   "tomato paste"
+  ],
+  "shelf": [
+   "Tomato Paste",
+   "Sliced & Whole Tomatoes"
+  ],
+  "unit": "lb"
+ },
+ "tomato sauce canned": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "soup",
+   "pet "
+  ],
+  "fdc": 169074,
+  "query": [
+   "tomato sauce"
+  ],
+  "require_all": [
+   "tomato",
+   "sauce"
+  ],
+  "unit": "lb"
+ },
+ "tomatoes": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170457,
+  "query": [
+   "tomatoes"
+  ],
+  "require_all": [
+   "tomatoe"
+  ],
+  "unit": "lb"
+ },
+ "tomatoes canned diced": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170051,
+  "query": [
+   "tomatoes diced"
+  ],
+  "require_all": [
+   "tomatoe",
+   "diced"
+  ],
+  "unit": "lb"
+ },
+ "tomatoes canned with green chilies": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170106,
+  "query": [
+   "tomatoes with green chilies"
+  ],
+  "require_all": [
+   "tomatoe",
+   "with",
+   "green",
+   "chilie"
+  ],
+  "unit": "lb"
+ },
+ "tomatoes cherry": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170457,
+  "query": [
+   "tomatoes cherry"
+  ],
+  "require_all": [
+   "tomatoe",
+   "cherry"
+  ],
+  "unit": "lb"
+ },
+ "tomatoes crushed canned": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170501,
+  "query": [
+   "tomatoes crushed"
+  ],
+  "require_all": [
+   "tomatoe",
+   "crushed"
+  ],
+  "unit": "lb"
+ },
+ "tomatoes red cherry": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170457,
+  "query": [
+   "tomatoes red cherry"
+  ],
+  "require_all": [
+   "tomatoe",
+   "cherry"
+  ],
+  "unit": "lb"
+ },
+ "turkey ground 93% lean raw": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 172850,
+  "query": [
+   "turkey ground"
+  ],
+  "require_all": [
+   "turkey",
+   "ground"
+  ],
+  "unit": "lb"
+ },
+ "vegetable broth": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 171583,
+  "query": [
+   "vegetable broth"
+  ],
+  "require_all": [
+   "vegetable",
+   "broth"
+  ],
+  "unit": "lb"
+ },
+ "vegetable oil": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 172370,
+  "query": [
+   "vegetable oil"
+  ],
+  "require_all": [
+   "vegetable",
+   "oil"
+  ],
+  "unit": "lb"
+ },
+ "water": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 174158,
+  "query": [
+   "water"
+  ],
+  "require_all": [
+   "water"
+  ],
+  "unit": "lb"
+ },
+ "white beans canned": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 175204,
+  "query": [
+   "white beans"
+  ],
+  "require_all": [
+   "white",
+   "bean"
+  ],
+  "unit": "lb"
+ },
+ "white mushrooms": {
+  "aliases": [
+   "mushrooms"
+  ],
+  "exclude": [
+   "bella",
+   "portabella",
+   "crimini"
+  ],
+  "fdc": 169251,
+  "query": [
+   "white mushrooms"
+  ],
+  "require_any": [
+   "white"
+  ],
+  "shelf": [
+   "Mushrooms"
+  ],
+  "unit": "lb"
+ },
+ "white pepper": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170933,
+  "query": [
+   "white pepper"
+  ],
+  "require_all": [
+   "white",
+   "pepper"
+  ],
+  "unit": "lb"
+ },
+ "white wine vinegar": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 172240,
+  "query": [
+   "white wine vinegar"
+  ],
+  "require_all": [
+   "white",
+   "wine",
+   "vinegar"
+  ],
+  "unit": "lb"
+ },
+ "whole grain mustard": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 172337,
+  "query": [
+   "whole grain mustard"
+  ],
+  "require_all": [
+   "whole",
+   "grain",
+   "mustard"
+  ],
+  "unit": "lb"
+ },
+ "whole wheat pita bread": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 174916,
+  "query": [
+   "whole wheat pita bread"
+  ],
+  "require_all": [
+   "whole",
+   "wheat",
+   "pita",
+   "bread"
+  ],
+  "unit": "lb"
+ },
+ "worcestershire sauce": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "soup",
+   "pet "
+  ],
+  "fdc": 171610,
+  "query": [
+   "worcestershire sauce"
+  ],
+  "require_all": [
+   "worcestershire",
+   "sauce"
+  ],
+  "unit": "lb"
+ },
+ "yellow onion": {
+  "aliases": [
+   "onion",
+   "shallot or yellow onion"
+  ],
+  "exclude": [
+   "sweet",
+   "organic",
+   "diced",
+   "cup",
+   "vidalia",
+   "peruvian"
+  ],
+  "fdc": 170000,
+  "query": [
+   "yellow onion"
+  ],
+  "require_any": [
+   "yellow onion"
+  ],
+  "shelf": [
+   "Onions & Garlic"
+  ],
+  "unit": "lb"
+ },
+ "yogurt greek plain nonfat": {
+  "exclude": [
+   "organic",
+   "seasoned",
+   "marinated",
+   "breaded",
+   "cooked",
+   "sauce",
+   "soup",
+   "pet ",
+   "frozen",
+   "diced",
+   "chopped",
+   "sliced",
+   "shredded",
+   "riced",
+   "spiralized",
+   "florets",
+   "minced",
+   "cubed",
+   "stir fry",
+   "stir-fry",
+   "steam"
+  ],
+  "fdc": 170894,
+  "query": [
+   "yogurt greek plain nonfat"
+  ],
+  "require_all": [
+   "yogurt",
+   "greek",
+   "plain",
+   "nonfat"
+  ],
+  "unit": "lb"
+ },
+ "zucchini": {
+  "exclude": [
+   "organic",
+   "baby"
+  ],
+  "fdc": 169291,
+  "query": [
+   "zucchini"
+  ],
+  "require_any": [
+   "green zucchini"
+  ],
+  "shelf": [
+   "Squash"
+  ],
+  "unit": "lb"
+ }
+}

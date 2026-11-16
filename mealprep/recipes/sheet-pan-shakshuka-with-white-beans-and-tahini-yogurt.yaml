@@ -1,0 +1,150 @@
+name: Sheet-Pan Shakshuka with White Beans and Tahini Yogurt
+servings_basis: 4
+keeps_days: 4
+freezes: false
+components:
+  protein:
+  - food: egg whole raw fresh
+    fdc: 171287
+    qty: 8 large
+    scalable: true
+  - food: egg white raw fresh
+    fdc: 172183
+    qty: 800 g
+    scalable: true
+  - food: yogurt greek plain nonfat
+    fdc: 170894
+    qty: 400 g
+    scalable: true
+  carb:
+  - food: white beans canned
+    fdc: 175204
+    qty: 350 g
+    scalable: true
+  veg:
+  - food: bell pepper red
+    fdc: 170108
+    qty: 400 g
+    scalable: true
+  - food: zucchini
+    fdc: 169291
+    qty: 400 g
+    scalable: true
+  - food: onion
+    fdc: 170000
+    qty: 200 g
+    scalable: true
+  - food: tomatoes crushed canned
+    fdc: 170501
+    qty: 400 g
+    scalable: true
+  - food: parsley fresh
+    fdc: 170416
+    qty: 30 g
+    scalable: true
+  sauce:
+  - food: olive oil
+    fdc: 171413
+    qty: 3 tbsp
+  - food: tahini
+    fdc: 170189
+    qty: 40 g
+  - food: lemon juice
+    fdc: 167747
+    qty: 3 tbsp
+  - food: garlic
+    fdc: 169230
+    qty: 5 clove
+  - food: paprika
+    fdc: 171329
+    qty: 2 tsp
+  - food: coriander seed ground
+    fdc: 170922
+    qty: 2 tsp
+  - food: caraway seed
+    fdc: 170918
+    qty: 1 tsp
+  - food: tomato paste
+    fdc: 170459
+    qty: 2 tbsp
+  - food: salt
+    fdc: 173468
+    qty: 2 tsp
+  - food: black pepper
+    fdc: 170931
+    qty: 1 tsp
+steps:
+- id: s1
+  do: Heat the oven to 220 C (425 F) and line a large rimmed sheet pan with parchment.
+  minutes: 15
+  hands_on: 2
+  technique: roast-vegetables
+- id: s2
+  do: Chop {bell pepper red}, {zucchini} and {onion} into 2 cm pieces and mince 3 clove of {garlic}.
+  minutes: 10
+  hands_on: 10
+  technique: knife-dice
+- id: s3
+  do: Toss the vegetables on the pan with {olive oil}, {paprika}, {coriander seed ground}, {caraway seed}, half of the {salt}
+    and the {black pepper}.
+  minutes: 3
+  hands_on: 3
+  technique: season-and-taste
+- id: s4
+  do: Roast the vegetables until softened and browned at the edges.
+  minutes: 20
+  hands_on: 0
+  technique: roast-vegetables
+- id: s5
+  do: Stir {tomatoes crushed canned}, {tomato paste}, drained {white beans canned} and the minced garlic into the vegetables
+    and spread level.
+  minutes: 3
+  hands_on: 3
+  technique: knife-mince
+- id: s6
+  do: Roast until the sauce is bubbling and thick.
+  minutes: 10
+  hands_on: 0
+  technique: roast-vegetables
+- id: s7
+  do: Whisk {egg white raw fresh} with a pinch of salt and pour evenly over the pan, leaving 8 gaps.
+  minutes: 2
+  hands_on: 2
+  technique: season-and-taste
+- id: s8
+  do: Crack {egg whole raw fresh} into the gaps, then bake until the whites are fully set and the yolks are firm, so they
+    reheat well.
+  minutes: 15
+  hands_on: 1
+  technique: roast-vegetables
+- id: s9
+  do: Whisk {yogurt greek plain nonfat}, {tahini}, {lemon juice}, 2 clove of crushed {garlic} and the remaining salt with
+    a splash of water until pourable.
+  minutes: 3
+  hands_on: 3
+  technique: season-and-taste
+- id: s10
+  do: Cool the pan 10 minutes, cut into 4 portions with 2 whole eggs each, and chop {parsley fresh}.
+  minutes: 10
+  hands_on: 3
+  technique: cool-and-store
+- id: s11
+  do: Pack each portion with a quarter of the tahini yogurt in a separate small container and parsley on top. Reheat the eggs
+    at 50 percent power in the microwave and add the sauce cold.
+  minutes: 5
+  hands_on: 5
+  technique: cool-and-store
+tags:
+- middle-eastern
+- eggs
+- sheet-pan
+- high-protein
+- meal-prep
+- vegetarian
+source: 'mealprep draft: cuisine=middle-eastern; protein=eggs; technique=sheet-pan'
+notes: 'DRAFT written by `mealprep draft` from the idea ''cuisine=middle-eastern; protein=eggs; technique=sheet-pan''. The
+  model wrote ingredients, amounts and steps only; FDC ids and macros come from the nutrition DB. Review every flag, check
+  amounts, then remove `draft: true`.
+
+  - coriander seed ground: CHECK weak FDC match -> ''Spices, coriander seed'''
+status: candidate

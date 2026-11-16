@@ -1,0 +1,36 @@
+# Unit -> grams for things FDC's portion table gets wrong or lacks. Merged under the user's
+# ~/.config/mealprep/unit_overrides.yaml (which wins). Top-level key is an FDC id (int) or a
+# lowercase phrase matched against the food description; the value maps unit -> grams per 1 unit.
+onions, raw:
+  medium: 110
+  large: 150
+  small: 70
+  each: 110
+garlic, raw:
+  clove: 3
+  cloves: 3
+  head: 40
+# one 15 oz can of beans, drained (FDC lists no can weight for most canned legumes)
+mature seeds, canned:
+  can: 250
+  tin: 250
+tomatoes, crushed, canned:
+  can: 400
+  tin: 400
+tomatoes, red, ripe, canned:
+  can: 400
+  tin: 400
+spices, bay leaf:
+  each: 0.4
+  leaf: 0.4
+  leaves: 0.4
+shallots, raw:
+  each: 40
+  medium: 40
+  large: 60
+  small: 25
+# FDC's only count portion is a 14 g "pepper"; a typical fresh jalapeno is ~20 g
+peppers, jalapeno, raw:
+  each: 20
+  pepper: 20
+  medium: 20

@@ -1,0 +1,159 @@
+name: High-protein Chicken Tikka Masala
+servings_basis: 4
+keeps_days: 4
+freezes: true
+components:
+  protein:
+  - food: chicken breast raw
+    fdc: 171077
+    qty: 900 g
+    scalable: true
+  other:
+  - food: greek yogurt plain nonfat
+    fdc: 170894
+    qty: 150 g
+  - food: butter unsalted
+    fdc: 173410
+    qty: 25 g
+  - food: heavy cream
+    fdc: 170859
+    qty: 50 g
+  - food: water
+    fdc: 174158
+    qty: 395 g
+  sauce:
+  - food: garam masala
+    fdc: 171181
+    qty: 20 g
+    note: CHECK weak FDC match -> 'SMART SOUP, Indian Bean Masala'
+  - food: fresh ginger
+    fdc: 169231
+    qty: 18 g
+  - food: salt
+    fdc: 173468
+    qty: 10 g
+  - food: vegetable oil
+    fdc: 172370
+    qty: 25 g
+  - food: cayenne pepper
+    fdc: 170932
+    qty: 0.4 g
+  - food: black pepper
+    fdc: 170931
+    qty: 0.3 g
+  - food: lemon juice
+    fdc: 167747
+    qty: 10 g
+  - food: turmeric
+    fdc: 172231
+    qty: 6 g
+  - food: cumin
+    fdc: 170923
+    qty: 2 g
+  - food: cardamom
+    fdc: 170919
+    qty: 0.2 g
+    note: CHECK weak FDC match -> 'Spices, cardamom'
+  - food: paprika
+    fdc: 171329
+    qty: 7 g
+  - food: sugar
+    fdc: 169655
+    qty: 4 g
+  veg:
+  - food: garlic
+    fdc: 169230
+    qty: 36 g
+    scalable: true
+  - food: onion
+    fdc: 170000
+    qty: 110 g
+    scalable: true
+  - food: tomato puree
+    fdc: 2685582
+    qty: 400 g
+    scalable: true
+  - food: cauliflower
+    fdc: 169986
+    qty: 700 g
+    scalable: true
+  - food: coriander leaves
+    fdc: 169997
+    qty: 5 g
+    scalable: true
+  carb:
+  - food: chickpeas canned
+    fdc: 173800
+    qty: 150 g
+    scalable: true
+steps:
+- id: s1
+  do: Cut {chicken breast raw} into 4 cm chunks. Mix with {greek yogurt plain nonfat}, 10 g of the {garam masala}, a third
+    of the {garlic}, a third of the {fresh ginger}, {cayenne pepper}, {black pepper}, {lemon juice}, {turmeric}, {cumin} and
+    {cardamom}, plus 3 g of the {salt}.
+  minutes: 10
+  hands_on: 10
+  technique: season-and-taste
+- id: s2
+  do: Cover and marinate the chicken in the fridge for at least 3 hours, or overnight.
+  minutes: 180
+  hands_on: 0
+  technique: marinate
+- id: s3
+  do: Heat 10 g of the {vegetable oil} in a large nonstick pan over high heat. Sear the chicken in two batches, 1-2 minutes
+    per side, until charred but not cooked through. Set aside.
+  minutes: 12
+  hands_on: 12
+  technique: sear
+- id: s4
+  do: Wipe the pan and drop heat to medium-high. Melt the {butter unsalted} with the remaining {vegetable oil}. Cook the {onion},
+    remaining {fresh ginger} and remaining {salt} for 5-7 minutes until sweet and golden.
+  minutes: 7
+  hands_on: 6
+  technique: season-and-taste
+- id: s5
+  do: Lower heat to medium. Add the remaining {garlic} and the {paprika} and cook 2 minutes. Stir in the remaining {garam
+    masala} and cook 2 minutes more.
+  minutes: 4
+  hands_on: 4
+- id: s6
+  do: Add {tomato puree} and {water}. Bring to a simmer, cover, and simmer on low for 15 minutes.
+  minutes: 17
+  hands_on: 3
+  technique: simmer
+- id: s7
+  do: Blend the sauce smooth with a stick blender. Stir in the {heavy cream} and {sugar}.
+  minutes: 4
+  hands_on: 4
+- id: s8
+  do: Cut {cauliflower} into small florets. Add it with the {chickpeas canned} to the sauce, cover, and simmer 8 minutes until
+    the cauliflower is just tender.
+  minutes: 8
+  hands_on: 2
+  technique: simmer
+- id: s9
+  do: Add the seared chicken and its juices. Simmer gently for 6-8 minutes until the chicken is cooked through.
+  minutes: 8
+  hands_on: 2
+  technique: sear
+- id: s10
+  do: Sprinkle with {coriander leaves}. Cool, divide into 4 containers and refrigerate. Reheat gently with a splash of water.
+  minutes: 15
+  hands_on: 5
+  technique: cool-and-store
+tags:
+- indian
+- curry
+- high-protein
+- batch-cook
+- freezer-friendly
+source: https://www.recipetineats.com/chicken-tikka-masala/
+notes: 'DRAFT adapted by `mealprep import --adapt` from the tested recipe at https://www.recipetineats.com/chicken-tikka-masala/.
+  The model rescaled/swapped ingredients to hit the targets; FDC ids and macros come from the nutrition DB. Review every flag,
+  then remove `draft: true`.
+
+  - garam masala: CHECK weak FDC match -> ''SMART SOUP, Indian Bean Masala''
+
+  - cardamom: CHECK weak FDC match -> ''Spices, cardamom'''
+source_kind: tested-adapted
+status: candidate

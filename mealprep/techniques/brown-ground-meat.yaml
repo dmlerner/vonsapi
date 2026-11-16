@@ -1,0 +1,31 @@
+id: brown-ground-meat
+name: Browning ground meat
+category: heat
+level: 1
+prerequisites: []
+summary: Cook ground beef or turkey until it forms browned crumbles with real crust.
+why: Ground meat is mostly surface, so browning it adds flavor to the whole dish. Stirring constantly keeps it grey and wet.
+how:
+  - Heat a wide pan on medium-high with a little oil. Lean turkey and 93% beef need some fat to avoid sticking.
+  - Press the meat into the pan in an even layer and leave it for 2 to 3 minutes without stirring.
+  - Flip in sections, break into crumbles and repeat until most pieces are browned.
+  - Add spices when the meat is nearly done, so they toast rather than burn.
+  - Drain only if there is a lot of fat; with lean meat usually leave it.
+cues:
+  - Dark brown crust on the bottom of the layer.
+  - Pink gone everywhere, and the liquid cooked off, giving a fry rather than a simmer sound.
+mistakes:
+  - Stirring all the time.
+  - A crowded or small pan; use the widest one you have.
+  - Adding the spices at the start, where they burn.
+doneness:
+  - food: ground beef or pork
+    safe_kind: ground-meat
+    safe_f: 160
+    note: Colour is not a reliable guide; use a thermometer when you can.
+  - food: ground turkey or chicken
+    safe_kind: ground-poultry
+    safe_f: 165
+    note: Further cooking in a simmer takes it well past this.
+sources:
+  - https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/safe-minimum-internal-temperature

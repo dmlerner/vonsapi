@@ -1,0 +1,32 @@
+name: Grilled Greek chicken thighs with eggplant, zucchini and chickpeas
+draft: true
+servings_basis: 4
+keeps_days: 4
+freezes: false
+components:
+  protein:
+    - {food: boneless skinless chicken thighs, fdc: 173627, qty: 2.5 lb, scalable: true}
+  carb:
+    - {food: canned chickpeas drained, fdc: 173800, qty: 425, packaged: true, scalable: true}
+  veg:
+    - {food: eggplant, fdc: 169228, qty: 800, scalable: true, min_g_per_serving: 150}
+    - {food: zucchini, fdc: 169291, qty: 0.75 lb, scalable: true}
+    - {food: red onion, fdc: 170000, qty: 1 medium}
+    - {food: cucumber, fdc: 168409, qty: 200}
+  other:
+    - {food: feta cheese, fdc: 173420, qty: 3 oz}
+  sauce:
+    - {food: olive oil, fdc: 171413, qty: 3 tbsp}
+    - {food: lemon juice, fdc: 167747, qty: 3 tbsp}
+    - {food: garlic, fdc: 169230, qty: 4 clove}
+    - {food: dried oregano, fdc: 171328, qty: 2 tsp}
+    - {food: plain nonfat greek yogurt, fdc: 170894, qty: 120}
+steps:
+  - {id: marinate, do: "Marinate {boneless skinless chicken thighs} in {lemon juice}, {olive oil}, {garlic}, {dried oregano} 1 h or overnight", minutes: 60, hands_on: 8, technique: marinate}
+  - {id: cut, do: "Slice {eggplant} and {zucchini} into 1.5 cm planks; slice {red onion} into thick rounds", minutes: 10, hands_on: 10, technique: knife-slice}
+  - {id: grill, do: "Grill thighs 5-6 min per side on a hot grill, then vegetables until marked and tender; chop everything", minutes: 25, hands_on: 20, after: [marinate, cut], uses: {grill: 450}, technique: grill}
+  - {id: assemble, do: "Toss with {canned chickpeas drained}, diced {cucumber}, {feta cheese}; pack {plain nonfat greek yogurt} separately as sauce", minutes: 10, hands_on: 10, after: [grill], technique: season-and-taste}
+  - {id: pack, do: "Portion by weight into containers", minutes: 10, hands_on: 10, after: [assemble], technique: cool-and-store}
+tags: [chicken, greek, mediterranean, grill, marinate, knife-work, easy-moderate]
+techniques: [knife-grip, season-and-taste]
+source: house recipe

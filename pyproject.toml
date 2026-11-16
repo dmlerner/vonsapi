@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vonsapi"
+version = "0.1.0"
+description = "Unofficial CLI for vons.com grocery delivery (cart, order history, substitutes, checkout) plus a meal-prep planner"
+requires-python = ">=3.10"
+dependencies = [
+    "requests>=2.31",
+    "httpx[http2]>=0.27",
+    "pyyaml>=6",
+    "websocket-client>=1.7",
+]
+
+[project.optional-dependencies]
+# `mealprep` (weekly meal planning that fills the Vons cart)
+mealprep = [
+    "numpy",
+    "scipy>=1.11",
+    "recipe-scrapers>=15",
+    "ingredient-parser-nlp>=2",
+    "anthropic>=0.40",   # only for `mealprep draft` / `generate` (LLM recipe drafts)
+]
+dev = ["pytest>=8"]
+
+[project.scripts]
+vons = "vons.__main__:main"
+mealprep = "mealprep.cli:main"
+
+[tool.setuptools]
+package-dir = { "vons" = "vons", "mealprep" = "mealprep/mealprep" }
+packages = ["vons", "mealprep"]
+
+[tool.setuptools.package-data]
+mealprep = ["data/*"]

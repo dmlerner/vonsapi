@@ -1,0 +1,32 @@
+name: Chicken thigh tikka with roasted cauliflower and brown rice
+draft: true
+servings_basis: 4
+keeps_days: 4
+freezes: true
+components:
+  protein:
+    - {food: boneless skinless chicken thighs, fdc: 173627, qty: 2.5 lb, scalable: true}
+  carb:
+    - {food: brown rice, fdc: 169703, qty: 100, note: "grams dry", scalable: true, optional: true}
+  veg:
+    - {food: cauliflower, fdc: 169986, qty: 2 lb, scalable: true, min_g_per_serving: 150}
+    - {food: yellow onion, fdc: 170000, qty: 1 large}
+    - {food: crushed tomatoes, fdc: 170051, qty: 14 oz}
+  sauce:
+    - {food: plain nonfat greek yogurt, fdc: 170894, qty: 180}
+    - {food: tomato paste, fdc: 170459, qty: 2 tbsp}
+    - {food: curry powder, fdc: 170924, qty: 2 tbsp}
+    - {food: paprika, fdc: 171329, qty: 2 tsp}
+    - {food: fresh ginger, fdc: 169231, qty: 1 tbsp}
+    - {food: garlic, fdc: 169230, qty: 4 clove}
+    - {food: olive oil, fdc: 171413, qty: 2 tbsp}
+steps:
+  - {id: marinate, do: "Cut {boneless skinless chicken thighs} into chunks; marinate in {plain nonfat greek yogurt}, {curry powder}, {paprika}, {fresh ginger}, {garlic} for at least 1 h", minutes: 65, hands_on: 10, technique: marinate}
+  - {id: rice, do: "Cook {brown rice} in the rice cooker", minutes: 50, hands_on: 2, uses: {rice_cooker: 1}, technique: cook-grains}
+  - {id: roast, do: "Toss {cauliflower} florets and {yellow onion} wedges with {olive oil}; roast until browned", minutes: 30, hands_on: 5, uses: {oven: 450}, technique: roast-vegetables}
+  - {id: broil, do: "Spread chicken on a rack-lined pan and roast until charred at the edges", minutes: 20, hands_on: 3, after: [marinate], uses: {oven: 450}, technique: broil-char}
+  - {id: sauce, do: "Simmer {tomato paste} and {crushed tomatoes} 10 min; fold in chicken", minutes: 10, hands_on: 4, after: [broil], uses: {stovetop: 1}, technique: simmer}
+  - {id: pack, do: "Portion by weight into containers", minutes: 10, hands_on: 10, after: [rice, roast, sauce], technique: cool-and-store}
+tags: [chicken, indian, marinate, roast, easy-moderate]
+techniques: [knife-grip, season-and-taste]
+source: house recipe

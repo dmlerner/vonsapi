@@ -1,0 +1,142 @@
+name: High-Protein Instant Pot Carnitas (Mexican Pulled Pork) Bowls
+servings_basis: 4
+keeps_days: 4
+freezes: true
+components:
+  protein:
+  - food: pork loin
+    fdc: 168376
+    qty: 900 g
+    scalable: true
+  carb:
+  - food: black beans
+    fdc: 175238
+    qty: 360 g
+    scalable: true
+  veg:
+  - food: red cabbage
+    fdc: 169977
+    qty: 600 g
+    scalable: true
+  - food: red bell pepper
+    fdc: 170108
+    qty: 300 g
+    scalable: true
+  - food: onion
+    fdc: 170000
+    qty: 150 g
+    scalable: true
+  - food: garlic
+    fdc: 169230
+    qty: 6 clove
+    scalable: true
+  other:
+  - food: avocado
+    fdc: 171705
+    qty: 150 g
+  sauce:
+  - food: olive oil
+    fdc: 171413
+    qty: 1 tbsp
+  - food: chicken broth low sodium
+    fdc: 174536
+    qty: 240 g
+  - food: chipotle peppers in adobo sauce
+    fdc: 170107
+    qty: 30 g
+  - food: lime juice
+    fdc: 168156
+    qty: 3 tbsp
+  - food: kosher salt
+    fdc: 173468
+    qty: 8 g
+  - food: black pepper
+    fdc: 170931
+    qty: 1 g
+  - food: cumin
+    fdc: 170923
+    qty: 3 g
+  - food: sazon seasoning
+    fdc: 172242
+    qty: 2 g
+  - food: oregano
+    fdc: 171328
+    qty: 1 g
+  - food: adobo seasoning
+    fdc: 171331
+    qty: 2 g
+    note: CHECK weak FDC match -> 'Spices, poultry seasoning'
+  - food: garlic powder
+    fdc: 171325
+    qty: 2 g
+  - food: bay leaf
+    fdc: 170917
+    qty: 3 g
+steps:
+- id: s1
+  do: Cut {pork loin} into 4 even chunks and season all over with {kosher salt} and {black pepper}.
+  minutes: 5
+  hands_on: 5
+  technique: season-and-taste
+- id: s2
+  do: Press saute on the Instant Pot, add {olive oil} and brown the pork on all sides, about 5 minutes. Remove to a plate
+    and let cool slightly.
+  minutes: 10
+  hands_on: 10
+  technique: saute-soften
+- id: s3
+  do: Slice {garlic} into slivers. Cut small slits 1 inch deep in the pork and push the garlic slivers in all over.
+  minutes: 5
+  hands_on: 5
+  technique: knife-slice
+- id: s4
+  do: Rub the pork with {cumin}, {sazon seasoning}, {oregano}, {adobo seasoning} and {garlic powder}.
+  minutes: 2
+  hands_on: 2
+  technique: season-and-taste
+- id: s5
+  do: Pour {chicken broth low sodium} into the pot, stir in {chipotle peppers in adobo sauce}, add {bay leaf} and set the
+    pork on top.
+  minutes: 2
+  hands_on: 2
+- id: s6
+  do: Seal and pressure cook on high for 35 minutes, then let pressure release naturally for 15 minutes.
+  minutes: 60
+  hands_on: 2
+  technique: pressure-cook
+- id: s7
+  do: Meanwhile slice {red cabbage}, {red bell pepper} and {onion} thinly and toss with {lime juice} and a pinch of salt for
+    the slaw.
+  minutes: 10
+  hands_on: 10
+  technique: knife-slice
+- id: s8
+  do: Remove the bay leaves, shred the pork with two forks and mix well with the juices in the pot. Stir in {black beans}
+    and warm through on saute for 3 minutes.
+  minutes: 8
+  hands_on: 8
+  technique: shred-meat
+- id: s9
+  do: Divide pork and beans over the slaw in 4 containers. Cool, then refrigerate. Slice {avocado} fresh onto each bowl when
+    serving.
+  minutes: 10
+  hands_on: 5
+  technique: cool-and-store
+tags:
+- mexican
+- instant pot
+- pulled pork
+- high-protein
+- low-carb
+source: https://www.skinnytaste.com/instant-pot-pork-carnitas/
+notes: 'DRAFT adapted by `mealprep import --adapt` from the tested recipe at https://www.skinnytaste.com/instant-pot-pork-carnitas/.
+  The model rescaled/swapped ingredients to hit the targets; FDC ids and macros come from the nutrition DB. Review every flag,
+  then remove `draft: true`.
+
+  - chipotle peppers in adobo sauce: CHECK weak FDC match -> ''Pulled pork in barbecue sauce''
+
+  - sazon seasoning: CHECK weak FDC match -> ''Seasoning mix, dry, sazon, coriander & annatto''
+
+  - adobo seasoning: CHECK weak FDC match -> ''Spices, poultry seasoning'''
+source_kind: tested-adapted
+status: candidate

@@ -1,0 +1,131 @@
+name: High-Protein One Pot Chicken and Rice
+servings_basis: 4
+keeps_days: 4
+freezes: true
+components:
+  protein:
+  - food: chicken thigh boneless skinless raw
+    fdc: 173627
+    qty: 1100 g
+    scalable: true
+  carb:
+  - food: brown rice
+    fdc: 169703
+    qty: 90 g
+    scalable: true
+  veg:
+  - food: onions
+    fdc: 170000
+    qty: 220 g
+    scalable: true
+  - food: red bell pepper
+    fdc: 170108
+    qty: 300 g
+    scalable: true
+  - food: green beans
+    fdc: 169961
+    qty: 400 g
+    scalable: true
+  - food: broccoli
+    fdc: 170379
+    qty: 450 g
+    scalable: true
+  - food: parsley
+    fdc: 170416
+    qty: 4 g
+    scalable: true
+  sauce:
+  - food: vegetable broth
+    fdc: 171583
+    qty: 387 g
+  - food: olive oil
+    fdc: 171413
+    qty: 30 g
+  - food: paprika
+    fdc: 171329
+    qty: 4.6 g
+  - food: oregano dried
+    fdc: 171328
+    qty: 1 g
+  - food: thyme dried
+    fdc: 170938
+    qty: 1 g
+  - food: garlic powder
+    fdc: 171325
+    qty: 1.6 g
+  - food: onion powder
+    fdc: 171327
+    qty: 1.2 g
+  - food: salt
+    fdc: 173468
+    qty: 3 g
+  - food: black pepper
+    fdc: 170931
+    qty: 0.6 g
+steps:
+- id: s1
+  do: Heat the oven to 425 F (220 C).
+  minutes: 10
+  hands_on: 1
+- id: s2
+  do: Cut the {red bell pepper} into chunks and the {broccoli} into florets. Trim the {green beans}. Toss them on a sheet
+    pan with 1 tbsp of the {olive oil} and a pinch of the {salt}.
+  minutes: 8
+  hands_on: 8
+  technique: trim-meat
+- id: s3
+  do: Roast the vegetables until browned at the edges, stirring once.
+  minutes: 20
+  hands_on: 2
+  technique: roast-vegetables
+- id: s4
+  do: Mix the {paprika}, {oregano dried}, {thyme dried}, {garlic powder}, {onion powder}, remaining {salt} and {black pepper}
+    in a small bowl. Coat both sides of the {chicken thigh boneless skinless raw} with the mix.
+  minutes: 5
+  hands_on: 5
+  technique: season-and-taste
+- id: s5
+  do: Heat 1 tbsp of the {olive oil} in a large deep skillet or Dutch oven over medium. Brown the chicken a few minutes per
+    side, then move it to a plate. It does not need to be cooked through.
+  minutes: 10
+  hands_on: 10
+  technique: sear
+- id: s6
+  do: Lower the heat to medium-low. Add the remaining {olive oil} and the diced {onions}. Saute about 5 minutes until soft,
+    scraping up the browned bits.
+  minutes: 6
+  hands_on: 5
+  technique: knife-dice
+- id: s7
+  do: Stir in the {brown rice} and toast for 1-2 minutes.
+  minutes: 2
+  hands_on: 2
+  technique: sear
+- id: s8
+  do: Pour in the {vegetable broth} and stir to loosen the browned bits. Set the chicken on top of the rice, cover, and bring
+    to a full boil over medium-high.
+  minutes: 5
+  hands_on: 2
+  technique: simmer
+- id: s9
+  do: Reduce to low and simmer covered without lifting the lid for 40 minutes. Turn off the heat and rest covered for 5 minutes.
+  minutes: 45
+  hands_on: 0
+  technique: simmer
+- id: s10
+  do: Fluff the rice around the chicken and fold in the roasted vegetables. Garnish with chopped {parsley}. Slice the chicken
+    if you like, then portion into 4 containers.
+  minutes: 8
+  hands_on: 8
+  technique: roast-vegetables
+tags:
+- one-pot
+- chicken
+- high-protein
+- meal-prep
+source: https://www.budgetbytes.com/one-pot-chicken-and-rice/
+notes: 'DRAFT adapted by `mealprep import --adapt` from the tested recipe at https://www.budgetbytes.com/one-pot-chicken-and-rice/.
+  The model rescaled/swapped ingredients to hit the targets; FDC ids and macros come from the nutrition DB. Review every flag,
+  then remove `draft: true`.'
+source_kind: tested-adapted
+status: candidate

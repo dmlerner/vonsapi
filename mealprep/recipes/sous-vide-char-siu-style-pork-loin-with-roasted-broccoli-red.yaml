@@ -1,0 +1,122 @@
+name: Sous-Vide Char Siu-Style Pork Loin with Roasted Broccoli, Red Cabbage and Brown Rice
+servings_basis: 4
+keeps_days: 4
+freezes: true
+components:
+  protein:
+  - food: pork loin boneless raw
+    fdc: 168230
+    qty: 920 g
+    scalable: true
+  veg:
+  - food: broccoli
+    fdc: 170379
+    qty: 800 g
+    scalable: true
+  - food: red cabbage
+    fdc: 169977
+    qty: 400 g
+    scalable: true
+  carb:
+  - food: brown rice
+    fdc: 169703
+    qty: 80 g
+    scalable: true
+  sauce:
+  - food: hoisin sauce
+    fdc: 172886
+    qty: 3 tbsp
+  - food: soy sauce
+    fdc: 174277
+    qty: 3 tbsp
+  - food: rice vinegar
+    fdc: 172237
+    qty: 3 tbsp
+  - food: garlic
+    fdc: 169230
+    qty: 5 clove
+  - food: ginger root
+    fdc: 169231
+    qty: 20 g
+  - food: cinnamon ground
+    fdc: 171320
+    qty: 0.5 tsp
+  - food: black pepper
+    fdc: 170931
+    qty: 0.5 tsp
+  - food: canola oil
+    fdc: 172336
+    qty: 3 tbsp
+  - food: sesame oil
+    fdc: 171016
+    qty: 1 tsp
+steps:
+- id: s1
+  do: Heat water bath to 62 C with a sous-vide circulator.
+  minutes: 15
+  hands_on: 2
+  technique: sous-vide
+- id: s2
+  do: Grate the {garlic} and {ginger root} and whisk with {hoisin sauce}, {soy sauce}, 1 tbsp {rice vinegar}, {cinnamon ground}
+    and {black pepper}.
+  minutes: 5
+  hands_on: 5
+  technique: season-and-taste
+- id: s3
+  do: Trim the {pork loin boneless raw}, cut into 2 or 3 even pieces, and seal in bags with the marinade.
+  minutes: 5
+  hands_on: 5
+  technique: trim-meat
+- id: s4
+  do: Cook the bagged pork in the 62 C bath for 2.5 hours.
+  minutes: 150
+  hands_on: 0
+- id: s5
+  do: Heat oven to 220 C. Cut {broccoli} into florets and slice {red cabbage} into thick wedges.
+  minutes: 10
+  hands_on: 10
+  technique: knife-slice
+- id: s6
+  do: Toss the vegetables with 2 tbsp {canola oil} and roast on two trays until charred at the edges, 25 minutes.
+  minutes: 25
+  hands_on: 3
+  technique: roast-vegetables
+- id: s7
+  do: Cook {brown rice} in water until tender, about 40 minutes, then drain.
+  minutes: 40
+  hands_on: 3
+  technique: cook-grains
+- id: s8
+  do: Remove the pork from the bags and reserve the juices. Pat dry and sear in a hot pan with 1 tbsp {canola oil} for 60
+    seconds per side.
+  minutes: 6
+  hands_on: 6
+  technique: dry-the-surface
+- id: s9
+  do: Simmer the reserved juices with 2 tbsp {rice vinegar} and the {sesame oil} until slightly syrupy, 4 minutes.
+  minutes: 4
+  hands_on: 2
+  technique: cook-grains
+- id: s10
+  do: Slice the pork against the grain and spoon the sauce over it.
+  minutes: 3
+  hands_on: 3
+  technique: knife-slice
+- id: s11
+  do: Divide the rice, vegetables and pork into 4 containers. Cool, then refrigerate. Reheat gently in the microwave at 70
+    percent power with a splash of water.
+  minutes: 15
+  hands_on: 5
+  technique: cool-and-store
+tags:
+- asian
+- chinese
+- pork
+- sous-vide
+- high-protein
+- meal-prep
+source: 'mealprep draft: cuisine=asian; protein=pork; technique=sous-vide'
+notes: 'DRAFT written by `mealprep draft` from the idea ''cuisine=asian; protein=pork; technique=sous-vide''. The model wrote
+  ingredients, amounts and steps only; FDC ids and macros come from the nutrition DB. Review every flag, check amounts, then
+  remove `draft: true`.'
+status: candidate

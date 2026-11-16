@@ -1,0 +1,29 @@
+name: Sous-vide pork tenderloin with roasted cabbage and white beans
+draft: true
+servings_basis: 4
+keeps_days: 4
+freezes: true
+components:
+  protein:
+    - {food: pork tenderloin, fdc: 168249, qty: 2.5 lb, scalable: true}
+  carb:
+    - {food: canned white beans drained, fdc: 175204, qty: 425, packaged: true, scalable: true}
+  veg:
+    - {food: green cabbage, fdc: 169975, qty: 2 lb, scalable: true, min_g_per_serving: 150}
+    - {food: shallot or yellow onion, fdc: 170000, qty: 1 medium}
+  sauce:
+    - {food: olive oil, fdc: 171413, qty: 3 tbsp}
+    - {food: dijon-style mustard, fdc: 172234, qty: 1 tbsp}
+    - {food: garlic, fdc: 169230, qty: 4 clove}
+    - {food: dried thyme, fdc: 170938, qty: 2 tsp}
+    - {food: red wine vinegar, fdc: 172240, qty: 2 tbsp}
+steps:
+  - {id: season, do: "Trim silverskin from {pork tenderloin}; rub with {dijon-style mustard}, {dried thyme}, {garlic}; bag", minutes: 10, hands_on: 10, technique: trim-meat}
+  - {id: bath, do: "Sous vide at 140 F (60 C) for 2 h", minutes: 120, hands_on: 2, after: [season], uses: {sous_vide: 140F}, technique: sous-vide}
+  - {id: roast, do: "Cut {green cabbage} into wedges and {shallot or yellow onion} into rings; toss with {olive oil}; roast until charred edges", minutes: 30, hands_on: 8, uses: {oven: 450}, technique: roast-vegetables}
+  - {id: sear, do: "Pat pork dry and sear all sides in a hot pan 1 min each; rest, slice", minutes: 8, hands_on: 8, after: [bath], uses: {stovetop: 1}, technique: sear}
+  - {id: pansauce, do: "In the same pan warm {canned white beans drained} with {red wine vinegar} and bag juices, scraping the fond", minutes: 5, hands_on: 5, after: [sear], uses: {stovetop: 1}, technique: deglaze-pan-sauce}
+  - {id: pack, do: "Portion by weight into containers", minutes: 10, hands_on: 10, after: [roast, pansauce], technique: cool-and-store}
+tags: [pork, sous-vide, sear, pan-sauce, roast, moderate]
+techniques: [knife-grip, knife-slice, season-and-taste]
+source: house recipe

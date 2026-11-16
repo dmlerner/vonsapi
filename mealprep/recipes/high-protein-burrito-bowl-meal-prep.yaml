@@ -1,0 +1,101 @@
+name: High-Protein Burrito Bowl Meal Prep
+servings_basis: 4
+keeps_days: 4
+freezes: false
+components:
+  protein:
+  - food: turkey ground 93% lean raw
+    fdc: 172850
+    qty: 700 g
+    scalable: true
+  - food: black beans canned
+    fdc: 175238
+    qty: 425 g
+    scalable: true
+  veg:
+  - food: cauliflower
+    fdc: 169986
+    qty: 600 g
+    scalable: true
+  - food: corn sweet yellow frozen
+    fdc: 168400
+    qty: 120 g
+    scalable: true
+  - food: green onions
+    fdc: 170005
+    qty: 30 g
+    scalable: true
+  carb:
+  - food: rice white long-grain raw
+    fdc: 168877
+    qty: 30 g
+    scalable: true
+  other:
+  - food: cheddar cheese
+    fdc: 328637
+    qty: 80 g
+  - food: water
+    fdc: 174158
+    qty: 120 g
+  sauce:
+  - food: salsa
+    fdc: 174524
+    qty: 350 g
+  - food: taco seasoning mix
+    fdc: 172243
+    qty: 30 g
+steps:
+- id: s1
+  do: Cook {rice white long-grain raw} according to the package directions, using the amount of water the package calls for.
+  minutes: 20
+  hands_on: 3
+  technique: cook-grains
+- id: s2
+  do: Brown {turkey ground 93% lean raw} in a large nonstick skillet over medium heat, breaking it up, until cooked through.
+  minutes: 10
+  hands_on: 8
+  technique: brown-ground-meat
+- id: s3
+  do: Stir in {taco seasoning mix} and {water}, then simmer about 5 minutes until the liquid reduces to a saucy consistency.
+    Turn off the heat.
+  minutes: 6
+  hands_on: 3
+  technique: season-and-taste
+- id: s4
+  do: Pulse or grate {cauliflower} into rice-sized pieces. Cook in a dry skillet over medium-high heat for 4-5 minutes until
+    just tender, letting the moisture evaporate.
+  minutes: 7
+  hands_on: 6
+- id: s5
+  do: Thaw {corn sweet yellow frozen}, rinse and drain {black beans canned}, shred {cheddar cheese}, and slice {green onions}.
+  minutes: 6
+  hands_on: 6
+  technique: shred-meat
+- id: s6
+  do: Fluff the cooked rice with a fork and mix it into the cauliflower rice. Divide the mixture between four containers.
+  minutes: 3
+  hands_on: 3
+  technique: season-and-taste
+- id: s7
+  do: Top each container with taco meat, corn, beans, {salsa}, cheese and green onions. Cool, then cover and refrigerate.
+  minutes: 5
+  hands_on: 5
+  technique: cool-and-store
+- id: s8
+  do: Reheat each bowl 1-2 minutes in the microwave until the cheese melts and the meat is hot.
+  minutes: 2
+  hands_on: 0
+tags:
+- mexican
+- burrito bowl
+- high-protein
+- turkey
+- meal prep
+source: https://www.budgetbytes.com/easiest-burrito-bowl-meal-prep/
+notes: 'DRAFT adapted by `mealprep import --adapt` from the tested recipe at https://www.budgetbytes.com/easiest-burrito-bowl-meal-prep/.
+  The model rescaled/swapped ingredients to hit the targets; FDC ids and macros come from the nutrition DB. Review every flag,
+  then remove `draft: true`.
+
+  - salsa: CHECK weak FDC match -> ''Sauce, salsa, ready-to-serve'''
+source_kind: tested-adapted
+status: candidate

@@ -1,0 +1,19 @@
+id: bloom-spices
+name: Blooming spices in fat
+category: flavor
+level: 1
+prerequisites: []
+summary: Fry ground spices briefly in hot oil before adding liquid.
+why: Most flavor compounds in spices dissolve in fat, not water. Hot oil pulls them out and cooks off the raw dusty taste.
+how:
+  - Have liquid or the next ingredient measured and ready, because this takes about a minute.
+  - Add the spices to hot oil on medium heat (with the onions already in the pan is fine).
+  - Stir for 30 to 60 seconds, until fragrant.
+  - Add the liquid or tomatoes right away to stop the cooking.
+cues:
+  - A strong rich smell rising from the pan.
+  - The spices darken a shade and the oil takes the colour.
+mistakes:
+  - Walking away; burnt spices smell acrid and turn bitter. If that happens start over.
+  - Spices into a dry pan.
+sources: []

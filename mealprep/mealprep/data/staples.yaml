@@ -1,0 +1,20 @@
+# Shipped default pantry staples: assumed in stock ("ok") until you mark one low/out with
+# `mealprep pantry low <food>`. ~/.config/mealprep/pantry.yaml overrides these by name.
+# Only things that keep for months: perishables (garlic, citrus juice, fresh ginger) are bought
+# every time through foods.json (juice specs carry a "yield" so 2 tbsp buys a whole lime).
+staples:
+  - bay leaf
+  - chili powder
+  - cumin
+  - curry powder
+  - dried oregano
+  - dried thyme
+  - ground turmeric
+  - paprika
+  - olive oil
+  - sesame oil
+  - soy sauce
+  - red wine vinegar
+  - honey
+  - dijon-style mustard
+  - ginger

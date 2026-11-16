@@ -1,0 +1,129 @@
+name: Thai basil tofu stir-fry with green beans and peppers
+servings_basis: 4
+keeps_days: 4
+freezes: false
+components:
+  protein:
+  - food: tofu raw firm
+    fdc: 172475
+    qty: 1000 g
+    scalable: true
+  - food: egg whole raw
+    fdc: 171287
+    qty: 4 large
+    scalable: true
+  - food: edamame frozen prepared
+    fdc: 168411
+    qty: 300 g
+    scalable: true
+  carb:
+  - food: brown rice long-grain raw
+    fdc: 169703
+    qty: 80 g
+    scalable: true
+  veg:
+  - food: snap green beans raw
+    fdc: 169961
+    qty: 450 g
+    scalable: true
+  - food: red sweet pepper raw
+    fdc: 170108
+    qty: 300 g
+    scalable: true
+  - food: cabbage raw
+    fdc: 169975
+    qty: 300 g
+    scalable: true
+  - food: onion raw
+    fdc: 170000
+    qty: 1 medium
+    scalable: true
+  - food: basil fresh
+    fdc: 172232
+    qty: 40 g
+    scalable: true
+  - food: garlic raw
+    fdc: 169230
+    qty: 6 clove
+    scalable: true
+  - food: peppers hot chili raw
+    fdc: 170106
+    qty: 3 medium
+    scalable: true
+  sauce:
+  - food: soy sauce
+    fdc: 174277
+    qty: 3 tbsp
+  - food: fish sauce
+    fdc: 174531
+    qty: 1 tbsp
+  - food: oyster sauce
+    fdc: 174529
+    qty: 1 tbsp
+  - food: lime juice
+    fdc: 168156
+    qty: 2 tbsp
+  - food: peanut oil
+    fdc: 172431
+    qty: 1 tbsp
+steps:
+- id: s1
+  do: Cook {brown rice long-grain raw} in water until tender, then spread to cool.
+  minutes: 40
+  hands_on: 5
+  technique: cook-grains
+- id: s2
+  do: Press {tofu raw firm} 15 minutes, then cut into 2 cm cubes.
+  minutes: 15
+  hands_on: 5
+  technique: press-tofu
+- id: s3
+  do: Cut {snap green beans raw} into 4 cm pieces, slice {red sweet pepper raw}, {cabbage raw} and {onion raw}, and mince
+    {garlic raw} and {peppers hot chili raw}.
+  minutes: 15
+  hands_on: 15
+  technique: knife-slice
+- id: s4
+  do: Mix {soy sauce}, {fish sauce}, {oyster sauce} and {lime juice} in a bowl.
+  minutes: 2
+  hands_on: 2
+  technique: season-and-taste
+- id: s5
+  do: Sear tofu in a large nonstick wok or two batches with {peanut oil} over high heat until golden on all sides, then set
+    aside.
+  minutes: 12
+  hands_on: 12
+  technique: sear
+- id: s6
+  do: Stir-fry green beans and onion in the dry hot wok for 4 minutes, then add pepper, cabbage, garlic and chili for 3 minutes
+    more.
+  minutes: 8
+  hands_on: 8
+  technique: sear
+- id: s7
+  do: Push the vegetables aside, scramble {egg whole raw} in the gap until just set, then stir in {edamame frozen prepared}
+    and the tofu.
+  minutes: 4
+  hands_on: 4
+- id: s8
+  do: Pour in the sauce and toss 2 minutes, then off the heat fold in {basil fresh}.
+  minutes: 3
+  hands_on: 3
+- id: s9
+  do: Divide the stir-fry and rice into 4 containers and refrigerate once cool. Reheat with a splash of water.
+  minutes: 15
+  hands_on: 5
+  technique: sear
+tags:
+- thai
+- stir-fry
+- tofu
+- high-protein
+- pad kra pao style
+source: 'mealprep draft: cuisine=thai; protein=tofu; technique=stir-fry'
+notes: 'DRAFT written by `mealprep draft` from the idea ''cuisine=thai; protein=tofu; technique=stir-fry''. The model wrote
+  ingredients, amounts and steps only; FDC ids and macros come from the nutrition DB. Review every flag, check amounts, then
+  remove `draft: true`.
+
+  - brown rice long-grain raw: CHECK weak FDC match -> ''Rice, white, long-grain, regular, raw, enriched'''
+status: candidate

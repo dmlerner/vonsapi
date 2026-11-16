@@ -1,0 +1,34 @@
+# Copy to ~/.config/vons/config.yaml and fill in. Everything personal lives in ~/.config/vons/,
+# never in the repo. (VONS_HOME moves that directory.)
+
+# --- required -------------------------------------------------------------------------------
+account_email: you@example.com   # your vons.com login (sign-in is passwordless: a code is emailed)
+store_id: "0000"                 # your Vons store number (shown in the cart / store page URL)
+zip: "90000"                     # delivery ZIP that store serves
+
+# --- usually fine as is ---------------------------------------------------------------------
+timezone: America/Los_Angeles
+chrome_cdp: http://localhost:9333   # a Chrome you keep signed in to vons.com, started with
+                                    #   --remote-debugging-port=9333 --user-data-dir=~/.config/chrome-automation
+
+# --- optional -------------------------------------------------------------------------------
+# A mail CLI with `search QUERY -n N` and `show ID` subcommands (Gmail-style output) used to read the
+# emailed sign-in code and order receipts. Leave unset and `vons login` asks you to type the code;
+# `vons receipts` / `vons export` need it.
+# mail_command: ~/bin/gmail
+
+# Direct (no-app) search mimics the Vons Android app. Leave these unset (random per run) or paste
+# what your own app sends (mitmproxy) if search gets blocked.
+# app_user_id: ""
+# app_visitor_id: 00000000-0000-0000-0000-000000000000
+# app_uuid: 00000000-0000-0000-0000-000000000000
+# app_sid: "|MCMID|00000000000000000000000000000000000000|"
+# wineshop_store_id: ""
+
+# `vons payment add`: card to save to the Vons wallet (yaml: number, expiry, cvv, name_on_card,
+# billing_zip, network). chmod 600.
+# card_file: ~/.config/vons/card.yaml
+
+# Google Calendar features (`vons slots --pick`, `vons calendar-sync`): path to your own Google
+# OAuth "desktop app" client JSON. Unset = off; checkout then takes the earliest slot.
+# google_oauth_client: ~/.config/vons/google_client.json

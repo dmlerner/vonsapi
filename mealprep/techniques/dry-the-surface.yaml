@@ -1,0 +1,16 @@
+id: dry-the-surface
+name: Drying food before searing
+category: heat
+level: 1
+prerequisites: []
+summary: Pat meat dry with paper towels so it browns instead of steaming.
+why: Browning (the Maillard reaction) needs the surface well above the boiling point of water, about 300 F. While there is surface water, the temperature stays near 212 F and you steam.
+how:
+  - Take the meat out of the package and pat all sides with paper towels until the towel comes away nearly dry.
+  - Do it right before it goes in the pan; salt on top for a long time draws moisture back out.
+  - Marinated or bagged meat - lift out, let the marinade drip, and pat dry again.
+cues:
+  - The surface looks matte, not shiny.
+mistakes:
+  - Putting wet meat in the pan, then hearing a weak hiss and seeing a pool of grey liquid.
+sources: []

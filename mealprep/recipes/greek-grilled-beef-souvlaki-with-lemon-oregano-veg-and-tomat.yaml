@@ -1,0 +1,138 @@
+name: Greek Grilled Beef Souvlaki with Lemon-Oregano Veg and Tomato White Beans
+servings_basis: 4
+keeps_days: 4
+freezes: false
+components:
+  protein:
+  - food: beef top sirloin steak raw
+    fdc: 2727574
+    qty: 900 g
+    scalable: true
+  - food: yogurt greek plain nonfat
+    fdc: 170894
+    qty: 100 g
+    scalable: true
+  - food: feta cheese
+    fdc: 173420
+    qty: 60 g
+    scalable: true
+  veg:
+  - food: bell pepper red
+    fdc: 170108
+    qty: 400 g
+    scalable: true
+  - food: zucchini
+    fdc: 169291
+    qty: 400 g
+    scalable: true
+  - food: onion red
+    fdc: 170000
+    qty: 250 g
+    scalable: true
+  - food: tomatoes crushed canned
+    fdc: 170501
+    qty: 400 g
+    scalable: true
+  - food: parsley fresh
+    fdc: 170416
+    qty: 20 g
+    scalable: true
+  carb:
+  - food: cannellini beans canned drained
+    fdc: 2644287
+    qty: 600 g
+    scalable: true
+  sauce:
+  - food: lemon juice
+    fdc: 167747
+    qty: 4 tbsp
+  - food: olive oil
+    fdc: 171413
+    qty: 2.5 tbsp
+  - food: dried oregano
+    fdc: 171328
+    qty: 2 tbsp
+  - food: garlic
+    fdc: 169230
+    qty: 6 clove
+  - food: red wine vinegar
+    fdc: 172240
+    qty: 1 tbsp
+  - food: salt
+    fdc: 173468
+    qty: 2 tsp
+  - food: black pepper
+    fdc: 170931
+    qty: 1 tsp
+steps:
+- id: s1
+  do: Cut {beef top sirloin steak raw} into 3 cm cubes, trimming visible fat.
+  minutes: 10
+  hands_on: 10
+  technique: knife-dice
+- id: s2
+  do: Mince 3 clove of {garlic} and mix with {yogurt greek plain nonfat}, 3 tbsp {lemon juice}, 1 tbsp {dried oregano}, 1
+    tsp {salt}, {black pepper} and 1 tbsp {olive oil}. Toss the beef in it and marinate in the fridge at least 1 hour, up
+    to overnight.
+  minutes: 60
+  hands_on: 5
+  technique: knife-mince
+- id: s3
+  do: Cut {bell pepper red}, {zucchini} and {onion red} into 3 cm chunks. Toss with 1 tbsp {olive oil}, 1 tsp {dried oregano}
+    and a pinch of {salt}.
+  minutes: 8
+  hands_on: 8
+  technique: season-and-taste
+- id: s4
+  do: Thread beef onto skewers and the vegetables onto separate skewers. Preheat the grill to high.
+  minutes: 10
+  hands_on: 10
+  technique: grill
+- id: s5
+  do: Grill the vegetable skewers 10 minutes, turning, until charred at the edges and tender-crisp. Set aside.
+  minutes: 10
+  hands_on: 5
+  technique: grill
+- id: s6
+  do: Grill the beef skewers 6 to 8 minutes, turning, to medium (about 57 C inside). Do not overcook, as it firms up on reheat.
+    Rest 5 minutes.
+  minutes: 13
+  hands_on: 8
+  technique: grill
+- id: s7
+  do: Mince the remaining {garlic} and simmer it with {tomatoes crushed canned}, {cannellini beans canned drained}, remaining
+    {dried oregano}, {red wine vinegar} and remaining {salt} for 15 minutes until thickened.
+  minutes: 15
+  hands_on: 5
+  technique: knife-mince
+- id: s8
+  do: Stir the remaining {lemon juice} into the beans and chop {parsley fresh} to stir in.
+  minutes: 2
+  hands_on: 2
+  technique: knife-dice
+- id: s9
+  do: Slide the beef and vegetables off the skewers. Divide the beans into 4 containers, top with the vegetables and beef,
+    and crumble {feta cheese} over each.
+  minutes: 8
+  hands_on: 8
+  technique: cool-and-store
+- id: s10
+  do: Cool completely, then refrigerate. Reheat gently in a microwave at 70% power or a covered pan with a splash of water,
+    about 2 to 3 minutes.
+  minutes: 30
+  hands_on: 2
+  technique: cool-and-store
+tags:
+- greek
+- beef
+- grill
+- high-protein
+- meal-prep
+- gluten-free
+source: 'mealprep draft: cuisine=greek; protein=beef; technique=grill'
+notes: 'DRAFT written by `mealprep draft` from the idea ''cuisine=greek; protein=beef; technique=grill''. The model wrote
+  ingredients, amounts and steps only; FDC ids and macros come from the nutrition DB. Review every flag, check amounts, then
+  remove `draft: true`.
+
+  - cannellini beans canned drained: CHECK weak FDC match -> ''Beans, pinto, canned, drained solids'''
+status: candidate

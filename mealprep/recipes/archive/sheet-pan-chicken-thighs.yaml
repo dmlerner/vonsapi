@@ -1,0 +1,26 @@
+name: Sheet-pan chicken thighs and roasted veg
+servings_basis: 4
+keeps_days: 4
+freezes: true
+components:
+  protein:
+    - {food: boneless skinless chicken thighs, fdc: 173627, qty: 2.5 lb, scalable: true}
+  veg:
+    - {food: brussels sprouts, fdc: 170383, qty: 1.5 lb, scalable: true, min_g_per_serving: 150}
+    - {food: red bell pepper, fdc: 170108, qty: 2 medium}
+  carb:
+    - {food: sweet potato, fdc: 168482, qty: 14 oz, scalable: true, optional: true}
+  sauce:
+    - {food: olive oil, fdc: 171413, qty: 2 tbsp}
+    - {food: paprika, fdc: 171329, qty: 2 tsp}
+    - {food: garlic, fdc: 169230, qty: 4 clove}
+  other:
+    - {food: yellow onion, fdc: 170000, qty: 1 medium}
+steps:
+  - {id: prep, do: "Cut {brussels sprouts}, {red bell pepper}, {sweet potato}, {yellow onion} into similar sizes", minutes: 15, hands_on: 15, technique: knife-slice}
+  - {id: season, do: "Toss {boneless skinless chicken thighs} with {olive oil}, {paprika}, {garlic}", minutes: 5, hands_on: 5, technique: season-and-taste}
+  - {id: roast, do: "Roast everything on two sheet pans", minutes: 35, hands_on: 3, after: [prep, season], uses: {oven: 425}, technique: roast-vegetables}
+  - {id: pack, do: "Portion by weight into containers", minutes: 10, hands_on: 10, after: [roast], technique: cool-and-store}
+tags: [chicken, sheet-pan]
+techniques: [knife-grip, season-and-taste]
+source: house recipe
