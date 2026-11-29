@@ -12,7 +12,7 @@ This is an unofficial client of vons.com. It can break whenever the site changes
 violate Vons' terms of service. Use it on your own account at your own risk.
 
 ```bash
-git clone https://github.com/dmlerner/vonsapi.git && cd vonsapi   # private: ask for an invite
+git clone https://github.com/dmlerner/vonsapi.git && cd vonsapi
 python3 -m venv venv && venv/bin/pip install -e '.[mealprep,dev]'   # or `-e .` for the vons client only
 mkdir -p ~/.config/vons
 cp config.example.yaml   ~/.config/vons/config.yaml     # account email, store id, ZIP, ...
