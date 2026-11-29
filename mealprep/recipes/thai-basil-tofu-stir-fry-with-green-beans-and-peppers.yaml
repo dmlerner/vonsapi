@@ -51,6 +51,12 @@ components:
     qty: 3 medium
     scalable: true
   sauce:
+  - food: ginger root raw
+    fdc: 169231
+    qty: 10 g
+  - food: cilantro
+    fdc: 169997
+    qty: 10 g
   - food: soy sauce
     fdc: 174277
     qty: 3 tbsp
@@ -68,7 +74,7 @@ components:
     qty: 1 tbsp
 steps:
 - id: s1
-  do: Cook {brown rice long-grain raw} in water until tender, then spread to cool.
+  do: Cook {brown rice long-grain raw} in water with {ginger root raw} until tender, then spread to cool and toss with {cilantro}.
   minutes: 40
   hands_on: 5
   technique: cook-grains

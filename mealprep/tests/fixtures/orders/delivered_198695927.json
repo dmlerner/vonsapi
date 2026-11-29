@@ -1,0 +1,57 @@
+{
+ "id": "1a20b8cc3e18d9e4",
+ "date": "Mon, 23 Nov 2026 21:15:01 -0600",
+ "subject": "Your order has been delivered!",
+ "parsed": {
+  "order": null,
+  "items": [
+   {
+    "qty": 1.0,
+    "name": "White Cauliflower",
+    "price": 4.03,
+    "dept": "Fruits & Vegetables",
+    "detail": "Regular Price: $4.03 (1.62 LB @ $2.49/LB)"
+   },
+   {
+    "qty": 1.0,
+    "name": "Signature SELECT Rice Brown Whole Grain Long Grain - 16 Oz",
+    "price": 1.69,
+    "dept": "Grains, Pasta & Sides"
+   },
+   {
+    "qty": 1.0,
+    "name": "Signature Select Chicken Thigh Boneless Skinless Value Pack - 3 lb",
+    "price": 21.53,
+    "dept": "Meat & Seafood",
+    "detail": "Regular Price: $21.53 (Pkg. Wt. 3.08 LB @ $6.99/LB)"
+   }
+  ]
+ },
+ "lines": [
+  "Date: Mon, 23 Nov 2026 21:15:01 -0600",
+  "From: Vons",
+  "To:",
+  "Thank you for your order!",
+  "Hi there,",
+  "Your order was delivered at 7:14 PM.",
+  "Order Number # 198695927",
+  "View order details",
+  "You earned 268 Points!",
+  "Substitutions",
+  "Qty.",
+  "Item Description",
+  "2x",
+  "Amazing Taste Seasoned Hatch Boneless Skinless Chicken Thighs - LB",
+  "Substituted with",
+  "1x",
+  "Signature Select Chicken Thigh Boneless Skinless Value Pack - 3 lb",
+  "Out of Stock",
+  "Ordered",
+  "Fulfilled",
+  "Item Description",
+  "2x",
+  "1x",
+  "Amazing Taste Seasoned Hatch Boneless Skinless Chicken Thighs - LB",
+  "Order Details"
+ ]
+}

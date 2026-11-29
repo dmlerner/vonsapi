@@ -13,6 +13,15 @@ components:
     qty: 500 g
     scalable: true
   sauce:
+  - food: thyme dried
+    fdc: 170938
+    qty: 1 g
+  - food: red pepper flakes
+    fdc: 170932
+    qty: 0.5 g
+  - food: parsley fresh
+    fdc: 170416
+    qty: 10 g
   - food: salt
     fdc: 173468
     qty: 4 g
@@ -98,7 +107,7 @@ steps:
   minutes: 2
   hands_on: 2
 - id: s5
-  do: Turn the heat to high, add {mushrooms white} and {red bell pepper} and stir about 5 minutes until the mushroom water
+  do: Turn the heat to high, add {mushrooms white}, {red bell pepper}, {thyme dried} and {red pepper flakes} and stir about 5 minutes until the mushroom water
     evaporates.
   minutes: 5
   hands_on: 5
@@ -123,7 +132,7 @@ steps:
   technique: simmer
 - id: s10
   do: Drain and rinse {cannellini beans canned}. Uncover, add the beans and {olives ripe canned}, and simmer 10 minutes until
-    the sauce thickens. Remove the bay leaf.
+    the sauce thickens. Remove the bay leaf and stir in {parsley fresh}.
   minutes: 10
   hands_on: 2
   technique: simmer

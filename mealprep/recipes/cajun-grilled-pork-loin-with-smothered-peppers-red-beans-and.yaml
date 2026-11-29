@@ -39,6 +39,9 @@ components:
     qty: 5 clove
     scalable: true
   sauce:
+  - food: smoked paprika
+    fdc: 171329
+    qty: 1 tsp
   - food: olive oil
     fdc: 171413
     qty: 4 tbsp
@@ -90,8 +93,7 @@ steps:
   minutes: 20
   hands_on: 3
 - id: s3
-  do: Heat the grill to medium-high. Cut {green bell pepper} into strips and {onion} into thick wedges, toss with 1 tbsp {olive
-    oil}, and grill until charred at the edges, about 8 minutes.
+  do: Heat the grill to medium-high. Cut {green bell pepper} into strips and {onion} into thick wedges, toss with 1 tbsp {olive oil}, {smoked paprika} and a pinch of {salt}, and grill until charred at the edges, about 8 minutes.
   minutes: 10
   hands_on: 8
   technique: grill

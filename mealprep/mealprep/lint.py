@@ -17,6 +17,12 @@ Rules (name: what it flags; default severity):
     unused_component a component no step mentions as {food}.                                         reject
     no_steps         no steps at all (nothing to check or cook from).                                warn
     unlisted_food    a step names a common food/seasoning that is not a component (bare word).       warn
+    unseasoned_veg   a vegetable (category veg) or starchy carb (potato, sweet potato, rice, quinoa, barley)
+                     that no step seasons: some step must mention it (as {food}, or as a group phrase such as
+                     "the vegetables"/"everything") AND name a real seasoning component (spice, herb, garlic/
+                     ginger/shallot/scallion/chili, lemon/lime/vinegar, or a sauce/condiment). Salt, pepper, oil,
+                     butter, sugar, stock and water do not count. Aromatic/herb/tomato-product/legume "veg"
+                     (onion, garlic, cilantro, canned tomatoes, salsa, beans, lentils) are exempt.   reject
 
 Settings (defaults in DEFAULTS), merged in this order: DEFAULTS < `~/.config/mealprep/lint.yaml` (under
 MEALPREP_HOME) < `lint:` on cfg (a `cfg.lint` mapping, or `cfg["lint"]` if cfg is a dict; config.py does not
@@ -38,7 +44,8 @@ DEFAULTS = {
     "max_hands_on_minutes": 75,
     "max_fish_keeps_days": 2,
     "severity": {"fish_keeps": "reject", "crisp": "reject", "hands_on": "reject", "equipment": "reject",
-                 "unused_component": "reject", "no_steps": "warn", "unlisted_food": "warn"},
+                 "unused_component": "reject", "no_steps": "warn", "unlisted_food": "warn",
+                 "unseasoned_veg": "reject"},
 }
 SEVERITIES = ("reject", "warn", "off")
 CRISP_TAG = "crisp-ok"
@@ -56,6 +63,55 @@ COMMON_FOODS = ("garlic", "onion", "ginger", "cumin", "paprika", "oregano", "cil
                 "lemon", "lime", "honey", "vinegar", "butter", "cheese", "tomato", "chili powder", "cinnamon",
                 "coriander", "turmeric", "thyme", "rosemary", "basil", "mustard", "sesame", "coconut milk")
 _FISH = ("fish", "shrimp")
+
+# unseasoned_veg: what counts as a seasoning component (matched on the food name; salt/pepper/oil never match).
+SEASONING_RE = re.compile(
+    r"\b(cumin|paprika|chili powder|chile powder|chili-garlic|chili sauce|cayenne|turmeric|curry|cinnamon|cloves?|allspice|"
+    r"coriander|cardamom|nutmeg|pepper flakes|chipotle|dried chili|hot chili|hot pepper|oregano|thyme|rosemary|sage|"
+    r"basil|parsley|cilantro|dill|mint|tarragon|marjoram|bay leaf|italian seasoning|adobo|sazon|taco seasoning|"
+    r"seasoning|za'?atar|garam|caraway|fennel|mustard|garlic|ginger|shallots?|scallions?|green onions?|jalapeno|"
+    r"serrano|poblano|lemon|lime|vinegar|soy sauce|tamari|fish sauce|hoisin|oyster sauce|sriracha|hot sauce|"
+    r"worcestershire|salsa|tahini|miso|harissa|pesto|chimichurri|tomato paste|ketchup|bbq|barbecue|teriyaki|"
+    r"gochujang|sambal|curry paste|sesame)\b", re.I)
+NOT_SEASONING_RE = re.compile(r"\b(oil|butter|broth|stock)\b", re.I)   # sesame oil, vegetable stock: not seasonings
+# Checked "veg" are skipped when they are themselves aromatics/herbs/tomato products (they season, or are sauce).
+EXEMPT_VEG_RE = re.compile(r"\b(onions?|garlic|ginger|shallots?|scallions?|green onions?|jalapeno|poblano|chili|chile|"
+                           r"peppers? (?:hot|dried)|basil|cilantro|coriander|parsley|dill|mint|tomato(?:es)?|marinara|"
+                           r"salsa|olives?|avocado)\b", re.I)
+STARCH_RE = re.compile(r"\b(potato(?:es)?|sweet potato(?:es)?|yams?|rice|quinoa|barley|farro|couscous|pasta)\b", re.I)
+GROUP_VEG_RE = re.compile(r"\b(veg|vegs|veggies?|vegetables?|greens)\b", re.I)
+GROUP_ALL_RE = re.compile(r"\b(everything|all (?:of )?the (?:ingredients|above)|the (?:mixture|rest))\b", re.I)
+
+
+def is_seasoning(food: str) -> bool:
+    return bool(SEASONING_RE.search(food)) and not NOT_SEASONING_RE.search(food)
+
+
+def needs_seasoning(c) -> bool:
+    """A veg or starchy-carb component that must be seasoned by some step."""
+    if c.category == "veg":
+        return not EXEMPT_VEG_RE.search(c.food) and not is_seasoning(c.food)
+    return c.category == "carb" and bool(STARCH_RE.search(c.food))
+
+
+def unseasoned(r) -> list:
+    """Foods (needs_seasoning components) that no step both mentions and seasons."""
+    seasonings = {c.food for c in r.components if is_seasoning(c.food) and not needs_seasoning(c)}
+    out = []
+    for c in r.components:
+        if not needs_seasoning(c):
+            continue
+        ok = False
+        for st in r.steps:
+            refs = _refs(st.do)
+            plain = _strip_refs(st.do)
+            mentioned = c.food in refs or (c.category == "veg" and GROUP_VEG_RE.search(plain)) or GROUP_ALL_RE.search(plain)
+            if mentioned and (refs & seasonings):
+                ok = True
+                break
+        if not ok:
+            out.append(c.food)
+    return out
 
 
 @dataclass
@@ -148,6 +204,11 @@ def lint(r, cfg=None) -> Findings:
     for c in r.components:
         if c.food not in referenced:
             emit("unused_component", f"component '{c.food}' is not referenced by any step as {{{c.food}}}")
+
+    bare = unseasoned(r)
+    if bare:
+        emit("unseasoned_veg", f"no step seasons {', '.join(bare)} (name spices/herbs/aromatics/acid with amounts as "
+                               f"components and in the step that seasons it; salt, pepper and oil alone don't count)")
 
     names = " ".join(c.food.lower() for c in r.components)
     for st in r.steps:

@@ -136,6 +136,9 @@ LABELS = {
     "crushed tomatoes": (121, 40, 2, 9, 2), "zucchini": (124, 20, 2, 4, 1), "chili powder": (8, 25, 1, 4, 3),
     "cumin": (2, 8, 0.4, 1, 0.2), "garlic": (3, 5, 0.2, 1, 0.1), "paprika": (2.3, 6, 0.3, 1.2, 0.8),
     "ginger": (6, 5, 0.1, 1, 0.1),
+    "smoked paprika": (2.3, 6, 0.3, 1.2, 0.8), "oregano dried": (1, 3, 0.1, 0.7, 0.4), "lime juice": (15, 4, 0.1, 1.3, 0.1),
+    "green onions": (15, 5, 0.3, 1.1, 0.4), "rice vinegar": (15, 3, 0, 0.9, 0),
+    "red pepper flakes": (2, 6, 0.3, 1.1, 0.6),
 }
 
 

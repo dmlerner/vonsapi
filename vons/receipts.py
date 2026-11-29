@@ -92,3 +92,56 @@ def receipts(query=RECEIPT_QUERY, limit=None):
         r = parse_receipt(_text(_gmail("show", mid)))
         r["email_date"], r["email_id"] = date, mid
         yield r
+
+
+# ---- delivered amounts (the "Your order has been delivered!" email) -----------------------------
+
+G_PER = {"lb": 453.592, "oz": 28.3495, "fl oz": 29.5735, "g": 1.0, "kg": 1000.0, "l": 1000.0, "liter": 1000.0, "ml": 1.0}
+_UNIT = r"(fl\.?\s*oz|oz|lbs?|kg|g|ml|liters?|l)"
+
+
+def _grams(num, unit):
+    u = re.sub(r"[.\s]+", " ", unit.lower()).strip()
+    u = {"lbs": "lb", "liters": "liter"}.get(u, u)
+    return float(num) * G_PER[u] if u in G_PER else None
+
+
+def order_number(lines):
+    """The order number of a delivered/receipt email's lines ("Order Number # 198695927"), or None."""
+    for ln in lines:
+        m = re.match(r"Order (?:Number )?:? ?#\s*(\d+)", ln)
+        if m:
+            return m.group(1)
+    return None
+
+
+def delivered_grams(item):
+    """Grams of one parsed receipt line, or None: the weighed amount in `detail` ("Pkg. Wt. 3.08 LB @ ..." or
+    "(1.62 LB @ $2.49/LB)", the line's total) beats the size in the name ("... - 16 Oz", times qty)."""
+    d = item.get("detail") or ""
+    m = re.search(r"Pkg\. Wt\. ([\d.]+) ?" + _UNIT + r"\b", d, re.I) or re.search(r"\(([\d.]+) ?" + _UNIT + r" @", d, re.I)
+    if m:
+        return _grams(m.group(1), m.group(2))
+    m = re.search(r"[-–]\s*([\d.]+)\s*" + _UNIT + r"\.?\s*$", item.get("name", ""), re.I)
+    if m:
+        g = _grams(m.group(1), m.group(2))
+        return g * float(item.get("qty") or 1) if g else None
+    return None
+
+
+def parse_substitutions(lines):
+    """[{from, from_qty, to, to_qty}] from the "Substitutions" block: "2x / <ordered> / Substituted with / 1x / <delivered>"."""
+    try:
+        i = lines.index("Substitutions")
+    except ValueError:
+        return []
+    out, qty = [], r"(\d+(?:\.\d+)?)x"
+    while i < len(lines) and lines[i] not in ("Out of Stock", "Order Details"):
+        m1 = re.fullmatch(qty, lines[i])
+        if m1 and i + 4 < len(lines) and lines[i + 2] == "Substituted with" and re.fullmatch(qty, lines[i + 3]):
+            out.append({"from": lines[i + 1], "from_qty": float(m1.group(1)), "to": lines[i + 4],
+                        "to_qty": float(lines[i + 3][:-1])})
+            i += 5
+        else:
+            i += 1
+    return out

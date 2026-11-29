@@ -1,0 +1,55 @@
+{
+ "props": {
+  "pageProps": {
+   "initialData": {
+    "data": {
+     "product": {
+      "availabilityStatus": "IN_STOCK",
+      "averageRating": 4.2,
+      "brand": "Unbranded",
+      "fulfillmentSummary": [
+       {
+        "fulfillment": "DELIVERY",
+        "fulfillmentMethods": [
+         "SCHEDULED"
+        ],
+        "storeId": "3084"
+       },
+       {
+        "fulfillment": "DELIVERY",
+        "fulfillmentMethods": [
+         "SCHEDULED"
+        ],
+        "storeId": "3084"
+       }
+      ],
+      "fulfillmentType": "STORE",
+      "name": "Fresh Banana, Each",
+      "offerId": "65CED97DC02248478EAF8242FC808601",
+      "priceInfo": {
+       "currentPrice": {
+        "bestValue": null,
+        "currencyUnit": "USD",
+        "price": 0.2,
+        "priceDisplay": "$0.20",
+        "priceString": "$0.20",
+        "supportText": null,
+        "variantPriceString": "$0.20"
+       },
+       "unitPrice": {
+        "bestValue": null,
+        "currencyUnit": "USD",
+        "price": 0.5,
+        "priceString": "50.0 \u00a2/lb",
+        "supportText": null,
+        "variantPriceString": null
+       }
+      },
+      "salesUnit": "EACH_WEIGHT",
+      "usItemId": "44390948"
+     }
+    }
+   }
+  }
+ }
+}

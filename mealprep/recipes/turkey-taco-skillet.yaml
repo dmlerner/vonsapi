@@ -14,6 +14,8 @@ components:
     - {food: yellow onion, fdc: 170000, qty: 1 medium}
     - {food: fire-roasted diced tomatoes, fdc: 170051, qty: 14 oz}
   sauce:
+    - {food: smoked paprika, fdc: 171329, qty: 1 tsp}
+    - {food: oregano dried, fdc: 171328, qty: 1 tsp}
     - {food: olive oil, fdc: 171413, qty: 2 tbsp}
     - {food: chili powder, fdc: 171319, qty: 2 tbsp}
     - {food: cumin, fdc: 170923, qty: 2 tsp}
@@ -22,7 +24,7 @@ components:
 steps:
   - {id: chop, do: "Dice {yellow onion}, {red bell pepper}, {zucchini} to a uniform 1 cm; mince {garlic}", minutes: 15, hands_on: 15, technique: knife-dice}
   - {id: brown, do: "Brown {93% lean ground turkey} in {olive oil} without stirring too much so it gets crust; add {chili powder} and {cumin}", minutes: 12, hands_on: 10, after: [chop], uses: {stovetop: 1}, technique: brown-ground-meat}
-  - {id: simmer, do: "Add vegetables, {fire-roasted diced tomatoes} and {canned black beans drained}; simmer until thick; finish with {lime juice}", minutes: 20, hands_on: 5, after: [brown], uses: {stovetop: 1}, technique: simmer}
+  - {id: simmer, do: "Add vegetables, {smoked paprika}, {oregano dried}, {fire-roasted diced tomatoes} and {canned black beans drained}; simmer until thick; finish with {lime juice}", minutes: 20, hands_on: 5, after: [brown], uses: {stovetop: 1}, technique: simmer}
   - {id: pack, do: "Portion by weight into containers", minutes: 10, hands_on: 10, after: [simmer], technique: cool-and-store}
 tags: [turkey, mexican, beans, brown, knife-work, easy]
 techniques: [knife-grip, season-and-taste]

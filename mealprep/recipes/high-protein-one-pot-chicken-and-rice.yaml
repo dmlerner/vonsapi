@@ -35,6 +35,12 @@ components:
     qty: 4 g
     scalable: true
   sauce:
+  - food: smoked paprika
+    fdc: 171329
+    qty: 1 tsp
+  - food: bay leaf
+    fdc: 170917
+    qty: 1 g
   - food: vegetable broth
     fdc: 171583
     qty: 387 g
@@ -97,12 +103,12 @@ steps:
   hands_on: 5
   technique: knife-dice
 - id: s7
-  do: Stir in the {brown rice} and toast for 1-2 minutes.
+  do: Stir in the {brown rice} and {smoked paprika} and toast for 1-2 minutes.
   minutes: 2
   hands_on: 2
   technique: sear
 - id: s8
-  do: Pour in the {vegetable broth} and stir to loosen the browned bits. Set the chicken on top of the rice, cover, and bring
+  do: Pour in the {vegetable broth} and {bay leaf} and stir to loosen the browned bits. Set the chicken on top of the rice, cover, and bring
     to a full boil over medium-high.
   minutes: 5
   hands_on: 2

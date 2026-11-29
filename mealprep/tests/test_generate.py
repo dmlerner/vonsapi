@@ -21,7 +21,7 @@ def data(name="Good bowl", meat="chicken thigh", veg="broccoli", keeps=4, tags=(
                 "protein": [{"food": meat, "qty": meat_g, "per_100g": MEAT, "scalable": True}],
                 "veg": [{"food": veg, "qty": 800, "per_100g": VEG, "scalable": True}],
                 "carb": [{"food": "rice", "qty": 140, "per_100g": RICE, "scalable": True, "optional": True}],
-                "sauce": [{"food": "sauce", "qty": 120, "per_100g": SAUCE}]},
+                "sauce": [{"food": "soy sauce", "qty": 120, "per_100g": SAUCE}]},
             **extra}
 
 
@@ -33,7 +33,7 @@ def with_steps(d):
     return {**d, "steps": [
         {"id": "s1", "do": f"Season the {{{c['protein']}}} and sear it in a hot pan; add {{{c['veg']}}} and {{{c['sauce']}}}.",
          "minutes": 15, "hands_on": 10},
-        {"id": "s2", "do": f"Cook {{{c['carb']}}} until tender.", "minutes": 20, "hands_on": 2},
+        {"id": "s2", "do": f"Cook {{{c['carb']}}} until tender, then stir in {{{c['sauce']}}}.", "minutes": 20, "hands_on": 2},
         {"id": "s3", "do": "Divide into containers and refrigerate.", "minutes": 5, "hands_on": 5}]}
 
 
@@ -245,7 +245,7 @@ def test_steps_get_techniques_written_back(cfg, tmp_path):
 
 
 def test_untaggable_steps_reject(cfg, tmp_path):
-    d = data(steps=[{"id": "s1", "do": "Make {chicken thigh}, {broccoli}, {rice} and {sauce}.", "minutes": 5, "hands_on": 5}])
+    d = data(steps=[{"id": "s1", "do": "Make {chicken thigh}, {broccoli}, {rice} and {soy sauce}.", "minutes": 5, "hands_on": 5}])
     v = generate.evaluate(write(d, tmp_path), [], cfg)
     assert not v.ok and any("known technique" in r for r in v.reasons)
 

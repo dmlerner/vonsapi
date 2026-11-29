@@ -23,6 +23,15 @@ components:
     qty: 80 g
     scalable: true
   sauce:
+  - food: garlic powder
+    fdc: 171325
+    qty: 1 tsp
+  - food: ginger ground
+    fdc: 170926
+    qty: 1 g
+  - food: green onions
+    fdc: 170005
+    qty: 30 g
   - food: hoisin sauce
     fdc: 172886
     qty: 3 tbsp
@@ -77,12 +86,12 @@ steps:
   hands_on: 10
   technique: knife-slice
 - id: s6
-  do: Toss the vegetables with 2 tbsp {canola oil} and roast on two trays until charred at the edges, 25 minutes.
+  do: Toss {broccoli} and {red cabbage} with 2 tbsp {canola oil}, {garlic powder} and {ginger ground}, and roast on two trays until charred at the edges, 25 minutes.
   minutes: 25
   hands_on: 3
   technique: roast-vegetables
 - id: s7
-  do: Cook {brown rice} in water until tender, about 40 minutes, then drain.
+  do: Cook {brown rice} in water until tender, about 40 minutes, then drain and stir in {green onions}.
   minutes: 40
   hands_on: 3
   technique: cook-grains

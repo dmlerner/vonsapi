@@ -49,3 +49,4 @@ def recipes_dir() -> Path:
 
 def plans_dir() -> Path: return home() / "plans"
 def plan_json(week: str) -> Path: return plans_dir() / f"{week}.json"
+def plan_orig_json(week: str) -> Path: return plans_dir() / f"{week}.orig.json"

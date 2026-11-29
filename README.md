@@ -171,6 +171,55 @@ The old card stays: it is tied to the forU+ subscription and Vons refuses to del
 prints the number or code; update `card_cvv` in `~/.config/vons/secrets.yaml` yourself when the
 card changes. Example: a credit card (....1234) added and made the default.
 
+## walmart (`python -m walmart`)
+
+A sibling CLI for walmart.com grocery delivery, built to compare against Vons. Package `walmart/`, tests in
+`tests/walmart/`, API notes in `docs/walmart-api.md`.
+
+```
+venv/bin/python -m walmart doctor
+venv/bin/python -m walmart search fage greek yogurt -n 5
+venv/bin/python -m walmart add 44390948 2        # usItemId, qty
+venv/bin/python -m walmart cart
+venv/bin/python -m walmart usual                 # Vons usual list mapped to Walmart items
+venv/bin/python -m walmart compare usual         # or: vons-cart, vons-order N; --json, --refresh
+```
+
+Also: `remove`, `pick N`, `orders`, `order N`, `reorder N`, `oos [--swap]`, `swap`, `map [BPN USITEMID|none]`
+(pin a mapping, or pin "no Walmart equivalent"), `refresh-ops`. `checkout` is a stub ("not yet").
+
+How it works. walmart.com is behind PerimeterX, which flags any replay of browser cookies from outside the
+browser. So every call is a `fetch()` run inside our own walmart.com tab of the logged-in automation Chrome
+(CDP :9333). The tab id is kept in `~/.config/walmart/tab.json` and reused; other tabs are never touched. No
+cookie ever leaves the browser. Calls are paced at 2 s or more, 9 s or more for page loads such as search (also across runs). A 412/403/429 or a
+"Robot or human" page stops the CLI and starts a 30 minute cooldown (`~/.config/walmart/cooldown`) during
+which every call is refused.
+
+Mapping and compare. Walmart has no purchase history for this account, so "usual" is the Vons usual list,
+mapped by a deterministic name/brand/size score (cached and pinnable in `~/.config/walmart/map.json`).
+Quantities scale by package size; a loose Vons item (3 x "Lemon Large") prefers Walmart's "each" item and,
+if only a bag fits, becomes one bag. Store-brand words (Lucerne, Signature SELECT, Great Value, ...) don't
+count as name words; the brand bonus needs the Walmart name to start with the Vons brand. Being out of stock
+today costs only a little (-0.3), so the same product out of stock beats a different one: the map is cached
+and stock changes, and `compare` flags it. Entries mapped by an older scoring (`mapping.VERSION`) are
+re-mapped on next use; pinned ones never are. Stouffer's Swedish Meatballs is pinned "none" (Walmart only
+had other Stouffer's meals); out of season, yellow peaches have no match.
+
+`compare` prices each line live at both stores (delivery availability included), scales quantities by
+package size, and totals the lines both can deliver, plus fees, with the Walmart+ total alongside. Walmart's
+delivery fee is read live; Vons fees come from `~/.config/walmart/fees.json` (the Vons service fee is not
+measured). An empty Vons cart prints "nothing to compare". Takes about 15 s a line on first mapping (searches
+are paced 9 s apart), a few seconds a line once mapped. Live 2026-11-16: the usual list, Walmart $88 vs Vons
+$110 in items on the 17 lines both deliver ($98 with the $9.95 non-member delivery fee); the 39-line order of
+2026-11-05, Walmart $92 vs Vons $112 on 30 lines ($102 with delivery).
+
+Loose produce ("Garlic", "Green Zucchini Squash", "Red Grapefruit Large") prefers Walmart's "each" item and
+is kept off processed forms: a form word the Vons name lacks (powder, sliced, canned, spread, ...) costs 1.0,
+and for loose items a can, jar, pouch or frozen pack costs 0.5 more; organic only when Vons is organic.
+
+Limits. Automating walmart.com is against its terms and can get the account blocked; the risk is accepted.
+Persisted-query hashes rotate with site deploys (`refresh-ops` re-learns them). Never checks out.
+
 ## Limits and known problems
 
 - **Order history via the API only goes back about 90 days.** `pageNo` > 1 returns nothing, and

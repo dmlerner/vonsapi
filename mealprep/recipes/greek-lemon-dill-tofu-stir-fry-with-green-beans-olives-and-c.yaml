@@ -42,6 +42,9 @@ components:
     qty: 15 g
     scalable: true
   sauce:
+  - food: red pepper flakes
+    fdc: 170932
+    qty: 0.5 g
   - food: olive oil
     fdc: 171413
     qty: 2 tbsp
@@ -80,7 +83,7 @@ steps:
   hands_on: 12
   technique: sear
 - id: s4
-  do: Add the remaining {olive oil} to the pan. Stir-fry the onion, green beans and cabbage over high heat for 7 minutes until
+  do: Add the remaining {olive oil} to the pan. Stir-fry the {onions yellow}, {green beans} and {cabbage} with {red pepper flakes} over high heat for 7 minutes until
     browned at the edges but still crisp.
   minutes: 7
   hands_on: 7

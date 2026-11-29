@@ -1,0 +1,415 @@
+{
+ "props": {
+  "pageProps": {
+   "initialData": {
+    "searchResult": {
+     "itemStacks": [
+      {
+       "items": [
+        {
+         "__typename": "Product",
+         "availabilityStatus": "IN_STOCK",
+         "averageRating": 4.2,
+         "canAddToCart": true,
+         "fulfillmentSummary": [
+          {
+           "fulfillment": "DELIVERY",
+           "fulfillmentMethods": [
+            "SCHEDULED"
+           ],
+           "storeId": "3084"
+          },
+          {
+           "fulfillment": "DELIVERY",
+           "fulfillmentMethods": [
+            "SCHEDULED"
+           ],
+           "storeId": "3084"
+          },
+          {
+           "fulfillment": "DELIVERY",
+           "fulfillmentMethods": [
+            "SCHEDULED"
+           ],
+           "storeId": "3084"
+          }
+         ],
+         "fulfillmentType": "STORE",
+         "name": "Fresh Banana, Each",
+         "offerId": "65CED97DC02248478EAF8242FC808601",
+         "price": 0.2,
+         "priceInfo": {
+          "priceDetails": {
+           "currency": "USD",
+           "priceLines": [
+            {
+             "lineType": "CURRENT_PRICE",
+             "values": [
+              {
+               "key": "PRICE",
+               "value": "0.20"
+              }
+             ]
+            },
+            {
+             "lineType": "DISPLAY_CONDITION",
+             "values": [
+              {
+               "key": "PRICE_DISPLAY_CONDITION",
+               "value": "each (est.)"
+              }
+             ]
+            },
+            {
+             "lineType": "UNIT_PRICE",
+             "values": [
+              {
+               "key": "UNIT_PRICE",
+               "value": "50.0 \u00a2/lb"
+              }
+             ]
+            },
+            {
+             "lineType": "SOLD_BY_WEIGHT",
+             "values": []
+            }
+           ]
+          }
+         },
+         "salesUnit": "EACH_WEIGHT",
+         "sellerName": "Walmart.com",
+         "usItemId": "44390948"
+        },
+        {
+         "__typename": "Product",
+         "availabilityStatus": "IN_STOCK",
+         "averageRating": 4.1,
+         "canAddToCart": true,
+         "fulfillmentSummary": [
+          {
+           "fulfillment": "DELIVERY",
+           "fulfillmentMethods": [
+            "SCHEDULED"
+           ],
+           "storeId": "3084"
+          },
+          {
+           "fulfillment": "DELIVERY",
+           "fulfillmentMethods": [
+            "SCHEDULED"
+           ],
+           "storeId": "3084"
+          },
+          {
+           "fulfillment": "DELIVERY",
+           "fulfillmentMethods": [
+            "SCHEDULED"
+           ],
+           "storeId": "3084"
+          }
+         ],
+         "fulfillmentType": "STORE",
+         "name": "Marketside Fresh Organic Bananas, Bunch",
+         "offerId": "AA32C389983144348E9910234693E01C",
+         "price": 1.74,
+         "priceInfo": {
+          "priceDetails": {
+           "currency": "USD",
+           "priceLines": [
+            {
+             "lineType": "CURRENT_PRICE",
+             "values": [
+              {
+               "key": "PRICE",
+               "value": "1.74"
+              }
+             ]
+            },
+            {
+             "lineType": "DISPLAY_CONDITION",
+             "values": [
+              {
+               "key": "PRICE_DISPLAY_CONDITION",
+               "value": "each (est.)"
+              }
+             ]
+            },
+            {
+             "lineType": "UNIT_PRICE",
+             "values": [
+              {
+               "key": "UNIT_PRICE",
+               "value": "74.0 \u00a2/lb"
+              }
+             ]
+            },
+            {
+             "lineType": "SOLD_BY_WEIGHT",
+             "values": []
+            }
+           ]
+          }
+         },
+         "salesUnit": "EACH_WEIGHT",
+         "sellerName": "Walmart.com",
+         "usItemId": "51259338"
+        },
+        {
+         "__typename": "Product",
+         "availabilityStatus": "IN_STOCK",
+         "averageRating": 4.4,
+         "canAddToCart": true,
+         "fulfillmentSummary": [
+          {
+           "fulfillment": "DELIVERY",
+           "fulfillmentMethods": [
+            "SCHEDULED"
+           ],
+           "storeId": "3084"
+          },
+          {
+           "fulfillment": "DELIVERY",
+           "fulfillmentMethods": [
+            "SCHEDULED"
+           ],
+           "storeId": "3084"
+          },
+          {
+           "fulfillment": "DELIVERY",
+           "fulfillmentMethods": [
+            "SCHEDULED"
+           ],
+           "storeId": "3084"
+          }
+         ],
+         "fulfillmentType": "STORE",
+         "name": "Great Value Sliced Bananas, 16 oz Bag",
+         "offerId": "D3FF3FD0CDC148308B299C9DF5951C7C",
+         "price": 2.47,
+         "priceInfo": {
+          "priceDetails": {
+           "currency": "USD",
+           "priceLines": [
+            {
+             "lineType": "CURRENT_PRICE",
+             "values": [
+              {
+               "key": "PRICE",
+               "value": "2.47"
+              }
+             ]
+            },
+            {
+             "lineType": "UNIT_PRICE",
+             "values": [
+              {
+               "key": "UNIT_PRICE",
+               "value": "15.4 \u00a2/oz"
+              }
+             ]
+            }
+           ]
+          }
+         },
+         "salesUnit": "EACH",
+         "sellerName": "Walmart.com",
+         "usItemId": "14336395"
+        },
+        {
+         "__typename": "AdPlaceholder"
+        },
+        {
+         "__typename": "Product",
+         "availabilityStatus": "OUT_OF_STOCK",
+         "averageRating": 4.4,
+         "canAddToCart": true,
+         "fulfillmentSummary": [
+          {
+           "fulfillment": "DELIVERY",
+           "fulfillmentMethods": [
+            "SCHEDULED"
+           ],
+           "storeId": "3084"
+          },
+          {
+           "fulfillment": "DELIVERY",
+           "fulfillmentMethods": [
+            "SCHEDULED"
+           ],
+           "storeId": "3084"
+          },
+          {
+           "fulfillment": "DELIVERY",
+           "fulfillmentMethods": [
+            "SCHEDULED"
+           ],
+           "storeId": "3084"
+          }
+         ],
+         "fulfillmentType": "STORE",
+         "name": "Dole Sliced Banana Cup, 4 oz",
+         "offerId": "OFFER1001",
+         "price": 1.5,
+         "priceInfo": {
+          "priceDetails": {
+           "currency": "USD",
+           "priceLines": [
+            {
+             "lineType": "CURRENT_PRICE",
+             "values": [
+              {
+               "key": "PRICE",
+               "value": "2.47"
+              }
+             ]
+            },
+            {
+             "lineType": "UNIT_PRICE",
+             "values": [
+              {
+               "key": "UNIT_PRICE",
+               "value": "15.4 \u00a2/oz"
+              }
+             ]
+            }
+           ]
+          }
+         },
+         "salesUnit": "EACH",
+         "sellerName": "Walmart.com",
+         "usItemId": "1001"
+        },
+        {
+         "__typename": "Product",
+         "availabilityStatus": "IN_STOCK",
+         "averageRating": 4.2,
+         "canAddToCart": true,
+         "fulfillmentSummary": [],
+         "fulfillmentType": "FC",
+         "name": "Third Party Banana Chips, 12 oz",
+         "offerId": "OFFER1002",
+         "price": 0.2,
+         "priceInfo": {
+          "priceDetails": {
+           "currency": "USD",
+           "priceLines": [
+            {
+             "lineType": "CURRENT_PRICE",
+             "values": [
+              {
+               "key": "PRICE",
+               "value": "0.20"
+              }
+             ]
+            },
+            {
+             "lineType": "DISPLAY_CONDITION",
+             "values": [
+              {
+               "key": "PRICE_DISPLAY_CONDITION",
+               "value": "each (est.)"
+              }
+             ]
+            },
+            {
+             "lineType": "UNIT_PRICE",
+             "values": [
+              {
+               "key": "UNIT_PRICE",
+               "value": "50.0 \u00a2/lb"
+              }
+             ]
+            },
+            {
+             "lineType": "SOLD_BY_WEIGHT",
+             "values": []
+            }
+           ]
+          }
+         },
+         "salesUnit": "EACH_WEIGHT",
+         "sellerName": "Some Seller LLC",
+         "usItemId": "1002"
+        },
+        {
+         "__typename": "Product",
+         "availabilityStatus": "IN_STOCK",
+         "averageRating": 4.2,
+         "canAddToCart": true,
+         "fulfillmentSummary": [
+          {
+           "fulfillment": "DELIVERY",
+           "fulfillmentMethods": [
+            "SCHEDULED"
+           ],
+           "storeId": "3084"
+          },
+          {
+           "fulfillment": "DELIVERY",
+           "fulfillmentMethods": [
+            "SCHEDULED"
+           ],
+           "storeId": "3084"
+          },
+          {
+           "fulfillment": "DELIVERY",
+           "fulfillmentMethods": [
+            "SCHEDULED"
+           ],
+           "storeId": "3084"
+          }
+         ],
+         "fulfillmentType": "STORE",
+         "name": "Fresh Banana, Each",
+         "offerId": "65CED97DC02248478EAF8242FC808601",
+         "price": 0.2,
+         "priceInfo": {
+          "priceDetails": {
+           "currency": "USD",
+           "priceLines": [
+            {
+             "lineType": "CURRENT_PRICE",
+             "values": [
+              {
+               "key": "PRICE",
+               "value": "0.20"
+              }
+             ]
+            },
+            {
+             "lineType": "DISPLAY_CONDITION",
+             "values": [
+              {
+               "key": "PRICE_DISPLAY_CONDITION",
+               "value": "each (est.)"
+              }
+             ]
+            },
+            {
+             "lineType": "UNIT_PRICE",
+             "values": [
+              {
+               "key": "UNIT_PRICE",
+               "value": "50.0 \u00a2/lb"
+              }
+             ]
+            },
+            {
+             "lineType": "SOLD_BY_WEIGHT",
+             "values": []
+            }
+           ]
+          }
+         },
+         "salesUnit": "EACH_WEIGHT",
+         "sellerName": "Walmart.com",
+         "usItemId": "44390948"
+        }
+       ]
+      }
+     ]
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "props": {
+  "pageProps": {
+   "phRedesignInitialData": {
+    "data": {
+     "purchaseHistory": {
+      "orders": []
+     }
+    }
+   }
+  }
+ }
+}

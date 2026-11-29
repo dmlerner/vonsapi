@@ -5,6 +5,7 @@ import yaml
 from mealprep import config, generate, lint, recipe
 
 MEAT = {"kcal": 150, "protein_g": 20, "fat_g": 7.5, "sat_fat_g": 3}
+SPICE = {"kcal": 300, "protein_g": 12, "carbs_g": 50, "fiber_g": 10}
 VEG = {"kcal": 30, "protein_g": 2, "carbs_g": 6, "fiber_g": 4}
 STEPS = [
     {"id": "prep", "do": "Season {chicken thigh} and chop {broccoli}", "minutes": 10, "hands_on": 10},
@@ -22,7 +23,16 @@ def make(steps=STEPS, meat="chicken thigh", keeps=4, tags=(), name="Lint test"):
 
 @pytest.fixture
 def cfg():
+    # unseasoned_veg is off here so the generic fixtures need no spices; its own tests turn it on (SEASON_ON)
     return config.parse_config({"eaters": [{"name": "Alex", "kcal": 600, "servings_per_week": 4}]})
+
+
+@pytest.fixture(autouse=True)
+def _veg_rule_off(monkeypatch):
+    monkeypatch.setitem(lint.DEFAULTS["severity"], "unseasoned_veg", "off")
+
+
+SEASON_ON = {"lint": {"severity": {"unseasoned_veg": "reject"}}}
 
 
 def step(sid, do, hands=5, **kw):
@@ -107,3 +117,62 @@ def test_generate_hook_rejects(cfg):
     r = make([step("a", "Deep-fry {chicken thigh} and {broccoli}")])
     v = generate.evaluate(r, [], cfg)
     assert any("lint/crisp" in x for x in v.reasons)
+
+
+def seasoned_recipe(extra_components, steps):
+    comps = {"protein": [{"food": "chicken thigh", "qty": 1000, "per_100g": MEAT}],
+             "veg": [{"food": "broccoli", "qty": 800, "per_100g": VEG}],
+             "carb": [{"food": "brown rice", "qty": 300, "per_100g": VEG}],
+             "sauce": [{"food": f, "qty": 5, "per_100g": SPICE} for f in extra_components]}
+    return recipe.parse({"name": "Season test", "servings_basis": 4, "keeps_days": 4,
+                         "components": comps, "steps": steps}, where="t")
+
+
+def unseasoned(r, cfg):
+    return [m for m in lint.lint(r, SEASON_ON).rejects if "unseasoned_veg" in m]
+
+
+def test_unseasoned_veg_flags_salt_pepper_oil_only(cfg):
+    steps = [step("a", "Roast {broccoli} and {chicken thigh} with {olive oil}, {salt} and {black pepper}; cook {brown rice}")]
+    r = seasoned_recipe(["olive oil", "salt", "black pepper"], steps)
+    got = unseasoned(r, cfg)
+    assert len(got) == 1 and "broccoli" in got[0] and "brown rice" in got[0]
+
+
+def test_unseasoned_veg_passes_with_spice_in_same_step(cfg):
+    steps = [step("a", "Toss {broccoli} with {olive oil}, {cumin} and {salt}, roast with {chicken thigh}"),
+             step("b", "Cook {brown rice} with {garlic}")]
+    assert unseasoned(seasoned_recipe(["olive oil", "cumin", "salt", "garlic"], steps), cfg) == []
+
+
+def test_unseasoned_veg_needs_the_same_step(cfg):
+    steps = [step("a", "Roast {broccoli} and {chicken thigh} with {olive oil}"),
+             step("c", "Cook {brown rice} with {cumin}"), step("b", "Stir {lemon juice} into the sauce")]
+    got = unseasoned(seasoned_recipe(["olive oil", "cumin", "lemon juice"], steps), cfg)
+    assert len(got) == 1 and "broccoli" in got[0] and "brown rice" not in got[0]
+
+
+def test_unseasoned_veg_group_phrase(cfg):
+    steps = [step("a", "Toss the vegetables with {olive oil} and {smoked paprika}, roast with {chicken thigh}"),
+             step("b", "Boil {brown rice} with {bay leaf}")]
+    assert unseasoned(seasoned_recipe(["olive oil", "smoked paprika", "bay leaf"], steps), cfg) == []
+    steps = [step("a", "Roast the vegetables and {chicken thigh} with {olive oil}"), step("b", "Boil {brown rice} with {bay leaf}")]
+    assert len(unseasoned(seasoned_recipe(["olive oil", "bay leaf"], steps), cfg)) == 1
+
+
+def test_unseasoned_veg_severity_configurable(cfg):
+    steps = [step("a", "Roast {broccoli} and {chicken thigh} with {olive oil}; cook {brown rice}")]
+    r = seasoned_recipe(["olive oil"], steps)
+    assert lint.DEFAULTS["severity"]["unseasoned_veg"] == "off"      # (patched by the autouse fixture)
+    f = lint.lint(r, {"lint": {"severity": {"unseasoned_veg": "warn"}}})
+    assert not any("unseasoned_veg" in m for m in f.rejects) and any("unseasoned_veg" in m for m in f.warns)
+    assert lint.lint(r, {"lint": {"severity": {"unseasoned_veg": "off"}}}).warns == []
+
+
+def test_unseasoned_veg_exempts_aromatics_and_legumes(cfg):
+    comps = {"protein": [{"food": "chicken thigh", "qty": 1000, "per_100g": MEAT}],
+             "veg": [{"food": "onion", "qty": 100, "per_100g": VEG}, {"food": "diced tomatoes canned", "qty": 400, "per_100g": VEG}],
+             "carb": [{"food": "black beans canned", "qty": 300, "per_100g": VEG}]}
+    r = recipe.parse({"name": "Exempt", "servings_basis": 4, "keeps_days": 4, "components": comps,
+                      "steps": [step("a", "Simmer {chicken thigh}, {onion}, {diced tomatoes canned} and {black beans canned}")]}, where="t")
+    assert unseasoned(r, cfg) == []

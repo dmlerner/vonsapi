@@ -43,6 +43,12 @@ components:
     qty: 5 clove
     scalable: true
   sauce:
+  - food: oregano dried
+    fdc: 171328
+    qty: 1 tsp
+  - food: parsley fresh
+    fdc: 170416
+    qty: 10 g
   - food: olive oil
     fdc: 171413
     qty: 3 tbsp
@@ -121,7 +127,7 @@ steps:
   hands_on: 2
   technique: pressure-cook
 - id: s8
-  do: Stir in {brown rice long-grain dry}, {black-eyed peas canned drained} and the chopped cabbage, then add 1 cup water
+  do: Stir in {brown rice long-grain dry}, {black-eyed peas canned drained}, the chopped cabbage and {oregano dried}, then add 1 cup water
     so the rice is covered.
   minutes: 2
   hands_on: 2
@@ -132,7 +138,7 @@ steps:
   hands_on: 2
   technique: pressure-cook
 - id: s10
-  do: Stir well, breaking up the beef a little, and taste for salt and heat.
+  do: Stir well, breaking up the beef a little, and taste for salt and heat, and finish with {parsley fresh}.
   minutes: 3
   hands_on: 3
   technique: season-and-taste

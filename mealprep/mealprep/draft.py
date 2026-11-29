@@ -69,6 +69,14 @@ Rules:
 - Name each food plainly the way USDA FoodData Central would ("beef ground 85% lean raw",
   "broccoli", "brown rice", "soy sauce", "olive oil"), one ingredient per entry, no prep words.
 - category is one of protein, veg, carb, sauce (oils, sauces, spices, seasonings), other.
+- Season every vegetable and every starch (rice, potato, quinoa, barley) on purpose: for each, list real
+  spices, dried or fresh herbs, aromatics (garlic, ginger, shallot, chili) or an acid (lemon, lime, vinegar)
+  as their own ingredients with amounts (e.g. "1 tsp" cumin, "2 clove" garlic), and name them in the step
+  that seasons that vegetable or starch ("Toss {cauliflower} with {olive oil}, {cumin}, {turmeric} and
+  {salt}"). Never "season to taste" or salt, pepper and oil alone. Choose the seasonings to suit the
+  cuisine (e.g. cumin/coriander/turmeric for Indian, oregano/lemon for Greek, ginger/garlic/soy/sesame for
+  East Asian, chili/cumin/lime for Mexican). Vegetables cooked in a seasoned sauce or stew may share
+  its seasonings, but the step must name them together.
 - Steps: short imperative sentences in order. Wrap an ingredient name in {braces} only when it is exactly
   one of your ingredient foods. minutes = elapsed time of the step, hands_on = minutes of active work.
 - Do NOT state calories or macros anywhere; they are computed elsewhere.

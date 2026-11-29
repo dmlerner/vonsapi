@@ -38,6 +38,21 @@ components:
     fdc: 174158
     qty: 120 g
   sauce:
+  - food: cumin
+    fdc: 170923
+    qty: 1 tsp
+  - food: garlic powder
+    fdc: 171325
+    qty: 1 tsp
+  - food: chili powder
+    fdc: 171319
+    qty: 1 tsp
+  - food: lime juice
+    fdc: 168156
+    qty: 2 tbsp
+  - food: cilantro
+    fdc: 169997
+    qty: 10 g
   - food: salsa
     fdc: 174524
     qty: 350 g
@@ -46,7 +61,7 @@ components:
     qty: 30 g
 steps:
 - id: s1
-  do: Cook {rice white long-grain raw} according to the package directions, using the amount of water the package calls for.
+  do: Cook {rice white long-grain raw} according to the package directions, using the amount of water the package calls for and stirring {cumin} into the water.
   minutes: 20
   hands_on: 3
   technique: cook-grains
@@ -62,12 +77,11 @@ steps:
   hands_on: 3
   technique: season-and-taste
 - id: s4
-  do: Pulse or grate {cauliflower} into rice-sized pieces. Cook in a dry skillet over medium-high heat for 4-5 minutes until
-    just tender, letting the moisture evaporate.
+  do: Pulse or grate {cauliflower} into rice-sized pieces. Cook in a dry skillet over medium-high heat for 4-5 minutes until just tender, letting the moisture evaporate, then toss with {garlic powder} and {chili powder}.
   minutes: 7
   hands_on: 6
 - id: s5
-  do: Thaw {corn sweet yellow frozen}, rinse and drain {black beans canned}, shred {cheddar cheese}, and slice {green onions}.
+  do: Thaw {corn sweet yellow frozen} and toss it with {lime juice} and {cilantro}, rinse and drain {black beans canned}, shred {cheddar cheese}, and slice {green onions}.
   minutes: 6
   hands_on: 6
   technique: shred-meat

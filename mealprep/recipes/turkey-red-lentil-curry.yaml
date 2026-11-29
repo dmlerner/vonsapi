@@ -14,6 +14,9 @@ components:
     - {food: yellow onion, fdc: 170000, qty: 1 large}
     - {food: diced tomatoes canned, fdc: 170051, qty: 14 oz}
   sauce:
+    - {food: cumin, fdc: 170923, qty: 2 tsp}
+    - {food: lemon juice, fdc: 167747, qty: 2 tbsp}
+    - {food: cilantro, fdc: 169997, qty: 10 g}
     - {food: curry powder, fdc: 170924, qty: 2 tbsp}
     - {food: ground turmeric, fdc: 172231, qty: 1 tsp}
     - {food: fresh ginger, fdc: 169231, qty: 1 tbsp}
@@ -21,9 +24,9 @@ components:
     - {food: olive oil, fdc: 171413, qty: 2 tbsp}
 steps:
   - {id: dice, do: "Dice {yellow onion} and {carrots}; mince {fresh ginger} and {garlic}", minutes: 12, hands_on: 12, technique: knife-dice}
-  - {id: bloom, do: "Soften onion and carrots in {olive oil}; bloom {curry powder}, {ground turmeric}, ginger, garlic 1 min", minutes: 10, hands_on: 8, after: [dice], uses: {stovetop: 1}, technique: bloom-spices}
+  - {id: bloom, do: "Soften onion and carrots in {olive oil}; bloom {curry powder}, {ground turmeric}, {cumin}, ginger, garlic 1 min", minutes: 10, hands_on: 8, after: [dice], uses: {stovetop: 1}, technique: bloom-spices}
   - {id: brown, do: "Add {93% lean ground turkey}, break up and brown", minutes: 8, hands_on: 6, after: [bloom], uses: {stovetop: 1}, technique: brown-ground-meat}
-  - {id: simmer, do: "Add {lentils red dry}, {diced tomatoes canned}, 3 cups water; simmer until lentils collapse into a thick dal; stir in {spinach}", minutes: 25, hands_on: 4, after: [brown], uses: {stovetop: 1}, technique: simmer}
+  - {id: simmer, do: "Add {lentils red dry}, {diced tomatoes canned}, 3 cups water; simmer until lentils collapse into a thick dal; stir in {spinach} and {lemon juice}, then top with {cilantro}", minutes: 25, hands_on: 4, after: [brown], uses: {stovetop: 1}, technique: simmer}
   - {id: pack, do: "Portion by weight into containers", minutes: 10, hands_on: 10, after: [simmer], technique: cool-and-store}
 tags: [turkey, lentils, indian, one-pot, bloom-spices, easy]
 techniques: [knife-grip, season-and-taste]

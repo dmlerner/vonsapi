@@ -1,0 +1,165 @@
+{
+ "data": {
+  "slots": {
+   "slotDays": [
+    {
+     "day": "2026-11-15",
+     "eachDaySlots": [
+      {
+       "__typename": "DynamicExpressSlot",
+       "available": true,
+       "endTime": null,
+       "fulfillmentType": "EXPRESS_DELIVERY",
+       "price": {
+        "baseExpressFee": null,
+        "baseFee": {
+         "displayValue": "$9.95"
+        },
+        "expressFee": {
+         "displayValue": "$10.00",
+         "value": 10
+        },
+        "memberBaseFee": {
+         "displayValue": "$0"
+        },
+        "memberExpressDiscount": null,
+        "memberRestaurantDiscount": null,
+        "optedInTotal": {
+         "displayValue": "$10.00"
+        },
+        "originalRestaurantFee": null,
+        "originaltotal": {
+         "displayValue": "$19.95",
+         "value": 19.95
+        },
+        "restaurantCombinedFee": null,
+        "restaurantFee": null,
+        "total": {
+         "displayValue": "$10.00",
+         "value": 10
+        },
+        "totalSavings": {
+         "displayValue": "$9.95",
+         "value": 9.95
+        }
+       },
+       "sla": {
+        "displayValue": "62 mins or less"
+       },
+       "startTime": null
+      },
+      {
+       "__typename": "DynamicExpressSlot",
+       "available": true,
+       "endTime": null,
+       "fulfillmentType": "EXPRESS_DELIVERY",
+       "price": {
+        "baseExpressFee": null,
+        "baseFee": {
+         "displayValue": "$9.95"
+        },
+        "expressFee": {
+         "displayValue": "$5.00",
+         "value": 5
+        },
+        "memberBaseFee": {
+         "displayValue": "$0"
+        },
+        "memberExpressDiscount": null,
+        "memberRestaurantDiscount": null,
+        "optedInTotal": {
+         "displayValue": "$5.00"
+        },
+        "originalRestaurantFee": null,
+        "originaltotal": {
+         "displayValue": "$14.95",
+         "value": 14.95
+        },
+        "restaurantCombinedFee": null,
+        "restaurantFee": null,
+        "total": {
+         "displayValue": "$5.00",
+         "value": 5
+        },
+        "totalSavings": {
+         "displayValue": "$9.95",
+         "value": 9.95
+        }
+       },
+       "sla": {
+        "displayValue": "3 hours or less"
+       },
+       "startTime": null
+      },
+      {
+       "__typename": "RegularSlot",
+       "available": false,
+       "endTime": "2026-11-15T08:00:00-08:00",
+       "fulfillmentType": "DELIVERY",
+       "price": {
+        "baseFee": {
+         "displayValue": "$9.95"
+        },
+        "expressFee": null,
+        "memberBaseFee": {
+         "displayValue": "$0"
+        },
+        "memberExpressDiscount": null,
+        "optedInTotal": {
+         "displayValue": "$0"
+        },
+        "originaltotal": {
+         "displayValue": "$9.95",
+         "value": 9.95
+        },
+        "total": {
+         "displayValue": "$0",
+         "value": 0
+        },
+        "totalSavings": {
+         "displayValue": "$9.95",
+         "value": 9.95
+        }
+       },
+       "sla": null,
+       "startTime": "2026-11-15T06:00:00-08:00"
+      },
+      {
+       "__typename": "RegularSlot",
+       "available": true,
+       "endTime": "2026-11-15T14:00:00-08:00",
+       "fulfillmentType": "DELIVERY",
+       "price": {
+        "baseFee": {
+         "displayValue": "$9.95"
+        },
+        "expressFee": null,
+        "memberBaseFee": {
+         "displayValue": "$0"
+        },
+        "memberExpressDiscount": null,
+        "optedInTotal": {
+         "displayValue": "$0"
+        },
+        "originaltotal": {
+         "displayValue": "$9.95",
+         "value": 9.95
+        },
+        "total": {
+         "displayValue": "$0",
+         "value": 0
+        },
+        "totalSavings": {
+         "displayValue": "$9.95",
+         "value": 9.95
+        }
+       },
+       "sla": null,
+       "startTime": "2026-11-15T12:00:00-08:00"
+      }
+     ]
+    }
+   ]
+  }
+ }
+}

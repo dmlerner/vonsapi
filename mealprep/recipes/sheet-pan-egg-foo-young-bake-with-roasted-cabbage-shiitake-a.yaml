@@ -43,6 +43,9 @@ components:
     qty: 90 g
     scalable: true
   sauce:
+  - food: ginger ground
+    fdc: 170926
+    qty: 1 g
   - food: canola oil
     fdc: 172336
     qty: 1 tbsp
@@ -78,7 +81,7 @@ steps:
   hands_on: 2
   technique: roast-vegetables
 - id: s2
-  do: Cook {brown rice} in 1.5 cup water until tender, then keep covered.
+  do: Cook {brown rice} in 1.5 cup water with {ginger ground} until tender, then keep covered.
   minutes: 45
   hands_on: 5
   technique: cook-grains

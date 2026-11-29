@@ -129,7 +129,7 @@ def _steps_table(r: recipe_mod.Recipe, comps: dict) -> str:
     return f'<table class="steps">{"".join(rows)}</table>'
 
 
-def _card(pr: plan_mod.PlannedRecipe, r: recipe_mod.Recipe, cook_date: str) -> str:
+def _card(pr: plan_mod.PlannedRecipe, r: recipe_mod.Recipe, cook_date: str, plan_notes=()) -> str:
     e = html.escape
     rows, comps = _ingredients(pr, r)
     n = sum(pr.servings.values())
@@ -144,20 +144,22 @@ def _card(pr: plan_mod.PlannedRecipe, r: recipe_mod.Recipe, cook_date: str) -> s
         macros = (f'<div class="meta">Per serving ({e(pr.people[0].eater)}, ~{round(pr.people[0].container_g)} g): '
                   f"{round(s.get('kcal', 0))} kcal &middot; {round(s.get('protein_g', 0))} g protein &middot; "
                   f"{round(s.get('net_carbs_g', 0))} g net carbs &middot; {round(s.get('fat_g', 0))} g fat</div>")
+    notes = "".join(f'<div class="meta"><b>Rescaled to the delivery:</b> {e(n[len("rescaled: "):])}</div>'
+                    for n in plan_notes if n.startswith("rescaled: ") and n[len("rescaled: "):].startswith(r.name + ":"))
     ing, last = [], None
     for cat, food, amt in rows:
         if cat != last:
             ing.append(f'<div class="cat">{e(cat)}</div>')
             last = cat
         ing.append(f'<div><span class="amt">{e(amt)}</span> {e(food)}</div>')
-    return (f'<section class="recipe"><h1>{e(r.name)}</h1><div class="meta">{meta}</div>{macros}'
+    return (f'<section class="recipe"><h1>{e(r.name)}</h1><div class="meta">{meta}</div>{macros}{notes}'
             f'<h2>Ingredients</h2><div class="ing">{"".join(ing)}</div>'
             f'<h2>Steps</h2>{_steps_table(r, comps)}</section>')
 
 
 def render_html(plan: plan_mod.Plan, recipes: list) -> str:
     by_name = {r.name: r for r in recipes}
-    cards = "".join(_card(pr, by_name[pr.name], plan.cook_date) for pr in plan.recipes)
+    cards = "".join(_card(pr, by_name[pr.name], plan.cook_date, plan.notes) for pr in plan.recipes)
     return (f'<!doctype html><html><head><meta charset="utf-8"><title>Recipes {html.escape(plan.week)}</title>'
             f"<style>{CSS}</style></head><body>{cards}</body></html>")
 

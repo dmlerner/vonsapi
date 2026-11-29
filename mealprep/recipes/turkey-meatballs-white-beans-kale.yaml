@@ -43,6 +43,15 @@ components:
     fdc: 171247
     qty: 0.25 cup
   sauce:
+  - food: red pepper flakes
+    fdc: 170932
+    qty: 0.5 g
+  - food: thyme dried
+    fdc: 170938
+    qty: 1 tsp
+  - food: basil fresh
+    fdc: 172232
+    qty: 15 g
   - food: olive oil
     fdc: 171413
     qty: 2 tbsp
@@ -68,7 +77,7 @@ steps:
     oven: 425
   technique: sear
 - id: base
-  do: Soften {yellow onion}, {zucchini} and remaining garlic in {olive oil}; add {marinara sauce low sugar} and {canned white
+  do: Soften {yellow onion}, {zucchini} and the remaining {garlic} in {olive oil} with {red pepper flakes}; add {marinara sauce low sugar} and {canned white
     beans drained}
   minutes: 15
   hands_on: 8
@@ -76,7 +85,7 @@ steps:
     stovetop: 1
   technique: saute-soften
 - id: finish
-  do: Add meatballs and chopped {kale}; simmer until kale is tender
+  do: Add meatballs, chopped {kale} and {thyme dried}; simmer until kale is tender, then stir in {basil fresh}
   minutes: 15
   hands_on: 3
   after:

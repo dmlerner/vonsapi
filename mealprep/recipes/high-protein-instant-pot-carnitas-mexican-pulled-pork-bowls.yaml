@@ -35,6 +35,9 @@ components:
     fdc: 171705
     qty: 150 g
   sauce:
+  - food: cilantro
+    fdc: 169997
+    qty: 15 g
   - food: olive oil
     fdc: 171413
     qty: 1 tbsp
@@ -105,8 +108,7 @@ steps:
   hands_on: 2
   technique: pressure-cook
 - id: s7
-  do: Meanwhile slice {red cabbage}, {red bell pepper} and {onion} thinly and toss with {lime juice} and a pinch of salt for
-    the slaw.
+  do: Meanwhile slice {red cabbage}, {red bell pepper} and {onion} thinly and toss with {lime juice}, {cilantro} and a pinch of salt for the slaw.
   minutes: 10
   hands_on: 10
   technique: knife-slice

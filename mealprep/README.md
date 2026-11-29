@@ -69,6 +69,29 @@ creation date - 1 day .. cook date + 1 day; no match records week NULL (re-tried
 WEEK` overrides (`WEEK none`: not meal prep). `weekly --checkout place` records its order at placement
 (`placed-by-mealprep`); `weekly --nudge` and `recipes-pdf --last-order` sync first, failures ignored. Code: `mealprep/orders.py`.
 
+## Delivered amounts and rescaling (`mealprep rescale`)
+
+    scripts/mealprep rescale [--week W] [--order N] [--email-file F] [--apply] [--use-all] [--max-up 1.5]
+
+The Vons order API has no weights; the "Your order has been delivered!" email does (`orders sync` saves it under
+`~/.config/vons/history/emails/`). `rescale` finds that email (default: the order linked to the week, else the latest
+meal-prep order), reads each line's delivered grams (weighed `Pkg. Wt.` / `1.62 LB @` > size in the name x qty >
+the plan's `unit_g`), maps lines to the plan's shopping items by product name (a "Substituted with" line maps back to
+the product that was planned) and prints expected / delivered / needed per food (SHORT flagged). Parsing helpers:
+`vons/receipts.py` (`order_number`, `delivered_grams`, `parse_substitutions`).
+
+Rules: the driver is each recipe's main protein food (`protein.py`). available = delivered + stock (`have_g`);
+needed = planned grams. Within 5%: nothing. Short: every food of the recipe x (available / needed), servings per eater
+= max(1, round(n x f)), container size and per-serving macros adjusted so the total food is f x the original,
+shopping `grams` follow. Surplus: no change (extra reported as leftover) unless `--use-all`, which scales up to
+at most `--max-up`. Recipes sharing the food: non-main uses are reserved first. Other foods that arrived short
+(or would now be) print as "only X g of Y g; use all of it"; they are not rescaled.
+
+Without `--apply` it only prints. `--apply` saves `plans/<week>.orig.json` once (never overwritten; reruns rescale
+from it, so they are idempotent), saves the rescaled plan with a `rescaled: ...` note (shown as a banner on the phone
+page and a line on each paper card), rewrites the site page; re-print with `mealprep recipes-pdf --week W`.
+Code: `mealprep/rescale.py`.
+
 ## Protein variety
 
 `mealprep/protein.py`: `main_protein(recipe) -> str` ('chicken', 'beef', 'pork', 'turkey', 'soy', 'eggs', 'fish',
@@ -186,7 +209,11 @@ findings only); `mealprep lint [recipe ...]` prints rejects and warnings for the
 Rules: `fish_keeps` (fish/shrimp keeps_days <= 2), `crisp` (fried/breaded/crispy steps unless tagged `crisp-ok`),
 `hands_on` (total <= 75 min), `equipment` (step `uses` or appliance named in text not in config `equipment`),
 `unused_component` (no step references it), `no_steps` (warn), `unlisted_food` (warn: a step names garlic, cumin, ...
-that is not a component). Settings: `max_hands_on_minutes`, `max_fish_keeps_days`, `severity: {rule: reject|warn|off}`,
+that is not a component), `unseasoned_veg` (reject: every vegetable and starchy carb - potato, sweet potato, rice, quinoa,
+barley - needs a step that mentions it, as `{food}` or a group phrase like "the vegetables"/"everything", AND names a real
+seasoning component: spice, herb, garlic/ginger/shallot/scallion/chili, lemon/lime/vinegar or a sauce/condiment; salt, pepper,
+oil, butter, sugar and stock don't count; onions, herbs, tomato products and legumes are exempt; `mealprep draft` is
+prompted to season every veg/starch this way). Settings: `max_hands_on_minutes`, `max_fish_keeps_days`, `severity: {rule: reject|warn|off}`,
 read from `~/.config/mealprep/lint.yaml` (and a `lint:` mapping on cfg once config.py carries one; config.yaml rejects
 unknown top-level keys today, so use lint.yaml). Details in `docs/design.md`.
 

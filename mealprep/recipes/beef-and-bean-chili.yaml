@@ -13,6 +13,9 @@ components:
     - {food: yellow onion, fdc: 170000, qty: 1 medium}
     - {food: crushed tomatoes, fdc: 170501, qty: 14 oz, scalable: true}
   sauce:
+    - {food: smoked paprika, fdc: 171329, qty: 1 tsp}
+    - {food: oregano dried, fdc: 171328, qty: 1 tsp}
+    - {food: lime juice, fdc: 168156, qty: 1 tbsp}
     - {food: chili powder, fdc: 171319, qty: 2 tbsp}
     - {food: cumin, fdc: 170923, qty: 2 tsp}
     - {food: garlic, fdc: 169230, qty: 4 clove}
@@ -20,7 +23,7 @@ components:
 steps:
   - {id: soften, do: "Soften {yellow onion}, {red bell pepper} and {garlic} in {olive oil}", minutes: 10, hands_on: 10, uses: {big pot: 1}, technique: saute-soften}
   - {id: brown, do: "Brown {93% lean ground beef} with {chili powder} and {cumin}", minutes: 10, hands_on: 8, after: [soften], uses: {big pot: 1}, technique: brown-ground-meat}
-  - {id: simmer, do: "Add {crushed tomatoes}, {canned kidney beans} and {zucchini}; simmer", minutes: 40, hands_on: 5, after: [brown], uses: {big pot: 1}, technique: simmer}
+  - {id: simmer, do: "Add {crushed tomatoes}, {canned kidney beans}, {zucchini}, {smoked paprika} and {oregano dried}; simmer, then stir in {lime juice} at the end", minutes: 40, hands_on: 5, after: [brown], uses: {big pot: 1}, technique: simmer}
   - {id: pack, do: "Portion by weight into containers", minutes: 10, hands_on: 10, after: [simmer], technique: cool-and-store}
 tags: [chili, beef, beans]
 techniques: [knife-grip, season-and-taste]

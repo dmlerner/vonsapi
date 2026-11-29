@@ -14,14 +14,17 @@ components:
     - {food: zucchini, fdc: 169291, qty: 0.5 lb}
     - {food: salsa verde, fdc: 171824, qty: 380}
   sauce:
+    - {food: chili powder, fdc: 171319, qty: 2 tsp}
+    - {food: oregano dried, fdc: 171328, qty: 1 tsp}
+    - {food: cilantro, fdc: 169997, qty: 10 g}
     - {food: cumin, fdc: 170923, qty: 2 tsp}
     - {food: garlic, fdc: 169230, qty: 4 clove}
     - {food: olive oil, fdc: 171413, qty: 2 tbsp}
     - {food: lime juice, fdc: 168156, qty: 2 tbsp}
 steps:
   - {id: sear, do: "Season {boneless skinless chicken thighs} with {cumin}; sear in {olive oil} until browned both sides", minutes: 12, hands_on: 12, uses: {stovetop: 1}, technique: sear}
-  - {id: veg, do: "Slice {yellow onion}, {red bell pepper}, {zucchini}; soften in the same pan with {garlic}", minutes: 12, hands_on: 12, after: [sear], uses: {stovetop: 1}, technique: saute-soften}
-  - {id: braise, do: "Return chicken, add {salsa verde} and {canned black beans drained}; cover and simmer; shred or slice; finish with {lime juice}", minutes: 30, hands_on: 4, after: [veg], uses: {stovetop: 1}, technique: braise}
+  - {id: veg, do: "Slice {yellow onion}, {red bell pepper}, {zucchini}; soften in the same pan with {garlic}, {chili powder} and {oregano dried}", minutes: 12, hands_on: 12, after: [sear], uses: {stovetop: 1}, technique: saute-soften}
+  - {id: braise, do: "Return chicken, add {salsa verde} and {canned black beans drained}; cover and simmer; shred or slice; finish with {lime juice} and {cilantro}", minutes: 30, hands_on: 4, after: [veg], uses: {stovetop: 1}, technique: braise}
   - {id: pack, do: "Portion by weight into containers", minutes: 10, hands_on: 10, after: [braise], technique: cool-and-store}
 tags: [chicken, mexican, braise, sear, easy]
 techniques: [knife-grip, shred-meat, season-and-taste]

@@ -113,6 +113,11 @@ def _trial_banner(plan) -> str:
             "Rate it at the end (taste, cook it again?): a good rating adds it to the library, a bad one retires it.</p>")
 
 
+def _rescale_banner(plan) -> str:
+    notes = [n[len("rescaled: "):] for n in plan.notes if n.startswith("rescaled: ")]
+    return "".join(f"<p><strong>Rescaled to the delivery:</strong> {html.escape(n)}</p>" for n in notes)
+
+
 def build_data(plan: plan_mod.Plan, recipes: list, practicing=None) -> dict:
     by_name = {r.name: r for r in recipes}
     planned = {p.name: p for p in plan.recipes}
@@ -166,7 +171,7 @@ def build_data(plan: plan_mod.Plan, recipes: list, practicing=None) -> dict:
                        "In the fridge within about an hour; fridge at 37 °F or colder.",
                        "Pack sauces and crunchy toppings separately.",
                        "Label each container with the recipe and the day to eat it by."],
-            "banner": _trial_banner(plan) + tech_mod.banner_html([lib[t] for t in featured])}
+            "banner": _rescale_banner(plan) + _trial_banner(plan) + tech_mod.banner_html([lib[t] for t in featured])}
 
 
 def render(plan: plan_mod.Plan, recipes: list, practicing=None) -> str:

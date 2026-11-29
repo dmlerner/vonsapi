@@ -13,6 +13,9 @@ components:
     qty: 1000 g
     scalable: true
   sauce:
+  - food: dijon-style mustard
+    fdc: 172234
+    qty: 1 tbsp
   - food: salt
     fdc: 173468
     qty: 4 g
@@ -116,8 +119,7 @@ steps:
   hands_on: 5
   technique: simmer
 - id: s7
-  do: Stir in the cubed {potatoes yukon gold}. Cover and simmer 15 minutes, then add the chopped {cabbage} and trimmed {green
-    beans} and simmer 15 minutes more until everything is fork tender.
+  do: Stir in the cubed {potatoes yukon gold} and {dijon-style mustard}. Cover and simmer 15 minutes, then add the chopped {cabbage} and trimmed {green beans} with more {thyme fresh} and simmer 15 minutes more until everything is fork tender.
   minutes: 30
   hands_on: 5
   technique: knife-dice

@@ -39,6 +39,9 @@ components:
     fdc: 169094
     qty: 40 g
   sauce:
+  - food: smoked paprika
+    fdc: 171329
+    qty: 1 tsp
   - food: olive oil
     fdc: 171413
     qty: 2 tbsp
@@ -83,7 +86,7 @@ steps:
   hands_on: 2
   technique: dry-the-surface
 - id: s4
-  do: Toss the eggplant, tomatoes, onion and chickpeas on the pan with {olive oil}, {cumin seed ground}, half the {oregano
+  do: Toss {eggplant}, {tomatoes red cherry}, {onion red} and {chickpeas canned} on the pan with {olive oil}, {smoked paprika}, {cumin seed ground}, half the {oregano
     dried}, half the {salt} and the {black pepper}. Mince 2 clove of {garlic} and stir it in.
   minutes: 4
   hands_on: 4

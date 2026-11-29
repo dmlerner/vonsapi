@@ -14,6 +14,9 @@ components:
     - {food: celery, fdc: 169988, qty: 2 stalk}
     - {food: yellow onion, fdc: 170000, qty: 1 large}
   sauce:
+    - {food: parsley fresh, fdc: 170416, qty: 10 g}
+    - {food: red wine vinegar, fdc: 172240, qty: 1 tbsp}
+    - {food: black pepper, fdc: 170931, qty: 1 g}
     - {food: tomato paste, fdc: 170459, qty: 2 tbsp}
     - {food: olive oil, fdc: 171413, qty: 2 tbsp}
     - {food: garlic, fdc: 169230, qty: 4 clove}
@@ -23,7 +26,7 @@ steps:
   - {id: cut, do: "Trim {beef chuck roast boneless} and cut into 4 cm cubes; dry with towels. Dice {yellow onion}, {carrots}, {celery}; quarter {white mushrooms}", minutes: 20, hands_on: 20, technique: trim-meat}
   - {id: sear, do: "Sear beef in batches in {olive oil} in a Dutch oven until deeply browned", minutes: 15, hands_on: 15, after: [cut], uses: {stovetop: 1}, technique: sear}
   - {id: fond, do: "Cook {tomato paste}, onion, {garlic}, {dried thyme} and {bay leaf} in the fond, add 4 cups water", minutes: 8, hands_on: 8, after: [sear], uses: {stovetop: 1}, technique: deglaze-pan-sauce}
-  - {id: braise, do: "Add beef, {pearled barley}, {carrots}, {celery}, {white mushrooms}; cover and braise", minutes: 120, hands_on: 5, after: [fond], uses: {oven: 325}, technique: braise}
+  - {id: braise, do: "Add beef, {pearled barley}, {carrots}, {celery}, {white mushrooms} and {black pepper}; cover and braise until the barley is tender, then stir in {red wine vinegar} and {parsley fresh}", minutes: 120, hands_on: 5, after: [fond], uses: {oven: 325}, technique: braise}
   - {id: pack, do: "Portion by weight into containers", minutes: 10, hands_on: 10, after: [braise], technique: cool-and-store}
 tags: [beef, stew, braise, sear, knife-work, moderate]
 techniques: [knife-grip, knife-dice, season-and-taste]

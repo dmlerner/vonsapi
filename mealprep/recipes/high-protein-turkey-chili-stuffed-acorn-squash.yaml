@@ -39,6 +39,12 @@ components:
     qty: 180 g
     scalable: true
   sauce:
+  - food: cinnamon ground
+    fdc: 171320
+    qty: 1 g
+  - food: smoked paprika
+    fdc: 171329
+    qty: 2 g
   - food: tomato sauce canned
     fdc: 169074
     qty: 122 g
@@ -50,13 +56,13 @@ components:
     qty: 1 g
   - food: cumin
     fdc: 170923
-    qty: 1.6 g
+    qty: 4 g
   - food: chili powder
     fdc: 171319
-    qty: 0.7 g
+    qty: 6 g
   - food: paprika
     fdc: 171329
-    qty: 0.6 g
+    qty: 3 g
   - food: bay leaf
     fdc: 170917
     qty: 0.4 g
@@ -76,7 +82,7 @@ steps:
   minutes: 10
   hands_on: 2
 - id: s2
-  do: Halve and seed the {acorn squash}, place cut side down on the baking sheet and bake until soft, 30 to 35 minutes.
+  do: Halve and seed the {acorn squash}, sprinkle the cut sides with {cinnamon ground} and {smoked paprika}, place cut side down on the baking sheet and bake until soft, 30 to 35 minutes.
   minutes: 35
   hands_on: 5
   technique: roast-vegetables

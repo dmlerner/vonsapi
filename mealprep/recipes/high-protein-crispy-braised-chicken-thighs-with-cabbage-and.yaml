@@ -13,6 +13,12 @@ components:
     qty: 80 g
     scalable: true
   sauce:
+  - food: garlic
+    fdc: 169230
+    qty: 3 clove
+  - food: caraway seed
+    fdc: 170918
+    qty: 1 tsp
   - food: salt
     fdc: 173468
     qty: 2 g
@@ -89,7 +95,7 @@ steps:
   hands_on: 4
   technique: saute-soften
 - id: s7
-  do: Add {cabbage} and {brussels sprouts} and cook, stirring, until starting to brown, about 5 minutes.
+  do: Add {cabbage}, {brussels sprouts}, {garlic} and {caraway seed} and cook, stirring, until starting to brown, about 5 minutes.
   minutes: 5
   hands_on: 5
   technique: sear

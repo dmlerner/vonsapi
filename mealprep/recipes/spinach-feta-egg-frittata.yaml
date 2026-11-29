@@ -37,6 +37,15 @@ components:
     fdc: 173420
     qty: 120
   sauce:
+  - food: oregano dried
+    fdc: 171328
+    qty: 1 tsp
+  - food: red pepper flakes
+    fdc: 170932
+    qty: 0.5 g
+  - food: parsley fresh
+    fdc: 170416
+    qty: 10 g
   - food: olive oil
     fdc: 171413
     qty: 1 tbsp
@@ -50,7 +59,7 @@ steps:
   hands_on: 12
   technique: knife-dice
 - id: saute
-  do: Saute vegetables in {olive oil} in a large oven-safe skillet until dry; wilt {spinach}
+  do: Saute vegetables in {olive oil} with {oregano dried} and {red pepper flakes} in a large oven-safe skillet until dry; wilt {spinach} with the {garlic}, then fold in {parsley fresh}
   minutes: 10
   hands_on: 8
   after:

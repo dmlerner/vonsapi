@@ -125,6 +125,7 @@ def receive(plan, lines, order=None, today: dt.date | None = None, log=print) ->
         wk["orders"].append(str(order))
     _save_state(state)
     log(f"Received {len(matches)} planned lines, {len(unmatched)} others ignored.")
+    log(f"Weights differ from the plan? `mealprep rescale --week {plan.week} --order {order or 'N'}` rescales the recipes to the delivery.")
     return 0
 
 

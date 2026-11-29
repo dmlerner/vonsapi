@@ -1,0 +1,80 @@
+{
+ "data": {
+  "cart": {
+   "checkoutableErrors": [],
+   "id": "cart-0000",
+   "lineItems": [
+    {
+     "id": "line-0",
+     "priceInfo": {
+      "itemPrice": {
+       "displayValue": "$0.20 ea",
+       "value": 0.2
+      },
+      "linePrice": {
+       "displayValue": "$0.20",
+       "value": 0.2
+      },
+      "unitPrice": {
+       "displayValue": "50\u00a2/lb",
+       "value": 0.5
+      }
+     },
+     "product": {
+      "availabilityStatus": null,
+      "brand": null,
+      "departmentName": null,
+      "fulfillmentType": "STORE",
+      "name": "Fresh Banana, Each",
+      "offerId": "65CED97DC02248478EAF8242FC808601",
+      "salesUnit": "EACH_WEIGHT",
+      "usItemId": "44390948"
+     },
+     "quantity": 1
+    },
+    {
+     "id": "line-1",
+     "priceInfo": {
+      "itemPrice": {
+       "displayValue": "$351.00 ea",
+       "value": 351
+      },
+      "linePrice": {
+       "displayValue": "$351.00",
+       "value": 351
+      },
+      "unitPrice": {
+       "displayValue": "$351.00/ea",
+       "value": 351
+      }
+     },
+     "product": {
+      "availabilityStatus": null,
+      "brand": null,
+      "departmentName": null,
+      "fulfillmentType": null,
+      "name": "Google Pixel Watch 4 (41mm) - Android Smartwatch with Domed Display, Comprehensive Health and Fitness Tracking, and Help from Gemini - Matte Black Aluminum Case - Obsidian Active Band - LTE",
+      "offerId": "71BFE15817EA3E9F9CA213052715CEA1",
+      "salesUnit": "EACH",
+      "usItemId": "17297012328"
+     },
+     "quantity": 1
+    }
+   ],
+   "priceDetails": {
+    "balanceToMinimumThreshold": null,
+    "fees": [],
+    "grandTotal": null,
+    "minimumThreshold": {
+     "displayValue": "$0",
+     "value": 0
+    },
+    "subTotal": {
+     "displayValue": "$0.20",
+     "value": 0.2
+    },
+    "totalItemQuantity": null
+   }
+  }
+ }
+}

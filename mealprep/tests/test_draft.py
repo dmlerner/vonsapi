@@ -34,6 +34,7 @@ def test_prompt_has_targets_and_guidance():
     assert "keeps_days" in system and "sturdy" in system and "Prefer chicken thighs" not in system and "reheat" in system
     assert "protein >= 45" in system and "net carbs <= 35" in system
     assert "spicy chicken" in user
+    assert "Season every vegetable and every starch" in system and "season to taste" in system
 
 
 def test_request_uses_structured_output_and_latest_model(fdc_db):
