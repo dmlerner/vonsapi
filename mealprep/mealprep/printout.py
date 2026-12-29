@@ -46,11 +46,55 @@ table.steps { width: 100%; border-collapse: collapse; }
 .steps .min { width: 3.2em; text-align: right; font-size: 9.5pt; color: #444; white-space: nowrap; padding-right: 0; }
 """
 
-# "half the {oil}" -> half the batch amount in that step's ingredient column; "rest of the {oil}" / "remaining {oil}"
-# (and a repeat mention with no qualifier) -> whatever earlier steps didn't use.
-_SHARE = re.compile(r"(?:(?P<frac>half|a third|a quarter|two thirds|three quarters)(?: of)? the"
-                    r"|(?P<rest>(?:the )?rest of the|remaining))\s+\{(?P<food>[^{}]+)\}", re.I)
+# "half the {oil}" -> half the batch amount in that step's ingredient column; "1 clove of the {garlic}" or
+# "0.25 tsp of the {black pepper}" -> that explicit quantity's fraction of the batch; "rest of the {oil}" /
+# "remaining {oil}" / "last clove of {garlic}" (and a repeat mention with no qualifier) -> whatever earlier steps didn't use.
+_SHARE = re.compile(
+    r"(?:(?P<frac>half|a third|a quarter|two thirds|three quarters)(?: of)? the"
+    r"|(?P<qty>\d+(?:\.\d+)?(?:\s+\d+/\d+)?|\d+/\d+)\s+(?P<unit>[a-zA-Z]+)(?:\s+of)?(?:\s+the)?"
+    r"|(?P<rest>(?:the )?rest of the|remaining|(?:the )?last(?:\s+[a-zA-Z]+)?\s+of(?:\s+the)?))\s+\{(?P<food>[^{}]+)\}",
+    re.I,
+)
 FRACTIONS = {"half": 1 / 2, "a third": 1 / 3, "a quarter": 1 / 4, "two thirds": 2 / 3, "three quarters": 3 / 4}
+_VOL_TSP = {"tsp": 1.0, "teaspoon": 1.0, "tbsp": 3.0, "tablespoon": 3.0, "cup": 48.0, "ml": 1.0 / 4.92892, "l": 1000.0 / 4.92892}
+_MASS_G = {"g": 1.0, "gram": 1.0, "kg": 1000.0, "oz": 28.3495, "lb": 453.592, "pound": 453.592}
+
+
+def _norm_unit(u: str) -> str:
+    u = u.strip().lower().rstrip(".")
+    if u in ("lbs",):
+        return "lb"
+    return u[:-1] if len(u) > 2 and u.endswith("s") and u not in ("tsp", "tbsp") else u
+
+
+def _parse_num(s: str) -> float:
+    from fractions import Fraction
+    try:
+        return float(sum(Fraction(p) for p in s.split()))
+    except (ValueError, ZeroDivisionError):
+        return 0.0
+
+
+def _qty_share(qty_str: str, unit_str: str, comp) -> float | None:
+    """Convert an explicit step quantity (e.g. '1 clove', '0.25 tsp') to a fraction of `comp`."""
+    q = _parse_num(qty_str)
+    if q <= 0:
+        return None
+    u = _norm_unit(unit_str)
+    m = site._QTY.match(str(comp.qty)) if comp.qty and not isinstance(comp.qty, (int, float)) else None
+    if m:
+        base = _parse_num(m.group(1))
+        bu = _norm_unit(m.group(2) or "")
+        if base > 0:
+            if u == bu:
+                return q / base
+            if u in _VOL_TSP and bu in _VOL_TSP:
+                return (q * _VOL_TSP[u]) / (base * _VOL_TSP[bu])
+            if u in _MASS_G and bu in _MASS_G:
+                return (q * _MASS_G[u]) / (base * _MASS_G[bu])
+    if u in _MASS_G and comp.grams > 0:
+        return (q * _MASS_G[u]) / comp.grams
+    return None
 
 
 def label(food: str) -> str:
@@ -73,12 +117,20 @@ def _ingredients(pr: plan_mod.PlannedRecipe, r: recipe_mod.Recipe) -> tuple[list
 
 def step_uses(steps, comps: dict) -> list[list[tuple[str, str]]]:
     """Per step, [(amount, food label)] for the components it brings in, in the order the text names them.
-    A component is listed in full at its first mention unless the text takes a share ("half the {x}");
-    later mentions list what is left, and nothing once it is used up."""
+    A component is listed in full at its first mention unless the text takes a share ("half the {x}") or
+    an explicit quantity ("1 clove of the {garlic}"); later mentions list what is left, and nothing once used up."""
     used = {f: 0.0 for f in comps}
     out = []
     for st in steps:
-        shares = {m["food"]: (FRACTIONS[m["frac"].lower()] if m["frac"] else None) for m in _SHARE.finditer(st.do)}
+        shares = {}
+        for m in _SHARE.finditer(st.do):
+            food = m["food"]
+            if m["frac"]:
+                shares[food] = FRACTIONS[m["frac"].lower()]
+            elif m["qty"] and food in comps:
+                shares[food] = _qty_share(m["qty"], m["unit"], comps[food][0])
+            else:
+                shares[food] = None
         rows = []
         for food in dict.fromkeys(site._PLACEHOLDER.findall(st.do)):
             if food not in comps:

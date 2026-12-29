@@ -6,11 +6,11 @@ components:
   protein:
   - food: chicken thigh boneless skinless raw
     fdc: 173627
-    qty: 800 g
+    qty: 600 g
     scalable: true
   - food: chicken drumstick skinless raw
     fdc: 172373
-    qty: 500 g
+    qty: 380 g
     scalable: true
   sauce:
   - food: thyme dried
@@ -61,7 +61,7 @@ components:
     scalable: true
   - food: red bell pepper
     fdc: 170108
-    qty: 400 g
+    qty: 520 g
     scalable: true
   - food: tomatoes crushed canned
     fdc: 170501
@@ -80,7 +80,7 @@ components:
   carb:
   - food: cannellini beans canned
     fdc: 2644287
-    qty: 400 g
+    qty: 300 g
     scalable: true
 steps:
 - id: s1

@@ -113,23 +113,27 @@ class FakeProc(SimpleNamespace):
     pass
 
 
+def J(text):
+    return json.dumps({"result": text})
+
+
 def test_ai_ok_and_skips():
-    ok = lambda *a, **k: FakeProc(returncode=0, stdout="OK\n", stderr="")
+    ok = lambda *a, **k: FakeProc(returncode=0, stdout=J("OK"), stderr="")
     assert check.ai_review("s", runner=ok) == ("OK", None)
     cmd = {}
     def spy(c, **k):
         cmd.update(c=c, k=k)
-        return FakeProc(returncode=0, stdout="- hi", stderr="")
+        return FakeProc(returncode=0, stdout=J("- hi"), stderr="")
     check.ai_review("summary", model="sonnet", timeout=7, runner=spy)
-    assert cmd["c"][:4] == ["claude", "-p", "--model", "sonnet"] and cmd["k"]["timeout"] == 7
+    assert cmd["c"][1:4] == ["-p", "--model", "sonnet"] and cmd["k"]["timeout"] == 7
     assert "summary" in cmd["k"]["input"]
 
     def to(*a, **k):
         raise subprocess.TimeoutExpired("claude", 1)
     assert "timed out" in check.ai_review("s", runner=to)[1]
     assert "FileNotFoundError" in check.ai_review("s", runner=lambda *a, **k: (_ for _ in ()).throw(FileNotFoundError("claude")))[1]
-    assert "exited 1" in check.ai_review("s", runner=lambda *a, **k: FakeProc(returncode=1, stdout="", stderr="boom"))[1]
-    assert "quota" in check.ai_review("s", runner=lambda *a, **k: FakeProc(returncode=0, stdout="You've hit your usage limit", stderr=""))[1]
+    assert "boom" in check.ai_review("s", runner=lambda *a, **k: FakeProc(returncode=1, stdout="", stderr="boom"))[1]
+    assert "quota" in check.ai_review("s", runner=lambda *a, **k: FakeProc(returncode=0, stdout=J("You've hit your usage limit"), stderr=""))[1]
 
 
 def test_run_exit_codes_logging_and_ai_never_blocks(mealprep_home):

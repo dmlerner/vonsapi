@@ -25,6 +25,10 @@ components:
     fdc: 169291
     qty: 400 g
     scalable: true
+  - food: eggplant
+    fdc: 169228
+    qty: 380 g
+    scalable: true
   - food: onion red
     fdc: 170000
     qty: 250 g
@@ -40,7 +44,7 @@ components:
   carb:
   - food: cannellini beans canned drained
     fdc: 2644287
-    qty: 600 g
+    qty: 450 g
     scalable: true
   sauce:
   - food: lemon juice
@@ -78,7 +82,7 @@ steps:
   hands_on: 5
   technique: knife-mince
 - id: s3
-  do: Cut {bell pepper red}, {zucchini} and {onion red} into 3 cm chunks. Toss with 1 tbsp {olive oil}, 1 tsp {dried oregano}
+  do: Cut {bell pepper red}, {zucchini}, {eggplant} and {onion red} into 3 cm chunks. Toss with 1 tbsp {olive oil}, 1 tsp {dried oregano}
     and a pinch of {salt}.
   minutes: 8
   hands_on: 8

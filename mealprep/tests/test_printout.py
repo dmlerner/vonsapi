@@ -37,6 +37,35 @@ def test_step_uses_split_shares():
                                                 [("rest: 1 tbsp", "peanut oil"), ("rest: 3 tbsp", "soy sauce")], []]
 
 
+def test_step_uses_explicit_quantities():
+    from types import SimpleNamespace as NS
+    garlic = NS(food="garlic", qty="5 clove", grams=15.0)
+    pepper = NS(food="black pepper", qty="0.75 tsp", grams=1.8)
+    oil = NS(food="olive oil", qty="2 tbsp", grams=27.0)
+    salt = NS(food="salt", qty="0.5 tsp", grams=3.0)
+    cloves = NS(food="cloves ground", qty="0.125 tsp", grams=0.26)
+    comps = {c.food: (c, c.grams) for c in (garlic, pepper, oil, salt, cloves)}
+    steps = [
+        recipe.Step("s2", "Whisk {cloves ground}, 1 clove of the {garlic} and 0.25 tsp of the {black pepper}."),
+        recipe.Step("s4", "Toss with 1.5 tbsp of the {olive oil}, 3 cloves of the {garlic}, 0.375 tsp of the {salt} and 0.375 tsp of the {black pepper}."),
+        recipe.Step("s6", "Toss with the remaining {olive oil}, the last clove of {garlic}, the remaining {salt} and {black pepper}."),
+    ]
+    assert printout.step_uses(steps, comps) == [
+        [("1/8 tsp", "cloves ground"), ("1 clove", "garlic"), ("1/4 tsp", "black pepper")],
+        [("1 1/2 tbsp", "olive oil"), ("3 clove", "garlic"), ("3/8 tsp", "salt"), ("3/8 tsp", "black pepper")],
+        [("rest: 1/2 tbsp", "olive oil"), ("rest: 1 clove", "garlic"), ("rest: 1/8 tsp", "salt"), ("rest: 1/8 tsp", "black pepper")],
+    ]
+
+
+def test_num_does_not_round_small_fractions_to_one():
+    from mealprep import site
+    assert site._num(0.05) == "1/8"
+    assert site._num(0.125) == "1/8"
+    assert site._num(0.375) == "3/8"
+    assert site._num(0.625) == "5/8"
+    assert site._num(0.875) == "7/8"
+
+
 def test_label_drops_raw():
     assert printout.label("celery raw") == "celery"
 

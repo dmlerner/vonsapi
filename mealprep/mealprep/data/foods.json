@@ -1468,6 +1468,9 @@
   "unit": "lb"
  },
  "celery": {
+  "aliases": [
+   "celery raw"
+  ],
   "each_g": 450,
   "exclude": [
    "salt",
@@ -4133,6 +4136,29 @@
   ],
   "unit": "lb"
  },
+ "peanuts dry roasted": {
+  "aliases": [
+   "dry roasted peanuts",
+   "peanuts"
+  ],
+  "exclude": [
+   "butter",
+   "candy",
+   "coated",
+   "honey",
+   "chocolate",
+   "oil",
+   "pet "
+  ],
+  "fdc": 174262,
+  "query": [
+   "dry roasted peanuts"
+  ],
+  "require_all": [
+   "peanut"
+  ],
+  "unit": "lb"
+ },
  "pearled barley": {
   "aliases": [
    "pearl barley"
@@ -4147,6 +4173,32 @@
   "shelf": [
    "Barley",
    "Bulgur"
+  ],
+  "unit": "lb"
+ },
+ "peppers dried chili": {
+  "aliases": [
+   "dried chili peppers",
+   "dried chilies"
+  ],
+  "exclude": [
+   "sauce",
+   "flakes",
+   "powder",
+   "ground",
+   "crushed",
+   "pickled",
+   "fresh"
+  ],
+  "fdc": 170106,
+  "query": [
+   "dried chili peppers",
+   "chiles de arbol"
+  ],
+  "require_any": [
+   "chile",
+   "chili",
+   "chilli"
   ],
   "unit": "lb"
  },
@@ -4485,6 +4537,28 @@
    "potatoe",
    "yukon",
    "gold"
+  ],
+  "unit": "lb"
+ },
+ "quinoa": {
+  "exclude": [
+   "cooked",
+   "ready",
+   "pouch",
+   "cup",
+   "flour",
+   "chips",
+   "bar"
+  ],
+  "fdc": 168874,
+  "query": [
+   "quinoa"
+  ],
+  "require_any": [
+   "quinoa"
+  ],
+  "shelf": [
+   "Rice & Grains"
   ],
   "unit": "lb"
  },

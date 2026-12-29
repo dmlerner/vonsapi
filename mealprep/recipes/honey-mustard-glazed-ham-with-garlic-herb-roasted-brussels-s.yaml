@@ -1,0 +1,124 @@
+status: candidate
+name: Honey-Mustard Glazed Ham with Garlic-Herb Roasted Brussels Sprouts, Carrots and Green Beans
+servings_basis: 4
+keeps_days: 4
+freezes: true
+components:
+  protein:
+  - food: ham boneless cured regular roasted
+    fdc: 168296
+    qty: 2 lb
+    scalable: true
+  other:
+  - food: water
+    fdc: 174158
+    qty: 0.25 cup
+  sauce:
+  - food: mustard dijon
+    fdc: 172234
+    qty: 2 tbsp
+  - food: honey
+    fdc: 169640
+    qty: 1 tbsp
+  - food: apple cider vinegar
+    fdc: 173469
+    qty: 1 tsp
+  - food: cloves ground
+    fdc: 171321
+    qty: 0.125 tsp
+  - food: olive oil
+    fdc: 171413
+    qty: 2 tbsp
+  - food: garlic
+    fdc: 169230
+    qty: 5 clove
+  - food: thyme dried
+    fdc: 170938
+    qty: 1 tsp
+  - food: rosemary dried
+    fdc: 171333
+    qty: 1 tsp
+  - food: salt
+    fdc: 173468
+    qty: 0.5 tsp
+  - food: black pepper
+    fdc: 170931
+    qty: 0.75 tsp
+  - food: lemon juice
+    fdc: 167747
+    qty: 1 tbsp
+  veg:
+  - food: brussels sprouts
+    fdc: 170383
+    qty: 500 g
+    scalable: true
+  - food: carrots
+    fdc: 170393
+    qty: 300 g
+    scalable: true
+  - food: green beans
+    fdc: 169961
+    qty: 400 g
+    scalable: true
+  - food: parsley fresh
+    fdc: 170416
+    qty: 10 g
+    scalable: true
+steps:
+- id: s1
+  do: Heat the oven to 325°F (fully preheated). Set the {ham boneless cured regular roasted} in a small baking dish, pour
+    the {water} around it, cover tightly with foil and bake until the center reaches about 130°F (allow ~25-30 min per lb
+    from fridge temp, ~55-60 min for a 2 lb ham, longer if thicker).
+  minutes: 60
+  hands_on: 5
+- id: s2
+  do: While the ham warms, whisk {mustard dijon}, {honey}, {apple cider vinegar}, {cloves ground}, 1 clove of the {garlic}
+    and 0.25 tsp of the {black pepper} into a glaze.
+  minutes: 5
+  hands_on: 5
+- id: s3
+  do: Trim and halve the {brussels sprouts}, cut the {carrots} into 1 cm sticks and trim the {green beans}.
+  minutes: 12
+  hands_on: 12
+- id: s4
+  do: Toss the {brussels sprouts} and {carrots} with 1.5 tbsp of the {olive oil}, 3 cloves of the {garlic}, {thyme dried},
+    {rosemary dried}, 0.375 tsp of the {salt} and 0.375 tsp of the {black pepper}. Spread cut side down on a sheet pan.
+  minutes: 4
+  hands_on: 4
+- id: s5
+  do: Uncover the ham, brush on half the glaze and return it to the oven uncovered. Raise the oven to 425°F and put the sheet
+    pan of sprouts and carrots on the top rack.
+  minutes: 3
+  hands_on: 3
+- id: s6
+  do: Toss the {green beans} with the remaining {olive oil}, the last clove of {garlic}, the remaining {salt} and {black pepper}.
+    After the sprouts have roasted 12 minutes, stir them and add the green beans to the pan.
+  minutes: 12
+  hands_on: 3
+- id: s7
+  do: Brush the rest of the glaze on the ham. Roast ham and vegetables together until the ham reaches 140°F and the vegetables
+    are browned and just tender.
+  minutes: 12
+  hands_on: 1
+- id: s8
+  do: Toss the hot vegetables with {lemon juice}, zest from the lemon and chopped {parsley fresh}. Rest the ham 10 minutes, then
+    slice thin and spoon the pan juices over it.
+  minutes: 10
+  hands_on: 4
+- id: s9
+  do: Serve half for Christmas dinner for two. Pack the rest into 2 containers with ham slices and a splash of pan juices
+    on top of the vegetables. Reheat covered at 50% power so the ham stays moist.
+  minutes: 5
+  hands_on: 5
+tags:
+- american
+- christmas
+- holiday
+- oven roast
+- sheet pan
+- ham
+- high protein
+- gluten free
+source: 'mealprep draft: Christmas dinner for 2: honey-mustard glazed baked boneless ham with garlic-herb roasted Brussels
+  sprouts, carrots, and green beans; cuisine=American; protein=ham; technique=oven roast'
+notes: 'Written by `mealprep draft` for Christmas dinner for 2 (serves 2 for Christmas dinner plus 2 leftover portions).'

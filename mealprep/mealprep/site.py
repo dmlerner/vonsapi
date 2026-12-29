@@ -34,15 +34,18 @@ MASS = {"g", "gram", "grams", "oz", "ounce", "ounces", "lb", "lbs", "pound", "po
 VOLUME_UNITS = {"cup", "cups", "tbsp", "tsp", "ml", "l", "tablespoon", "tablespoons", "teaspoon", "teaspoons"}
 
 
-def _num(x: float, fracs=(0.25, 1 / 3, 0.5, 2 / 3, 0.75)) -> str:
+def _num(x: float, fracs=(0.125, 0.25, 1 / 3, 0.375, 0.5, 0.625, 2 / 3, 0.75, 0.875)) -> str:
     """Kitchen number: whole at 10+, else the nearest whole or listed fraction (never "1.9")."""
     if x >= 10:
         return str(int(round(x)))
-    names = {0.25: "1/4", 1 / 3: "1/3", 0.5: "1/2", 2 / 3: "2/3", 0.75: "3/4"}
+    names = {0.125: "1/8", 0.25: "1/4", 1 / 3: "1/3", 0.375: "3/8", 0.5: "1/2",
+             0.625: "5/8", 2 / 3: "2/3", 0.75: "3/4", 0.875: "7/8"}
     whole, frac = int(x), x - int(x)
     best = min((0.0, 1.0, *fracs), key=lambda k: abs(k - frac))
+    if best == 0.0 and whole == 0 and x > 0:
+        return names[min(fracs)]
     if best in (0.0, 1.0):
-        return str(max(whole + int(best), 1) if x > 0 else 0)
+        return str(whole + int(best))
     return f"{whole or ''} {names[best]}".strip()
 
 

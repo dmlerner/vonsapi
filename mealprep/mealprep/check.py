@@ -25,7 +25,10 @@ from __future__ import annotations
 import json
 import statistics
 import subprocess
+
 from dataclasses import dataclass
+
+import claudecall
 
 from . import config as config_mod, db, plan as plan_mod
 from .solve import FEAS_TOL
@@ -265,23 +268,12 @@ PROMPT = ("You are sanity-checking a grocery cart for a weekly meal-prep plan be
 
 def ai_review(summary, model=AI_MODEL, timeout=AI_TIMEOUT, runner=subprocess.run) -> tuple[str | None, str | None]:
     """(review text, None) or (None, reason it was skipped). Never raises."""
-    try:
-        p = runner(["claude", "-p", "--model", model, "--tools", ""], input=PROMPT + summary,
-                   capture_output=True, text=True, timeout=timeout)
-    except subprocess.TimeoutExpired:
-        return None, f"timed out after {timeout}s"
-    except Exception as e:
-        return None, f"{type(e).__name__}: {e}"
-    out = ((getattr(p, "stdout", "") or "")).strip()
-    err = ((getattr(p, "stderr", "") or "")).strip()
-    text = out or err
-    if p.returncode != 0:
-        return None, f"claude exited {p.returncode}: {(err or out)[:120]}"
-    if not out:
-        return None, "empty reply"
-    if any(w in out.lower() for w in QUOTA_WORDS) and len(out) < 300:
-        return None, f"quota or rate limit: {out[:120]}"
-    return text, None
+    r = claudecall.ask(PROMPT + summary, model, timeout=timeout, runner=runner)
+    if not r.ok:
+        return None, r.error
+    if any(w in r.text.lower() for w in QUOTA_WORDS) and len(r.text) < 300:
+        return None, f"quota or rate limit: {r.text[:120]}"
+    return r.text, None
 
 
 # ---- CLI --------------------------------------------------------------------------------------
