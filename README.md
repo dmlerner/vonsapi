@@ -134,6 +134,7 @@ cd mealprep && ../venv/bin/pytest   # tests (tmp MEALPREP_HOME, no network)
 | search, as the app | same path over **HTTP/2** with the app's headers and query (`vons/direct.py`) | app apim key `a3a9feae…`, `user-agent: okhttp/4.12.0` |
 | autosuggest | `GET /abs/pub/xapi/search/autosuggest?q&storeId&banner` | apim key `e914eec9…` |
 | checkout summary / slots | `GET /abs/pub/xapi/erums/checkoutservice/api/v1/checkout[/slots?slotDate…]` | Bearer + apim key `05501884…` |
+| does Vons deliver to a ZIP? | `GET /abs/pub/xapi/storeresolver/v2/delivery?zipcode=` (`SR-0003` "No stores found" = no); nearest pickup stores: `…/storeresolver/pickup?zipcode=&radius=30&size=10` | apim key `7bad9afb…` (`wcax.xapi.apim.key` in the page source) |
 | wallet: list / add card | `POST /abs/int/ospg/tokenvault/v4/wallet/customers/{gid}/payment-methods?paymentMethodContext=SHOP&fulfillmentDate=MM/DD/YYYY` (list); `POST /abs/int/ospg/tokenvault/wallet/card/tokenize` (add) | wallet apim key `0fa1435d…`; see `docs/checkout-api.md` "Wallet" |
 | reserve slot, tip, place order, CVV | see `docs/checkout-api.md` (all verified live) | various |
 
